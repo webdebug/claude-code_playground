@@ -1,0 +1,65 @@
+[
+  {
+    "source": "DGT OGC API",
+    "layer": "COSc2025",
+    "url": "https://ogcapi.dgterritorio.gov.pt/collections/COSc2025/items?f=json&limit=1000&bbox=-7.137560%2C40.050045%2C-7.129227%2C40.056611",
+    "http_status": 400,
+    "kind": "api_fehler",
+    "message": "{\n    \"code\":\"NoApplicableCode\",\n    \"type\":\"NoApplicableCode\",\n    \"description\":\"Invalid provider type\"\n}",
+    "timestamp": "2026-12-08T20:31:20+00:00"
+  },
+  {
+    "source": "DGT OGC API Maps",
+    "layer": "ortos2025-rgb",
+    "url": "https://ogcapi.dgterritorio.gov.pt/collections/ortos2025-rgb/map?f=png&bbox=-7.134749%2C40.052206%2C-7.132034%2C40.054449&width=1000&height=1079",
+    "http_status": 500,
+    "kind": "api_fehler",
+    "message": "{\n    \"code\":\"NoApplicableCode\",\n    \"type\":\"NoApplicableCode\",\n    \"description\":\"query error (check logs)\"\n}",
+    "timestamp": "2026-12-08T20:43:26+00:00"
+  },
+  {
+    "source": "DGT OGC API Maps",
+    "layer": "ortos2018-rgb",
+    "url": "https://ogcapi.dgterritorio.gov.pt/collections/ortos2018-rgb/map?f=png&bbox=-7.134749%2C40.052206%2C-7.132034%2C40.054449&width=1000&height=1079",
+    "http_status": 500,
+    "kind": "api_fehler",
+    "message": "{\n    \"code\":\"NoApplicableCode\",\n    \"type\":\"NoApplicableCode\",\n    \"description\":\"query error (check logs)\"\n}",
+    "timestamp": "2026-12-08T20:43:28+00:00"
+  },
+  {
+    "source": "OSM Overpass",
+    "layer": "highway/building/power",
+    "url": "https://overpass-api.de/api/interpreter",
+    "http_status": null,
+    "kind": "api_fehler",
+    "message": "ConnectionError: HTTPSConnectionPool(host='overpass-api.de', port=443): Max retries exceeded with url: /api/interpreter?data=%5Bout%3Ajson%5D%5Btimeout%3A90%5D%3B%28way%5Bhighway%5D%2840.04374284746328%2C-7.1457621133284155%2C40.062912923213%2C-7.121038736111873%29%3Bway%5Bbuilding%5D%2840.04374284746328%2C-7.1457621133284155%2C40.062912923213%2C-7.121038736111873%29%3Bway%5Bpower%5D%2840.04374284746328%2C-7.1457621133284155%2C40.062912923213%2C-7.121038736111873%29%3Bnode%5Bpower%5D%2840.04374284746328%2C-7.1457621133284155%2C40.062912923213%2C-7.121038736111873%29%3B%29%3Bout+geom%3B (Caused by ProtocolError('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer')))",
+    "timestamp": "2026-12-08T20:43:55+00:00"
+  },
+  {
+    "source": "Câmara Municipal de Idanha-a-Nova - Seite PDM",
+    "layer": "document",
+    "url": "https://www.idanha.pt/media/4922/deliberacao_camara.pdf",
+    "http_status": null,
+    "kind": "api_fehler",
+    "message": "ProxyError: HTTPSConnectionPool(host='www.idanha.pt', port=443): Max retries exceeded with url: /media/4922/deliberacao_camara.pdf (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)')))",
+    "timestamp": "2026-12-08T20:44:13+00:00"
+  },
+  {
+    "source": "SNIC",
+    "layer": "root",
+    "url": "https://snic.dgterritorio.gov.pt/",
+    "http_status": 403,
+    "kind": "api_fehler",
+    "message": "<!DOCTYPE html PUBLIC \"-//W3C//DTD XHTML 1.0 Strict//EN\" \"http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd\">\r\n<html xmlns=\"http://www.w3.org/1999/xhtml\">\r\n<head>\r\n<meta http-equiv=\"Content-Type\" content=\"text/html; charset=iso-8859-1\"/>\r\n<title>403 - Forbidden: Access is denied.</title>\r\n<style type=\"text/css\">\r\n<!--\r\nbody{margin:0;font-size:.7em;font-family:Verdana, Arial, Helvetica, sans-serif;background:#EEEEEE;}\r\nfieldset{padding:0 15px 10px 15px;} \r\nh1{font-size:2.4em;margin:0;color:#FFF;}",
+    "timestamp": "2026-12-08T20:44:21+00:00"
+  },
+  {
+    "source": "BUPI",
+    "layer": "root",
+    "url": "https://mapapublico.bupi.gov.pt/",
+    "http_status": 403,
+    "kind": "api_fehler",
+    "message": "<!DOCTYPE html>\n<html>\n\t<head>\n\t</head>\n\t<body>\n\t\t<object type=\"image/svg+xml\" data=\"https://buphubstashdner002.blob.core.windows.net/bupi/img_breve.svg\"></object>\n\t\t<!-- <img alt=\"offline\" src=\"data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAB4AAAAQ4CAIAAAEQtmaCAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAALiMAAC4jAXilP3YAAP+lSURBVHhe7N0HnB1Xfff/Y2MMxmAbmw6OwYQWCJAEEoJTnoQ85AkGHAdMCAmhJPkTXLBNd5Utq/dqW3K3LPcmyRXce1XZXZWtt/e2XbItWf/fmXN2NDv37uqOrJXmXn3er/O6rzNnzsydvXv2t98d3V2pHUATYUGjqbCg0VR",
+    "timestamp": "2026-12-08T20:44:30+00:00"
+  }
+]

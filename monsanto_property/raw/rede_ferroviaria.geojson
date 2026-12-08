@@ -1,0 +1,10 @@
+{
+  "type": "FeatureCollection",
+  "features": [],
+  "x_source": {
+    "url": "https://ogcapi.dgterritorio.gov.pt/collections/srup_rede_ferroviaria/items?f=json&limit=1000&bbox=-7.192626%2C40.007720%2C-7.074252%2C40.098932",
+    "retrieved_at": "2026-12-08T20:30:42+00:00",
+    "pages": 1,
+    "numberMatched": 0
+  }
+}

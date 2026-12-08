@@ -1,0 +1,10 @@
+{
+  "type": "FeatureCollection",
+  "features": [],
+  "x_source": {
+    "url": "https://ogcapi.dgterritorio.gov.pt/collections/sgifr_linhas/items?f=json&limit=1000&bbox=-7.145762%2C40.043743%2C-7.121039%2C40.062913",
+    "retrieved_at": "2026-12-08T20:30:42+00:00",
+    "pages": 1,
+    "numberMatched": 0
+  }
+}

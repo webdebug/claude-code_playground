@@ -1,3 +1,4 @@
 _cache/
 __pycache__/
 raw/pages/
+*.zip

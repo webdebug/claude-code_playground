@@ -1,0 +1,729 @@
+{
+  "docType": "metadata",
+  "document": "",
+  "metadataIdentifier": "bfe53aa5-5593-45be-9acb-df7c4063d4db",
+  "isHVD": "Sim",
+  "groupHVD": "Total",
+  "cartografia": "Cartografia Oficial",
+  "geographicCoverage": "PT1",
+  "geographicCoverageDesc": "Portugal Continental",
+  "geographicCoverageOrd": "02PT1",
+  "inspirecore": "Sim",
+  "openServiceType": [
+    "view",
+    "download",
+    "viewAndDowload"
+  ],
+  "legalConstraints": "Acesso público sem restrições",
+  "dataPolicy": "Dados abertos",
+  "denominatorRange": "10000_100000",
+  "denominatorRangeDesc": "De 1:10 000 a 1:100 000",
+  "denominatorRangeOrd": "02_10000_100000",
+  "resolutionRange": "undefined",
+  "resolutionRangeDesc": "Não definida",
+  "resolutionRangeOrd": "04_undefined",
+  "referenceDateOrd": "0001-01-01",
+  "dataFormat": [
+    "ESRI Shapefile",
+    "Outros"
+  ],
+  "dataFormatOrd": [
+    "ESRI Shapefile",
+    "ZZ01_other"
+  ],
+  "dataType": "vector",
+  "dataTypeOrd": "01vector",
+  "standardNameObject": {
+    "default": "ISO 19115 Sistema de Metadados dos Açores",
+    "langpor": "ISO 19115 Sistema de Metadados dos Açores"
+  },
+  "standardVersionObject": {
+    "default": "V. 1.2",
+    "langpor": "V. 1.2"
+  },
+  "resourceTypeNameObject": {
+    "default": "Conjunto de dados geográficos",
+    "langpor": "Conjunto de dados geográficos"
+  },
+  "indexingDate": 1796630933364,
+  "dateStamp": "2026-04-12T23:00:00.000Z",
+  "mainLanguage": "por",
+  "cl_characterSet": [
+    {
+      "key": "utf8",
+      "default": "UTF8",
+      "langpor": "UTF8",
+      "link": "http://www.isotc211.org/2005/resources/Codelist/gmxCodelists.xml#MD_CharacterSetCode",
+      "text": "utf8"
+    }
+  ],
+  "resourceType": [
+    "dataset"
+  ],
+  "OrgObject": {
+    "default": "Agência Portuguesa do Ambiente, I.P.",
+    "langpor": "Agência Portuguesa do Ambiente, I.P."
+  },
+  "pointOfContactOrgObject": {
+    "default": "Agência Portuguesa do Ambiente, I.P.",
+    "langpor": "Agência Portuguesa do Ambiente, I.P."
+  },
+  "contact": [
+    {
+      "organisationObject": {
+        "default": "Agência Portuguesa do Ambiente, I.P.",
+        "langpor": "Agência Portuguesa do Ambiente, I.P."
+      },
+      "role": "pointOfContact",
+      "email": "sniamb@apambiente.pt",
+      "website": "",
+      "logo": "",
+      "individual": "SNIAmb",
+      "position": "",
+      "phone": "00351214728200",
+      "address": "Rua da Murgueira, 9/9A - Zambujal Ap. 7585, Amadora, 2611-865, Portugal"
+    }
+  ],
+  "cl_hierarchyLevel": [
+    {
+      "key": "dataset",
+      "default": "Conjunto de dados",
+      "langpor": "Conjunto de dados",
+      "link": "http://www.isotc211.org/2005/resources/Codelist/gmxCodelists.xml#MD_ScopeCode",
+      "text": "dataset"
+    }
+  ],
+  "cl_topologyLevel": [
+    {
+      "key": "geometryOnly",
+      "default": "Apenas geometria",
+      "langpor": "Apenas geometria",
+      "link": "http://www.isotc211.org/2005/resources/Codelist/gmxCodelists.xml#MD_TopologyLevelCode",
+      "text": "geometryOnly"
+    }
+  ],
+  "cl_geometricObjectType": [
+    {
+      "key": "composite",
+      "default": "Composição",
+      "langpor": "Composição",
+      "link": "http://www.isotc211.org/2005/resources/Codelist/gmxCodelists.xml#MD_GeometricObjectTypeCode",
+      "text": "composite"
+    }
+  ],
+  "cl_presentationForm": [
+    {
+      "key": "mapDigital",
+      "default": "Mapa digital",
+      "langpor": "Mapa digital",
+      "link": "http://www.isotc211.org/2005/resources/Codelist/gmxCodelists.xml#CI_PresentationFormCode",
+      "text": "mapDigital"
+    }
+  ],
+  "cl_maintenanceAndUpdateFrequency": [
+    {
+      "key": "notPlanned",
+      "default": "Não planeado",
+      "langpor": "Não planeado",
+      "link": "http://www.isotc211.org/2005/resources/Codelist/gmxCodelists.xml#MD_MaintenanceFrequencyCode",
+      "text": "notPlanned"
+    }
+  ],
+  "cl_classification": [
+    {
+      "key": "unclassified",
+      "default": "Não classificado",
+      "langpor": "Não classificado",
+      "link": "http://www.isotc211.org/2005/resources/Codelist/gmxCodelists.xml#MD_ClassificationCode",
+      "text": "unclassified"
+    }
+  ],
+  "cl_accessConstraints": [
+    {
+      "key": "otherRestrictions",
+      "default": "Outras restrições",
+      "langpor": "Outras restrições",
+      "link": "http://standards.iso.org/ittf/PubliclyAvailableStandards/ISO_19139_Schemas/resources/codelist/gmxCodelists.xml#MD_RestrictionCode",
+      "text": "otherRestrictions"
+    }
+  ],
+  "cl_spatialRepresentationType": [
+    {
+      "key": "vector",
+      "default": "Vetorial",
+      "langpor": "Vetorial",
+      "link": "http://standards.iso.org/ittf/PubliclyAvailableStandards/ISO_19139_Schemas/resources/codelist/gmxCodelists.xml#MD_SpatialRepresentationTypeCode",
+      "text": "vector"
+    }
+  ],
+  "cl_function": [
+    {
+      "key": "download",
+      "default": "Download",
+      "langpor": "Download",
+      "link": "http://www.isotc211.org/2005/resources/Codelist/gmxCodelists.xml#CI_OnLineFunctionCode",
+      "text": "download"
+    }
+  ],
+  "resourceTitleObject": {
+    "default": "Carta de zonas inundáveis - Portugal continental - Limite da área de inundação",
+    "langpor": "Carta de zonas inundáveis - Portugal continental - Limite da área de inundação"
+  },
+  "publicationDateForResource": [
+    "2023-08-17"
+  ],
+  "publicationYearForResource": "2023",
+  "publicationMonthForResource": "2023-08",
+  "resourceDate": [
+    {
+      "type": "publication",
+      "date": "2023-08-16T23:00:00.000Z"
+    }
+  ],
+  "resourceTemporalDateRange": [
+    {
+      "gte": "2023-08-16T23:00:00.000Z",
+      "lte": "2023-08-16T23:00:00.000Z"
+    }
+  ],
+  "resourceIdentifier": [
+    {
+      "code": "4CB15A83-E33C-416E-B701-27410DB7C6F9",
+      "codeSpace": "http://id.igeo.pt/cdg/",
+      "link": ""
+    },
+    {
+      "code": "geoapagreen.geoapagreendata.d312_apa_ai_2c_limite_pc",
+      "codeSpace": "",
+      "link": ""
+    }
+  ],
+  "resourceAbstractObject": {
+    "default": "Este conjunto de dados integra os Conjuntos de Dados de Elevado Valor/HVD identificados de acordo com o Regulamento de Execução n.º 2023/138 da Diretiva (UE) 2019/1024, relativa aos dados abertos e à reutilização de informações do setor público.\nA Directiva 2007/60/CE, relativa à avaliação e gestão dos riscos de inundações (2º Ciclo), estabelece que os Estados-Membro devem elaborar cartas de zonas inundáveis e cartas de riscos de associadas a diferentes cenários de inundações, de modo a disporem de um instrumento de informação eficaz, bem como de uma base valiosa para estabelecer prioridades e para tomar decisões técnicas, financeiras e políticas em matéria de gestão de riscos de inundações.\nO serviço de visualização (WMS) disponivel em \"sniambgeoogc.apambiente.pt\", permite o acesso à informação classificada e com a simbologia oficial do tema.",
+    "langpor": "Este conjunto de dados integra os Conjuntos de Dados de Elevado Valor/HVD identificados de acordo com o Regulamento de Execução n.º 2023/138 da Diretiva (UE) 2019/1024, relativa aos dados abertos e à reutilização de informações do setor público.\nA Directiva 2007/60/CE, relativa à avaliação e gestão dos riscos de inundações (2º Ciclo), estabelece que os Estados-Membro devem elaborar cartas de zonas inundáveis e cartas de riscos de associadas a diferentes cenários de inundações, de modo a disporem de um instrumento de informação eficaz, bem como de uma base valiosa para estabelecer prioridades e para tomar decisões técnicas, financeiras e políticas em matéria de gestão de riscos de inundações.\nO serviço de visualização (WMS) disponivel em \"sniambgeoogc.apambiente.pt\", permite o acesso à informação classificada e com a simbologia oficial do tema."
+  },
+  "cl_resourceCharacterSet": [
+    {
+      "key": "utf8",
+      "default": "UTF8",
+      "langpor": "UTF8",
+      "link": "http://www.isotc211.org/2005/resources/Codelist/gmxCodelists.xml#MD_CharacterSetCode",
+      "text": "utf8"
+    }
+  ],
+  "OrgForResourceObject": {
+    "default": "Agência Portuguesa do Ambiente, I.P.",
+    "langpor": "Agência Portuguesa do Ambiente, I.P."
+  },
+  "pointOfContactOrgForResourceObject": {
+    "default": "Agência Portuguesa do Ambiente, I.P.",
+    "langpor": "Agência Portuguesa do Ambiente, I.P."
+  },
+  "contactForResource": [
+    {
+      "organisationObject": {
+        "default": "Agência Portuguesa do Ambiente, I.P.",
+        "langpor": "Agência Portuguesa do Ambiente, I.P."
+      },
+      "role": "pointOfContact",
+      "email": "sniamb@apambiente.pt",
+      "website": "",
+      "logo": "",
+      "individual": "SNIAmb",
+      "position": "",
+      "phone": "00351214728200",
+      "address": "Rua da Murgueira, 9/9A - Zambujal Ap. 7585, Amadora, 2611-865, Portugal"
+    }
+  ],
+  "resourceCreditObject": [
+    {
+      "default": "Agência Portuguesa do Ambiente, I.P.",
+      "langpor": "Agência Portuguesa do Ambiente, I.P."
+    }
+  ],
+  "hasOverview": "false",
+  "resourceLanguage": [
+    "por"
+  ],
+  "inspireThemeNumber": "0",
+  "hasInspireTheme": "false",
+  "tag": [
+    {
+      "default": "Portugal continental",
+      "langpor": "Portugal continental"
+    },
+    {
+      "default": "Período",
+      "langpor": "Período"
+    },
+    {
+      "default": "Retorno",
+      "langpor": "Retorno"
+    },
+    {
+      "default": "Área",
+      "langpor": "Área"
+    },
+    {
+      "default": "Inundação",
+      "langpor": "Inundação"
+    },
+    {
+      "default": "APA",
+      "langpor": "APA"
+    },
+    {
+      "default": "INSPIRE",
+      "langpor": "INSPIRE"
+    },
+    {
+      "default": "Downloadable Data",
+      "langpor": "Downloadable Data"
+    },
+    {
+      "default": "infoMapAccessService",
+      "langpor": "infoMapAccessService"
+    },
+    {
+      "default": "infoFeatureAccessService",
+      "langpor": "infoFeatureAccessService"
+    },
+    {
+      "default": "2º Ciclo",
+      "langpor": "2º Ciclo"
+    },
+    {
+      "default": "HVD",
+      "langpor": "HVD"
+    },
+    {
+      "default": "Flood hazard areas (Floods Directive)",
+      "langpor": "Flood hazard areas (Floods Directive)"
+    },
+    {
+      "default": "INSPIRECORE",
+      "langpor": "INSPIRECORE"
+    },
+    {
+      "default": "Cartografia Oficial",
+      "langpor": "Cartografia Oficial"
+    },
+    {
+      "default": "Nacional",
+      "langpor": "Nacional"
+    },
+    {
+      "default": "PT1",
+      "langpor": "PT1"
+    }
+  ],
+  "tagNumber": "17",
+  "isOpenData": "false",
+  "keywordType-place": [
+    {
+      "default": "PT1",
+      "langpor": "PT1"
+    }
+  ],
+  "th_otherKeywords-Number": "12",
+  "th_otherKeywords-": [
+    {
+      "default": "Portugal continental",
+      "langpor": "Portugal continental"
+    },
+    {
+      "default": "Período",
+      "langpor": "Período"
+    },
+    {
+      "default": "Retorno",
+      "langpor": "Retorno"
+    },
+    {
+      "default": "Área",
+      "langpor": "Área"
+    },
+    {
+      "default": "Inundação",
+      "langpor": "Inundação"
+    },
+    {
+      "default": "APA",
+      "langpor": "APA"
+    },
+    {
+      "default": "INSPIRE",
+      "langpor": "INSPIRE"
+    },
+    {
+      "default": "Downloadable Data",
+      "langpor": "Downloadable Data"
+    },
+    {
+      "default": "infoMapAccessService",
+      "langpor": "infoMapAccessService"
+    },
+    {
+      "default": "infoFeatureAccessService",
+      "langpor": "infoFeatureAccessService"
+    },
+    {
+      "default": "2º Ciclo",
+      "langpor": "2º Ciclo"
+    },
+    {
+      "default": "HVD",
+      "langpor": "HVD"
+    }
+  ],
+  "th_INSPIREprioritydatasetNumber": "1",
+  "th_INSPIREprioritydataset": [
+    {
+      "default": "Flood hazard areas (Floods Directive)",
+      "langpor": "Flood hazard areas (Floods Directive)"
+    }
+  ],
+  "th_OptionsNumber": "2",
+  "th_Options": [
+    {
+      "default": "INSPIRECORE",
+      "langpor": "INSPIRECORE"
+    },
+    {
+      "default": "Cartografia Oficial",
+      "langpor": "Cartografia Oficial"
+    }
+  ],
+  "th_SpatialscopeNumber": "1",
+  "th_Spatialscope": [
+    {
+      "default": "Nacional",
+      "langpor": "Nacional"
+    }
+  ],
+  "allKeywords": {
+    "th_otherKeywords-": {
+      "title": "otherKeywords-",
+      "theme": "",
+      "keywords": [
+        {
+          "default": "Portugal continental",
+          "langpor": "Portugal continental"
+        },
+        {
+          "default": "Período",
+          "langpor": "Período"
+        },
+        {
+          "default": "Retorno",
+          "langpor": "Retorno"
+        },
+        {
+          "default": "Área",
+          "langpor": "Área"
+        },
+        {
+          "default": "Inundação",
+          "langpor": "Inundação"
+        },
+        {
+          "default": "APA",
+          "langpor": "APA"
+        },
+        {
+          "default": "INSPIRE",
+          "langpor": "INSPIRE"
+        },
+        {
+          "default": "Downloadable Data",
+          "langpor": "Downloadable Data"
+        },
+        {
+          "default": "infoMapAccessService",
+          "langpor": "infoMapAccessService"
+        },
+        {
+          "default": "infoFeatureAccessService",
+          "langpor": "infoFeatureAccessService"
+        },
+        {
+          "default": "2º Ciclo",
+          "langpor": "2º Ciclo"
+        },
+        {
+          "default": "HVD",
+          "langpor": "HVD"
+        }
+      ]
+    },
+    "th_INSPIREprioritydataset": {
+      "multilingualTitle": {
+        "default": "INSPIRE priority data set",
+        "langpor": "INSPIRE priority data set"
+      },
+      "theme": "",
+      "keywords": [
+        {
+          "default": "Flood hazard areas (Floods Directive)",
+          "langpor": "Flood hazard areas (Floods Directive)"
+        }
+      ]
+    },
+    "th_Options": {
+      "multilingualTitle": {
+        "default": "Options",
+        "langpor": "Options"
+      },
+      "theme": "",
+      "keywords": [
+        {
+          "default": "INSPIRECORE",
+          "langpor": "INSPIRECORE"
+        },
+        {
+          "default": "Cartografia Oficial",
+          "langpor": "Cartografia Oficial"
+        }
+      ]
+    },
+    "th_Spatialscope": {
+      "multilingualTitle": {
+        "default": "Spatial scope",
+        "langpor": "Spatial scope"
+      },
+      "theme": "",
+      "keywords": [
+        {
+          "default": "Nacional",
+          "langpor": "Nacional"
+        }
+      ]
+    }
+  },
+  "cl_topic": [
+    {
+      "key": "environment",
+      "default": "Ambiente",
+      "langpor": "Ambiente"
+    },
+    {
+      "key": "inlandWaters",
+      "default": "Águas interiores",
+      "langpor": "Águas interiores"
+    }
+  ],
+  "resolutionScaleDenominator": [
+    "25000"
+  ],
+  "maintenance": [
+    {
+      "frequency": "notPlanned"
+    }
+  ],
+  "MD_ConstraintsUseLimitationObject": [
+    {
+      "default": "Sem restrições",
+      "langpor": "Sem restrições"
+    }
+  ],
+  "MD_LegalConstraintsOtherConstraintsObject": [
+    {
+      "default": "Acesso público sem restrições",
+      "langpor": "Acesso público sem restrições",
+      "link": "http://inspire.ec.europa.eu/metadata-codelist/LimitationsOnPublicAccess/noLimitations"
+    },
+    {
+      "default": "Sem restrições",
+      "langpor": "Sem restrições"
+    }
+  ],
+  "licenseObject": [
+    {
+      "default": "Acesso público sem restrições",
+      "langpor": "Acesso público sem restrições",
+      "link": "http://inspire.ec.europa.eu/metadata-codelist/LimitationsOnPublicAccess/noLimitations"
+    },
+    {
+      "default": "Sem restrições",
+      "langpor": "Sem restrições"
+    }
+  ],
+  "extentIdentifierObject": [
+    {
+      "default": "PT1",
+      "langpor": "PT1"
+    }
+  ],
+  "geom": [
+    {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -9.51,
+            36.96
+          ],
+          [
+            -6.19,
+            36.96
+          ],
+          [
+            -6.19,
+            42.15
+          ],
+          [
+            -9.51,
+            42.15
+          ],
+          [
+            -9.51,
+            36.96
+          ]
+        ]
+      ]
+    }
+  ],
+  "location": "39.555,-7.85",
+  "coordinateSystem": [
+    "3763",
+    "EPSG:4258"
+  ],
+  "crsDetails": [
+    {
+      "code": "3763",
+      "codeSpace": "EPSG",
+      "name": "3763",
+      "url": ""
+    },
+    {
+      "code": "EPSG:4258",
+      "codeSpace": "",
+      "name": "EPSG:4258",
+      "url": "http://www.opengis.net/def/crs/EPSG/0/4258"
+    }
+  ],
+  "specificationConformance": [
+    {
+      "title": "REGULAMENTO (UE) N. o 1089/2010 DA COMISSÃO de 23 de Novembro de 2010 que estabelece as disposições de execução da Directiva 2007/2/CE do Parlamento Europeu e do Conselho relativamente à interoperabilidade dos conjuntos e serviços de dados geográficos",
+      "date": "2010-12-08",
+      "explanation": "Ver a especificação citada.",
+      "pass": "false"
+    }
+  ],
+  "conformTo_REGULAMENTOUENo10892010DACOMISSOde23deNovembrode2010queestabeleceasdisposiesdeexecuodaDirectiva20072CEdoParlamentoEuropeuedoConselhorelativamenteinteroperabilidadedosconjuntoseserviosdedadosgeogrficos": "false",
+  "lineageObject": {
+    "default": "2ª versão",
+    "langpor": "2ª versão"
+  },
+  "format": [
+    "Shapefile",
+    "WMS",
+    "WFS"
+  ],
+  "linkUrl": [
+    "https://sniambgeoviewer.apambiente.pt/Geodocs/shpzips/d312_apa_ai_2c_limite_pc.zip",
+    "https://inspire.apambiente.pt/getogc/services/INSPIRE/NZ_Diretiva200760CE_ptcont_20/MapServer/WMSServer?request=GetCapabilities&service=WMS",
+    "https://sniambgeoogc.apambiente.pt/getogc/services/SNIAmb/Diretiva200760CE_2c/MapServer/WMSServer?request=GetCapabilities&service=WMS",
+    "https://inspire.apambiente.pt/getogc/services/INSPIRE/NZ_Diretiva200760CE_ptcont_20/MapServer/WFSServer?request=GetCapabilities&service=WFS"
+  ],
+  "linkUrlProtocol": [
+    "https://sniambgeoviewer.apambiente.pt/Geodocs/shpzips/d312_apa_ai_2c_limite_pc.zip",
+    "https://inspire.apambiente.pt/getogc/services/INSPIRE/NZ_Diretiva200760CE_ptcont_20/MapServer/WMSServer?request=GetCapabilities&service=WMS",
+    "https://sniambgeoogc.apambiente.pt/getogc/services/SNIAmb/Diretiva200760CE_2c/MapServer/WMSServer?request=GetCapabilities&service=WMS",
+    "https://inspire.apambiente.pt/getogc/services/INSPIRE/NZ_Diretiva200760CE_ptcont_20/MapServer/WFSServer?request=GetCapabilities&service=WFS"
+  ],
+  "link": [
+    {
+      "hash": "153acb437728dddbe1140f375dde6949",
+      "idx": 1,
+      "protocol": "",
+      "mimeType": "",
+      "urlObject": {
+        "default": "https://sniambgeoviewer.apambiente.pt/Geodocs/shpzips/d312_apa_ai_2c_limite_pc.zip",
+        "langpor": "https://sniambgeoviewer.apambiente.pt/Geodocs/shpzips/d312_apa_ai_2c_limite_pc.zip"
+      },
+      "descriptionObject": {
+        "default": "accessPoint",
+        "langpor": "accessPoint",
+        "link": "http://inspire.ec.europa.eu/metadata-codelist/OnLineDescriptionCode/accessPoint"
+      },
+      "function": "download",
+      "applicationProfile": "",
+      "group": 0
+    },
+    {
+      "hash": "99f1da431b34ef067cde746e14be62f7",
+      "idx": 2,
+      "protocol": "",
+      "mimeType": "",
+      "urlObject": {
+        "default": "https://inspire.apambiente.pt/getogc/services/INSPIRE/NZ_Diretiva200760CE_ptcont_20/MapServer/WMSServer?request=GetCapabilities&service=WMS",
+        "langpor": "https://inspire.apambiente.pt/getogc/services/INSPIRE/NZ_Diretiva200760CE_ptcont_20/MapServer/WMSServer?request=GetCapabilities&service=WMS"
+      },
+      "descriptionObject": {
+        "default": "accessPoint",
+        "langpor": "accessPoint",
+        "link": "http://inspire.ec.europa.eu/metadata-codelist/OnLineDescriptionCode/accessPoint"
+      },
+      "function": "",
+      "applicationProfile": "",
+      "group": 0
+    },
+    {
+      "hash": "f8ce98d4abe3c0e723692896213a4eb3",
+      "idx": 3,
+      "protocol": "",
+      "mimeType": "",
+      "urlObject": {
+        "default": "https://sniambgeoogc.apambiente.pt/getogc/services/SNIAmb/Diretiva200760CE_2c/MapServer/WMSServer?request=GetCapabilities&service=WMS",
+        "langpor": "https://sniambgeoogc.apambiente.pt/getogc/services/SNIAmb/Diretiva200760CE_2c/MapServer/WMSServer?request=GetCapabilities&service=WMS"
+      },
+      "function": "",
+      "applicationProfile": "",
+      "group": 0
+    },
+    {
+      "hash": "4d839bbefd586b2e733f2290607a9fba",
+      "idx": 4,
+      "protocol": "",
+      "mimeType": "",
+      "urlObject": {
+        "default": "https://inspire.apambiente.pt/getogc/services/INSPIRE/NZ_Diretiva200760CE_ptcont_20/MapServer/WFSServer?request=GetCapabilities&service=WFS",
+        "langpor": "https://inspire.apambiente.pt/getogc/services/INSPIRE/NZ_Diretiva200760CE_ptcont_20/MapServer/WFSServer?request=GetCapabilities&service=WFS"
+      },
+      "function": "",
+      "applicationProfile": "",
+      "group": 0
+    }
+  ],
+  "recordGroup": "bfe53aa5-5593-45be-9acb-df7c4063d4db",
+  "recordOwner": "admin admin",
+  "uuid": "bfe53aa5-5593-45be-9acb-df7c4063d4db",
+  "harvesterUuid": "0e20518b-3811-438b-852a-03c80b428316",
+  "displayOrder": "0",
+  "groupPublishedId": "1",
+  "popularity": 22,
+  "userinfo": "admin|admin|admin|Administrator",
+  "groupPublished": "all",
+  "isPublishedToAll": "true",
+  "record": "record",
+  "draft": "n",
+  "changeDate": "2026-04-12T23:00:00Z",
+  "id": "16049",
+  "createDate": "2026-04-12T23:00:00Z",
+  "isPublishedToIntranet": "false",
+  "owner": "1",
+  "groupOwner": "2",
+  "logo": "/images/logos/0e20518b-3811-438b-852a-03c80b428316.png",
+  "hasxlinks": "false",
+  "featureOfRecord": "record",
+  "isPublishedToGuest": "false",
+  "extra": "null",
+  "documentStandard": "iso19139",
+  "valid": "-1",
+  "isTemplate": "n",
+  "rating": "0",
+  "isHarvested": "true",
+  "userSavedCount": "0",
+  "sourceCatalogue": "0e20518b-3811-438b-852a-03c80b428316"
+}

@@ -1,0 +1,3537 @@
+{
+  "abruf_utc": "2026-12-08T20:30:42+00:00",
+  "vorgabe": {
+    "adresse": "Rua de Monsantel 5, 6060-084 Monsanto, Portugal",
+    "gps_wgs84": [
+      40.0535585,
+      -7.1334529
+    ],
+    "distrito": "Castelo Branco",
+    "concelho": "Idanha-a-Nova",
+    "freguesia": "Monsanto e Idanha-a-Velha",
+    "dicofre": "050520",
+    "nic": "AAA001303314",
+    "inspire_id": "PT.DGT.CP.AAA001303314",
+    "hist_katasterreferenz": "050520_N_6",
+    "amtliche_flaeche_m2": 8838,
+    "bbox_wgs84": [
+      -7.134047,
+      40.052746,
+      -7.132735,
+      40.05391
+    ]
+  },
+  "grundstueck": {
+    "attribute_api": {
+      "inspireid": "PT.DGT.CP.AAA001303314",
+      "label": "AAA 001 303 314",
+      "nationalcadastralreference": "AAA001303314",
+      "areavalue": 8838.0,
+      "validfrom": null,
+      "validto": null,
+      "beginlifespanversion": "2023-11-21T00:00:00+00:00",
+      "endlifespanversion": null,
+      "administrativeunit": "050520",
+      "id": 1228473238
+    },
+    "validierung": {
+      "nic_treffer": 1,
+      "nic_api": "AAA001303314",
+      "nic_stimmt": true,
+      "inspire_id_stimmt": true,
+      "dicofre_api": "050520",
+      "dicofre_stimmt": true,
+      "areavalue_api_m2": 8838.0,
+      "flaeche_geometrie_epsg3763_m2": 8837.7,
+      "abweichung_geometrie_vs_amtlich_prozent": -0.003,
+      "umfang_m": 395.63,
+      "geometrie_gueltig": true,
+      "geometrietyp": "MultiPolygon",
+      "anzahl_teilflaechen": 1,
+      "anzahl_stuetzpunkte": 38,
+      "bbox_api_wgs84": [
+        -7.134046,
+        40.052747,
+        -7.132736,
+        40.053909
+      ],
+      "bbox_vorgabe_wgs84": [
+        -7.134047,
+        40.052746,
+        -7.132735,
+        40.05391
+      ],
+      "bbox_max_abweichung_grad": 1e-06,
+      "gps_punkt_im_polygon": true,
+      "gps_distanz_zum_polygon_m": 0.0,
+      "gps_distanz_zum_schwerpunkt_m": 25.96,
+      "schwerpunkt_wgs84": [
+        40.053360867649076,
+        -7.133290342820089
+      ],
+      "beginlifespanversion": "2023-11-21T00:00:00+00:00"
+    },
+    "geometrie_datei": "processed/property.geojson"
+  },
+  "verwaltung": {
+    "freguesias": {
+      "status": "ok",
+      "treffer": {
+        "ogc_fid": {
+          "0": 942
+        },
+        "dtmnfr": {
+          "0": "050520"
+        },
+        "freguesia": {
+          "0": "União das freguesias de Monsanto e Idanha-a-Velha"
+        },
+        "municipio": {
+          "0": "Idanha-a-Nova"
+        },
+        "distrito_ilha": {
+          "0": "Castelo Branco"
+        },
+        "nuts3_cod": {
+          "0": "195"
+        },
+        "nuts3": {
+          "0": "Beira Baixa"
+        },
+        "nuts2": {
+          "0": "Centro"
+        },
+        "nuts1": {
+          "0": "Continente"
+        },
+        "area_ha": {
+          "0": 15273.05
+        },
+        "perimetro_km": {
+          "0": 88
+        },
+        "designacao_simplificada": {
+          "0": "Monsanto e Idanha-a-Velha"
+        },
+        "_fid": {
+          "0": 942
+        }
+      }
+    },
+    "municipios": {
+      "status": "ok",
+      "treffer": {
+        "ogc_fid": {
+          "0": 64
+        },
+        "dtmn": {
+          "0": "0505"
+        },
+        "municipio": {
+          "0": "Idanha-a-Nova"
+        },
+        "distrito_ilha": {
+          "0": "Castelo Branco"
+        },
+        "nuts3_cod": {
+          "0": "195"
+        },
+        "nuts3": {
+          "0": "Beira Baixa"
+        },
+        "nuts2": {
+          "0": "Centro"
+        },
+        "nuts1": {
+          "0": "Continente"
+        },
+        "area_ha": {
+          "0": 141633.51
+        },
+        "perimetro_km": {
+          "0": 212
+        },
+        "n_freguesias": {
+          "0": 13
+        },
+        "_fid": {
+          "0": 64
+        }
+      }
+    }
+  },
+  "dgt_ogc_layer": {
+    "crus": {
+      "collection": "crus",
+      "thema": "Planungsrecht (CRUS)",
+      "suchpuffer_m": 300,
+      "request_url": "https://ogcapi.dgterritorio.gov.pt/collections/crus/items?f=json&limit=1000&bbox=-7.137560%2C40.050045%2C-7.129227%2C40.056611",
+      "timeStamp": "2026-12-08T20:30:47.913762Z",
+      "status": "ueberschneidung",
+      "pages": 1,
+      "numberMatched": 5,
+      "numberReturned_total": 5,
+      "n_features_im_suchraum": 5,
+      "klassen_im_grundstueck": [
+        {
+          "klasse": "Solo Rústico | Espaço Agrícola | Espaços Agrícolas - Produção",
+          "n_objekte": 1,
+          "min_distanz_m": 0.0,
+          "flaeche_m2": 1609.2,
+          "anteil_prozent": 18.21
+        },
+        {
+          "klasse": "Solo Rústico | Espaço Florestal | Espaço Agro-florestal",
+          "n_objekte": 2,
+          "min_distanz_m": 0.0,
+          "flaeche_m2": 7228.5,
+          "anteil_prozent": 81.79
+        }
+      ],
+      "umgebung": [
+        {
+          "klasse": "Solo Rústico | Espaço Agrícola | Espaços Agrícolas - Uso ou Aptidão Agrícola",
+          "n_objekte": 1,
+          "min_distanz_m": 47.7
+        },
+        {
+          "klasse": "Solo Rústico | Espaço Florestal | Espaços Florestais - Produção",
+          "n_objekte": 1,
+          "min_distanz_m": 246.3
+        }
+      ],
+      "class_fields": [
+        "classe_2021",
+        "categoria_2021",
+        "designacao_no_plano"
+      ],
+      "geometrietyp": [
+        "Polygon"
+      ],
+      "layer_gesamt_flaeche_m2": 8837.7,
+      "layer_gesamt_anteil_prozent": 100.0,
+      "abdeckung_hinweis": "Summe der Klassen > 100 % deutet auf überlappende Polygone unterschiedlicher Klassen hin (keine Doppelzählung innerhalb einer Klasse).",
+      "min_distanz_m": 0.0
+    },
+    "ran": {
+      "collection": "srup_ran",
+      "thema": "RAN",
+      "suchpuffer_m": 300,
+      "request_url": "https://ogcapi.dgterritorio.gov.pt/collections/srup_ran/items?f=json&limit=1000&bbox=-7.137560%2C40.050045%2C-7.129227%2C40.056611",
+      "timeStamp": "2026-12-08T20:30:48.594578Z",
+      "status": "ueberschneidung",
+      "pages": 1,
+      "numberMatched": 1,
+      "numberReturned_total": 1,
+      "n_features_im_suchraum": 1,
+      "klassen_im_grundstueck": [
+        {
+          "klasse": "RESERVA AGRÍCOLA NACIONAL | RAN de IDANHA-A-NOVA",
+          "n_objekte": 1,
+          "min_distanz_m": 0.0,
+          "flaeche_m2": 2998.7,
+          "anteil_prozent": 33.93
+        }
+      ],
+      "umgebung": [],
+      "class_fields": [
+        "tipologia",
+        "designacao"
+      ],
+      "geometrietyp": [
+        "Polygon"
+      ],
+      "layer_gesamt_flaeche_m2": 2998.7,
+      "layer_gesamt_anteil_prozent": 33.93,
+      "abdeckung_hinweis": "Summe der Klassen > 100 % deutet auf überlappende Polygone unterschiedlicher Klassen hin (keine Doppelzählung innerhalb einer Klasse).",
+      "min_distanz_m": 0.0
+    },
+    "ren": {
+      "collection": "srup_ren_areal",
+      "thema": "REN Flächen",
+      "suchpuffer_m": 300,
+      "request_url": "https://ogcapi.dgterritorio.gov.pt/collections/srup_ren_areal/items?f=json&limit=1000&bbox=-7.137560%2C40.050045%2C-7.129227%2C40.056611",
+      "timeStamp": "2026-12-08T20:30:51.825728Z",
+      "status": "keine_raeumliche_ueberschneidung",
+      "pages": 1,
+      "numberMatched": 0,
+      "numberReturned_total": 0,
+      "n_features_im_suchraum": 0,
+      "klassen_im_grundstueck": [],
+      "umgebung": [],
+      "class_fields": [],
+      "hinweis": "keine Objekte im Umkreis von 300 m; Collection im Concelho-Rechteck befüllt (3 Objekte)"
+    },
+    "ren_linear": {
+      "collection": "srup_ren_linear",
+      "thema": "REN Linien",
+      "suchpuffer_m": 300,
+      "request_url": "https://ogcapi.dgterritorio.gov.pt/collections/srup_ren_linear/items?f=json&limit=1000&bbox=-7.137560%2C40.050045%2C-7.129227%2C40.056611",
+      "timeStamp": "2026-12-08T20:31:08.117717Z",
+      "status": "keine_raeumliche_ueberschneidung",
+      "pages": 1,
+      "numberMatched": 0,
+      "numberReturned_total": 0,
+      "n_features_im_suchraum": 0,
+      "klassen_im_grundstueck": [],
+      "umgebung": [],
+      "class_fields": [],
+      "hinweis": "keine Objekte im Umkreis von 300 m; Collection im Concelho-Rechteck befüllt (1 Objekte)"
+    },
+    "cos": {
+      "collection": "cos2025v1",
+      "thema": "Bodennutzung COS2025",
+      "suchpuffer_m": 300,
+      "request_url": "https://ogcapi.dgterritorio.gov.pt/collections/cos2025v1/items?f=json&limit=1000&bbox=-7.137560%2C40.050045%2C-7.129227%2C40.056611",
+      "timeStamp": "2026-12-08T20:31:18.066716Z",
+      "status": "ueberschneidung",
+      "pages": 1,
+      "numberMatched": 22,
+      "numberReturned_total": 22,
+      "n_features_im_suchraum": 22,
+      "klassen_im_grundstueck": [
+        {
+          "klasse": "2.1.1.1 | Culturas temporárias de sequeiro e regadio",
+          "n_objekte": 7,
+          "min_distanz_m": 0.0,
+          "flaeche_m2": 4692.1,
+          "anteil_prozent": 53.09
+        },
+        {
+          "klasse": "2.2.3.1 | Olival em copa de baixa densidade",
+          "n_objekte": 5,
+          "min_distanz_m": 0.0,
+          "flaeche_m2": 4145.6,
+          "anteil_prozent": 46.91
+        }
+      ],
+      "umgebung": [
+        {
+          "klasse": "3.1.2.1 | Pastagens espontâneas",
+          "n_objekte": 3,
+          "min_distanz_m": 0.3
+        },
+        {
+          "klasse": "5.1.2.2 | Florestas de pinheiro manso",
+          "n_objekte": 1,
+          "min_distanz_m": 21.1
+        },
+        {
+          "klasse": "3.1.1.1 | Pastagens melhoradas",
+          "n_objekte": 2,
+          "min_distanz_m": 29.9
+        },
+        {
+          "klasse": "6.1.1.1 | Matos",
+          "n_objekte": 3,
+          "min_distanz_m": 166.6
+        },
+        {
+          "klasse": "7.1.3.1 | Vegetação esparsa",
+          "n_objekte": 1,
+          "min_distanz_m": 343.5
+        }
+      ],
+      "class_fields": [
+        "cos25v1_n4_c",
+        "cos25v1_n4_l"
+      ],
+      "geometrietyp": [
+        "Polygon"
+      ],
+      "layer_gesamt_flaeche_m2": 8837.7,
+      "layer_gesamt_anteil_prozent": 100.0,
+      "abdeckung_hinweis": "Summe der Klassen > 100 % deutet auf überlappende Polygone unterschiedlicher Klassen hin (keine Doppelzählung innerhalb einer Klasse).",
+      "min_distanz_m": 0.0
+    },
+    "cos2023": {
+      "collection": "cos2023v1",
+      "thema": "Bodennutzung COS2023",
+      "suchpuffer_m": 300,
+      "request_url": "https://ogcapi.dgterritorio.gov.pt/collections/cos2023v1/items?f=json&limit=1000&bbox=-7.137560%2C40.050045%2C-7.129227%2C40.056611",
+      "timeStamp": "2026-12-08T20:31:19.029926Z",
+      "status": "ueberschneidung",
+      "pages": 1,
+      "numberMatched": 21,
+      "numberReturned_total": 21,
+      "n_features_im_suchraum": 21,
+      "klassen_im_grundstueck": [
+        {
+          "klasse": "2.3.2.1 | Mosaicos culturais e parcelares complexos",
+          "n_objekte": 2,
+          "min_distanz_m": 0.0,
+          "flaeche_m2": 8837.7,
+          "anteil_prozent": 100.0
+        }
+      ],
+      "umgebung": [
+        {
+          "klasse": "3.1.2.1 | Pastagens espontâneas",
+          "n_objekte": 2,
+          "min_distanz_m": 0.3
+        },
+        {
+          "klasse": "2.2.3.1 | Olivais",
+          "n_objekte": 4,
+          "min_distanz_m": 4.5
+        },
+        {
+          "klasse": "5.1.2.2 | Florestas de pinheiro manso",
+          "n_objekte": 1,
+          "min_distanz_m": 21.1
+        },
+        {
+          "klasse": "3.1.1.1 | Pastagens melhoradas",
+          "n_objekte": 2,
+          "min_distanz_m": 29.9
+        },
+        {
+          "klasse": "2.1.1.1 | Culturas temporárias de sequeiro e regadio",
+          "n_objekte": 7,
+          "min_distanz_m": 98.5
+        },
+        {
+          "klasse": "2.3.1.3 | Culturas temporárias e/ou pastagens melhoradas associadas a olival",
+          "n_objekte": 1,
+          "min_distanz_m": 195.1
+        },
+        {
+          "klasse": "6.1.1.1 | Matos",
+          "n_objekte": 1,
+          "min_distanz_m": 284.3
+        },
+        {
+          "klasse": "7.1.3.1 | Vegetação esparsa",
+          "n_objekte": 1,
+          "min_distanz_m": 343.5
+        }
+      ],
+      "class_fields": [
+        "cos23_n4_c",
+        "cos23_n4_l"
+      ],
+      "geometrietyp": [
+        "Polygon"
+      ],
+      "layer_gesamt_flaeche_m2": 8837.7,
+      "layer_gesamt_anteil_prozent": 100.0,
+      "abdeckung_hinweis": "Summe der Klassen > 100 % deutet auf überlappende Polygone unterschiedlicher Klassen hin (keine Doppelzählung innerhalb einer Klasse).",
+      "min_distanz_m": 0.0
+    },
+    "cosc2025": {
+      "collection": "COSc2025",
+      "thema": "Bodennutzung konjunkturell 2025",
+      "suchpuffer_m": 300,
+      "status": "api_fehler",
+      "request_url": "https://ogcapi.dgterritorio.gov.pt/collections/COSc2025/items",
+      "pages": 0,
+      "numberMatched": null,
+      "numberReturned_total": 0,
+      "hinweis": "Abfrage fehlgeschlagen - KEINE Aussage über Vorhandensein möglich"
+    },
+    "wildfire": {
+      "collection": "srup_perigosidade_inc_rural",
+      "thema": "Waldbrandgefahr",
+      "suchpuffer_m": 300,
+      "request_url": "https://ogcapi.dgterritorio.gov.pt/collections/srup_perigosidade_inc_rural/items?f=json&limit=1000&bbox=-7.137560%2C40.050045%2C-7.129227%2C40.056611",
+      "timeStamp": "2026-12-08T20:31:20.364030Z",
+      "status": "ueberschneidung",
+      "pages": 1,
+      "numberMatched": 3,
+      "numberReturned_total": 3,
+      "n_features_im_suchraum": 3,
+      "klassen_im_grundstueck": [
+        {
+          "klasse": "Baixa",
+          "n_objekte": 1,
+          "min_distanz_m": 0.0,
+          "flaeche_m2": 8837.7,
+          "anteil_prozent": 100.0
+        }
+      ],
+      "umgebung": [
+        {
+          "klasse": "Média",
+          "n_objekte": 1,
+          "min_distanz_m": 296.8
+        },
+        {
+          "klasse": "Alta",
+          "n_objekte": 1,
+          "min_distanz_m": 331.7
+        }
+      ],
+      "class_fields": [
+        "tipologia"
+      ],
+      "geometrietyp": [
+        "Polygon"
+      ],
+      "layer_gesamt_flaeche_m2": 8837.7,
+      "layer_gesamt_anteil_prozent": 100.0,
+      "abdeckung_hinweis": "Summe der Klassen > 100 % deutet auf überlappende Polygone unterschiedlicher Klassen hin (keine Doppelzählung innerhalb einer Klasse).",
+      "min_distanz_m": 0.0
+    },
+    "sgifr_areas": {
+      "collection": "sgifr_areas",
+      "thema": "SGIFR Flächen",
+      "suchpuffer_m": 1000,
+      "request_url": "https://ogcapi.dgterritorio.gov.pt/collections/sgifr_areas/items?f=json&limit=1000&bbox=-7.145762%2C40.043743%2C-7.121039%2C40.062913",
+      "timeStamp": "2026-12-08T20:31:26.765009Z",
+      "status": "keine_raeumliche_ueberschneidung",
+      "pages": 1,
+      "numberMatched": 0,
+      "numberReturned_total": 0,
+      "n_features_im_suchraum": 0,
+      "klassen_im_grundstueck": [],
+      "umgebung": [],
+      "class_fields": [],
+      "hinweis": "keine Objekte im Umkreis von 1000 m; Collection im Concelho-Rechteck befüllt (50 Objekte)"
+    },
+    "sgifr_linhas": {
+      "collection": "sgifr_linhas",
+      "thema": "SGIFR Linien",
+      "suchpuffer_m": 1000,
+      "request_url": "https://ogcapi.dgterritorio.gov.pt/collections/sgifr_linhas/items?f=json&limit=1000&bbox=-7.145762%2C40.043743%2C-7.121039%2C40.062913",
+      "timeStamp": "2026-12-08T20:31:27.402050Z",
+      "status": "keine_daten_verfuegbar",
+      "pages": 1,
+      "numberMatched": 0,
+      "numberReturned_total": 0,
+      "n_features_im_suchraum": 0,
+      "klassen_im_grundstueck": [],
+      "umgebung": [],
+      "class_fields": [],
+      "hinweis": "Collection enthält im gesamten Concelho-Rechteck keine Objekte - Datenlücke möglich, NICHT als 'keine Auflage' zu werten"
+    },
+    "sgifr_pontos": {
+      "collection": "sgifr_pontos",
+      "thema": "SGIFR Punkte",
+      "suchpuffer_m": 1000,
+      "request_url": "https://ogcapi.dgterritorio.gov.pt/collections/sgifr_pontos/items?f=json&limit=1000&bbox=-7.145762%2C40.043743%2C-7.121039%2C40.062913",
+      "timeStamp": "2026-12-08T20:31:27.914459Z",
+      "status": "keine_daten_verfuegbar",
+      "pages": 1,
+      "numberMatched": 0,
+      "numberReturned_total": 0,
+      "n_features_im_suchraum": 0,
+      "klassen_im_grundstueck": [],
+      "umgebung": [],
+      "class_fields": [],
+      "hinweis": "Collection enthält im gesamten Concelho-Rechteck keine Objekte - Datenlücke möglich, NICHT als 'keine Auflage' zu werten"
+    },
+    "natura_zpe": {
+      "collection": "srup_zpe",
+      "thema": "Natura 2000 ZPE",
+      "suchpuffer_m": 5000,
+      "request_url": "https://ogcapi.dgterritorio.gov.pt/collections/srup_zpe/items?f=json&limit=1000&bbox=-7.192626%2C40.007720%2C-7.074252%2C40.098932",
+      "timeStamp": "2026-12-08T20:31:28.402039Z",
+      "status": "keine_raeumliche_ueberschneidung",
+      "pages": 1,
+      "numberMatched": 0,
+      "numberReturned_total": 0,
+      "n_features_im_suchraum": 0,
+      "klassen_im_grundstueck": [],
+      "umgebung": [],
+      "class_fields": [],
+      "hinweis": "keine Objekte im Umkreis von 5000 m; Collection im Concelho-Rechteck befüllt (1 Objekte)"
+    },
+    "natura_zec": {
+      "collection": "srup_zec",
+      "thema": "Natura 2000 ZEC",
+      "suchpuffer_m": 5000,
+      "request_url": "https://ogcapi.dgterritorio.gov.pt/collections/srup_zec/items?f=json&limit=1000&bbox=-7.192626%2C40.007720%2C-7.074252%2C40.098932",
+      "timeStamp": "2026-12-08T20:31:29.624177Z",
+      "status": "keine_daten_verfuegbar",
+      "pages": 1,
+      "numberMatched": 0,
+      "numberReturned_total": 0,
+      "n_features_im_suchraum": 0,
+      "klassen_im_grundstueck": [],
+      "umgebung": [],
+      "class_fields": [],
+      "hinweis": "Collection enthält im gesamten Concelho-Rechteck keine Objekte - Datenlücke möglich, NICHT als 'keine Auflage' zu werten"
+    },
+    "areas_protegidas": {
+      "collection": "srup_areas_protegidas",
+      "thema": "Schutzgebiete",
+      "suchpuffer_m": 5000,
+      "request_url": "https://ogcapi.dgterritorio.gov.pt/collections/srup_areas_protegidas/items?f=json&limit=1000&bbox=-7.192626%2C40.007720%2C-7.074252%2C40.098932",
+      "timeStamp": "2026-12-08T20:31:30.204650Z",
+      "status": "keine_raeumliche_ueberschneidung",
+      "pages": 1,
+      "numberMatched": 0,
+      "numberReturned_total": 0,
+      "n_features_im_suchraum": 0,
+      "klassen_im_grundstueck": [],
+      "umgebung": [],
+      "class_fields": [],
+      "hinweis": "keine Objekte im Umkreis von 5000 m; Collection im Concelho-Rechteck befüllt (2 Objekte)"
+    },
+    "arvores_areal": {
+      "collection": "srup_arvores_areal",
+      "thema": "Bäume öff. Interesse",
+      "suchpuffer_m": 1000,
+      "request_url": "https://ogcapi.dgterritorio.gov.pt/collections/srup_arvores_areal/items?f=json&limit=1000&bbox=-7.145762%2C40.043743%2C-7.121039%2C40.062913",
+      "timeStamp": "2026-12-08T20:31:31.452980Z",
+      "status": "keine_daten_verfuegbar",
+      "pages": 1,
+      "numberMatched": 0,
+      "numberReturned_total": 0,
+      "n_features_im_suchraum": 0,
+      "klassen_im_grundstueck": [],
+      "umgebung": [],
+      "class_fields": [],
+      "hinweis": "Collection enthält im gesamten Concelho-Rechteck keine Objekte - Datenlücke möglich, NICHT als 'keine Auflage' zu werten"
+    },
+    "arvores_point": {
+      "collection": "srup_arvores_point",
+      "thema": "Bäume öff. Interesse",
+      "suchpuffer_m": 1000,
+      "request_url": "https://ogcapi.dgterritorio.gov.pt/collections/srup_arvores_point/items?f=json&limit=1000&bbox=-7.145762%2C40.043743%2C-7.121039%2C40.062913",
+      "timeStamp": "2026-12-08T20:31:32.087989Z",
+      "status": "keine_daten_verfuegbar",
+      "pages": 1,
+      "numberMatched": 0,
+      "numberReturned_total": 0,
+      "n_features_im_suchraum": 0,
+      "klassen_im_grundstueck": [],
+      "umgebung": [],
+      "class_fields": [],
+      "hinweis": "Collection enthält im gesamten Concelho-Rechteck keine Objekte - Datenlücke möglich, NICHT als 'keine Auflage' zu werten"
+    },
+    "albufeiras": {
+      "collection": "srup_albufeiras",
+      "thema": "Stauseen (öff. Gewässer)",
+      "suchpuffer_m": 3000,
+      "request_url": "https://ogcapi.dgterritorio.gov.pt/collections/srup_albufeiras/items?f=json&limit=1000&bbox=-7.169194%2C40.025731%2C-7.097645%2C40.080923",
+      "timeStamp": "2026-12-08T20:31:32.598546Z",
+      "status": "keine_raeumliche_ueberschneidung",
+      "pages": 1,
+      "numberMatched": 0,
+      "numberReturned_total": 0,
+      "n_features_im_suchraum": 0,
+      "klassen_im_grundstueck": [],
+      "umgebung": [],
+      "class_fields": [],
+      "hinweis": "keine Objekte im Umkreis von 3000 m; Collection im Concelho-Rechteck befüllt (4 Objekte)"
+    },
+    "aquiferos": {
+      "collection": "srup_aquiferos",
+      "thema": "Trinkwasserfassungen",
+      "suchpuffer_m": 3000,
+      "request_url": "https://ogcapi.dgterritorio.gov.pt/collections/srup_aquiferos/items?f=json&limit=1000&bbox=-7.169194%2C40.025731%2C-7.097645%2C40.080923",
+      "timeStamp": "2026-12-08T20:31:33.829391Z",
+      "status": "keine_raeumliche_ueberschneidung",
+      "pages": 1,
+      "numberMatched": 0,
+      "numberReturned_total": 0,
+      "n_features_im_suchraum": 0,
+      "klassen_im_grundstueck": [],
+      "umgebung": [],
+      "class_fields": [],
+      "hinweis": "keine Objekte im Umkreis von 3000 m; Collection im Concelho-Rechteck befüllt (3 Objekte)"
+    },
+    "defesa_militar": {
+      "collection": "srup_defesa_militar",
+      "thema": "Militär",
+      "suchpuffer_m": 3000,
+      "request_url": "https://ogcapi.dgterritorio.gov.pt/collections/srup_defesa_militar/items?f=json&limit=1000&bbox=-7.169194%2C40.025731%2C-7.097645%2C40.080923",
+      "timeStamp": "2026-12-08T20:31:34.404779Z",
+      "status": "keine_daten_verfuegbar",
+      "pages": 1,
+      "numberMatched": 0,
+      "numberReturned_total": 0,
+      "n_features_im_suchraum": 0,
+      "klassen_im_grundstueck": [],
+      "umgebung": [],
+      "class_fields": [],
+      "hinweis": "Collection enthält im gesamten Concelho-Rechteck keine Objekte - Datenlücke möglich, NICHT als 'keine Auflage' zu werten"
+    },
+    "defesa_militar_zonas": {
+      "collection": "srup_defesa_militar_zonas",
+      "thema": "Militär Zonen",
+      "suchpuffer_m": 3000,
+      "request_url": "https://ogcapi.dgterritorio.gov.pt/collections/srup_defesa_militar_zonas/items?f=json&limit=1000&bbox=-7.169194%2C40.025731%2C-7.097645%2C40.080923",
+      "timeStamp": "2026-12-08T20:31:35.027613Z",
+      "status": "keine_daten_verfuegbar",
+      "pages": 1,
+      "numberMatched": 0,
+      "numberReturned_total": 0,
+      "n_features_im_suchraum": 0,
+      "klassen_im_grundstueck": [],
+      "umgebung": [],
+      "class_fields": [],
+      "hinweis": "Collection enthält im gesamten Concelho-Rechteck keine Objekte - Datenlücke möglich, NICHT als 'keine Auflage' zu werten"
+    },
+    "aeronautica": {
+      "collection": "srup_aeronautica",
+      "thema": "Luftfahrt",
+      "suchpuffer_m": 3000,
+      "request_url": "https://ogcapi.dgterritorio.gov.pt/collections/srup_aeronautica/items?f=json&limit=1000&bbox=-7.169194%2C40.025731%2C-7.097645%2C40.080923",
+      "timeStamp": "2026-12-08T20:31:35.498136Z",
+      "status": "keine_daten_verfuegbar",
+      "pages": 1,
+      "numberMatched": 0,
+      "numberReturned_total": 0,
+      "n_features_im_suchraum": 0,
+      "klassen_im_grundstueck": [],
+      "umgebung": [],
+      "class_fields": [],
+      "hinweis": "Collection enthält im gesamten Concelho-Rechteck keine Objekte - Datenlücke möglich, NICHT als 'keine Auflage' zu werten"
+    },
+    "marcos_geod": {
+      "collection": "srup_marcos_geod",
+      "thema": "Geodätische Marken",
+      "suchpuffer_m": 1000,
+      "request_url": "https://ogcapi.dgterritorio.gov.pt/collections/srup_marcos_geod/items?f=json&limit=1000&bbox=-7.145762%2C40.043743%2C-7.121039%2C40.062913",
+      "timeStamp": "2026-12-08T20:31:36.083966Z",
+      "status": "keine_raeumliche_ueberschneidung",
+      "pages": 1,
+      "numberMatched": 0,
+      "numberReturned_total": 0,
+      "n_features_im_suchraum": 0,
+      "klassen_im_grundstueck": [],
+      "umgebung": [],
+      "class_fields": [],
+      "hinweis": "keine Objekte im Umkreis von 1000 m; Collection im Concelho-Rechteck befüllt (172 Objekte)"
+    },
+    "rede_viaria_srup": {
+      "collection": "srup_rede_viaria",
+      "thema": "Straßen-Servitut",
+      "suchpuffer_m": 1000,
+      "request_url": "https://ogcapi.dgterritorio.gov.pt/collections/srup_rede_viaria/items?f=json&limit=1000&bbox=-7.145762%2C40.043743%2C-7.121039%2C40.062913",
+      "timeStamp": "2026-12-08T20:31:36.685218Z",
+      "status": "keine_raeumliche_ueberschneidung",
+      "pages": 1,
+      "numberMatched": 1,
+      "numberReturned_total": 1,
+      "n_features_im_suchraum": 1,
+      "klassen_im_grundstueck": [],
+      "umgebung": [
+        {
+          "klasse": "Itinerário Complementar (IC) | IC31",
+          "n_objekte": 1,
+          "min_distanz_m": 174.7
+        }
+      ],
+      "class_fields": [
+        "tipologia",
+        "designacao"
+      ],
+      "geometrietyp": [
+        "Polygon"
+      ],
+      "layer_gesamt_flaeche_m2": 0.0,
+      "layer_gesamt_anteil_prozent": 0.0,
+      "abdeckung_hinweis": "Summe der Klassen > 100 % deutet auf überlappende Polygone unterschiedlicher Klassen hin (keine Doppelzählung innerhalb einer Klasse).",
+      "min_distanz_m": 174.7
+    },
+    "rede_eletrica": {
+      "collection": "srup_rede_eletrica",
+      "thema": "Stromnetz (SRUP)",
+      "suchpuffer_m": 3000,
+      "request_url": "https://ogcapi.dgterritorio.gov.pt/collections/srup_rede_eletrica/items?f=json&limit=1000&bbox=-7.169194%2C40.025731%2C-7.097645%2C40.080923",
+      "timeStamp": "2026-12-08T20:31:37.521610Z",
+      "status": "keine_raeumliche_ueberschneidung",
+      "pages": 1,
+      "numberMatched": 0,
+      "numberReturned_total": 0,
+      "n_features_im_suchraum": 0,
+      "klassen_im_grundstueck": [],
+      "umgebung": [],
+      "class_fields": [],
+      "hinweis": "keine Objekte im Umkreis von 3000 m; Collection im Concelho-Rechteck befüllt (3 Objekte)"
+    },
+    "rede_ferroviaria": {
+      "collection": "srup_rede_ferroviaria",
+      "thema": "Bahn",
+      "suchpuffer_m": 5000,
+      "request_url": "https://ogcapi.dgterritorio.gov.pt/collections/srup_rede_ferroviaria/items?f=json&limit=1000&bbox=-7.192626%2C40.007720%2C-7.074252%2C40.098932",
+      "timeStamp": "2026-12-08T20:31:37.952869Z",
+      "status": "keine_daten_verfuegbar",
+      "pages": 1,
+      "numberMatched": 0,
+      "numberReturned_total": 0,
+      "n_features_im_suchraum": 0,
+      "klassen_im_grundstueck": [],
+      "umgebung": [],
+      "class_fields": [],
+      "hinweis": "Collection enthält im gesamten Concelho-Rechteck keine Objekte - Datenlücke möglich, NICHT als 'keine Auflage' zu werten"
+    },
+    "estradas": {
+      "collection": "estradas",
+      "thema": "Straßennetz",
+      "suchpuffer_m": 2000,
+      "request_url": "https://ogcapi.dgterritorio.gov.pt/collections/estradas/items?f=json&limit=1000&bbox=-7.157478%2C40.034736%2C-7.109342%2C40.071918",
+      "timeStamp": "2026-12-08T20:31:38.523040Z",
+      "status": "keine_raeumliche_ueberschneidung",
+      "pages": 1,
+      "numberMatched": 7,
+      "numberReturned_total": 7,
+      "n_features_im_suchraum": 7,
+      "klassen_im_grundstueck": [],
+      "umgebung": [
+        {
+          "klasse": "EN239#IC31",
+          "n_objekte": 5,
+          "min_distanz_m": 195.2
+        },
+        {
+          "klasse": "UNK",
+          "n_objekte": 2,
+          "min_distanz_m": 921.5
+        }
+      ],
+      "class_fields": [
+        "nome"
+      ],
+      "geometrietyp": [
+        "LineString"
+      ],
+      "min_distanz_m": 195.2
+    },
+    "linhas_agua": {
+      "collection": "linhas_agua",
+      "thema": "Gewässer",
+      "suchpuffer_m": 1000,
+      "request_url": "https://ogcapi.dgterritorio.gov.pt/collections/linhas_agua/items?f=json&limit=1000&bbox=-7.145762%2C40.043743%2C-7.121039%2C40.062913",
+      "timeStamp": "2026-12-08T20:31:39.155955Z",
+      "status": "keine_raeumliche_ueberschneidung",
+      "pages": 1,
+      "numberMatched": 2,
+      "numberReturned_total": 2,
+      "n_features_im_suchraum": 2,
+      "klassen_im_grundstueck": [],
+      "umgebung": [
+        {
+          "klasse": "UNK",
+          "n_objekte": 2,
+          "min_distanz_m": 274.4
+        }
+      ],
+      "class_fields": [
+        "namn1"
+      ],
+      "geometrietyp": [
+        "LineString"
+      ],
+      "min_distanz_m": 274.4
+    },
+    "curvas_nivel": {
+      "collection": "altimetria_curvas_nivel",
+      "thema": "Höhenlinien",
+      "suchpuffer_m": 150,
+      "request_url": "https://ogcapi.dgterritorio.gov.pt/collections/altimetria_curvas_nivel/items?f=json&limit=1000&bbox=-7.135803%2C40.051396%2C-7.130981%2C40.055260",
+      "timeStamp": "2026-12-08T20:31:40.822958Z",
+      "status": "keine_raeumliche_ueberschneidung",
+      "pages": 1,
+      "numberMatched": 1,
+      "numberReturned_total": 1,
+      "n_features_im_suchraum": 1,
+      "klassen_im_grundstueck": [],
+      "umgebung": [
+        {
+          "klasse": "450",
+          "n_objekte": 1,
+          "min_distanz_m": 63.1
+        }
+      ],
+      "class_fields": [
+        "h_ortometr"
+      ],
+      "geometrietyp": [
+        "LineString"
+      ],
+      "min_distanz_m": 63.1
+    },
+    "cotas": {
+      "collection": "altimetria_pontos",
+      "thema": "Höhenpunkte",
+      "suchpuffer_m": 1000,
+      "request_url": "https://ogcapi.dgterritorio.gov.pt/collections/altimetria_pontos/items?f=json&limit=1000&bbox=-7.145762%2C40.043743%2C-7.121039%2C40.062913",
+      "timeStamp": "2026-12-08T20:32:04.775858Z",
+      "status": "keine_raeumliche_ueberschneidung",
+      "pages": 1,
+      "numberMatched": 0,
+      "numberReturned_total": 0,
+      "n_features_im_suchraum": 0,
+      "klassen_im_grundstueck": [],
+      "umgebung": [],
+      "class_fields": [],
+      "hinweis": "keine Objekte im Umkreis von 1000 m; Collection im Concelho-Rechteck befüllt (1099 Objekte)"
+    }
+  },
+  "externe_wfs": {
+    "patrimonio_zep": {
+      "thema": "Denkmalschutz ZEP",
+      "quelle": "Património Cultural I.P.",
+      "suchpuffer_m": 5000,
+      "typename": "PatrimonioClassificadoEmViasClassificacao_Atlas_Patrimonio_Servicos:ZEP",
+      "request_url": "https://geo.patrimoniocultural.gov.pt/arcgis/services/PatrimonioClassificadoEmViasClassificacao/Atlas_Patrimonio_Servicos/MapServer/WFSServer?service=WFS&version=2.0.0&request=GetFeature&typeNames=PatrimonioClassificadoEmViasClassificacao_Atlas_Patrimonio_Servicos%3AZEP&bbox=40.00772024266181%2C-7.192625721119212%2C40.098932422318455%2C-7.0742518395192935%2Curn%3Aogc%3Adef%3Acrs%3AEPSG%3A%3A4326&outputFormat=GEOJSON&count=5000",
+      "status": "keine_raeumliche_ueberschneidung",
+      "numberReturned_total": 1,
+      "n_features_im_suchraum": 1,
+      "klassen_im_grundstueck": [],
+      "umgebung": [
+        {
+          "klasse": "Castelo e muralhas de Monsanto | --",
+          "n_objekte": 1,
+          "min_distanz_m": 2080.6
+        }
+      ],
+      "class_fields": [
+        "Designacao",
+        "Dip_ZEP"
+      ],
+      "geometrietyp": [
+        "Polygon"
+      ],
+      "layer_gesamt_flaeche_m2": 0.0,
+      "layer_gesamt_anteil_prozent": 0.0,
+      "abdeckung_hinweis": "Summe der Klassen > 100 % deutet auf überlappende Polygone unterschiedlicher Klassen hin (keine Doppelzählung innerhalb einer Klasse).",
+      "min_distanz_m": 2080.6
+    },
+    "patrimonio_zgp": {
+      "thema": "Denkmalschutz ZGP",
+      "quelle": "Património Cultural I.P.",
+      "suchpuffer_m": 5000,
+      "typename": "PatrimonioClassificadoEmViasClassificacao_Atlas_Patrimonio_Servicos:ZGP",
+      "request_url": "https://geo.patrimoniocultural.gov.pt/arcgis/services/PatrimonioClassificadoEmViasClassificacao/Atlas_Patrimonio_Servicos/MapServer/WFSServer?service=WFS&version=2.0.0&request=GetFeature&typeNames=PatrimonioClassificadoEmViasClassificacao_Atlas_Patrimonio_Servicos%3AZGP&bbox=40.00772024266181%2C-7.192625721119212%2C40.098932422318455%2C-7.0742518395192935%2Curn%3Aogc%3Adef%3Acrs%3AEPSG%3A%3A4326&outputFormat=GEOJSON&count=5000",
+      "status": "ueberschneidung",
+      "numberReturned_total": 4,
+      "n_features_im_suchraum": 4,
+      "klassen_im_grundstueck": [
+        {
+          "klasse": "Estação Arqueológica Romana de São Lourenço | IIP - imóvel de interesse público",
+          "n_objekte": 1,
+          "min_distanz_m": 0.0,
+          "flaeche_m2": 4729.4,
+          "anteil_prozent": 53.51
+        }
+      ],
+      "umgebung": [
+        {
+          "klasse": "Aldeia Velha de Monsanto | IIP - imóvel de interesse público",
+          "n_objekte": 1,
+          "min_distanz_m": 1941.3
+        },
+        {
+          "klasse": "Pelourinho de Monsanto | IIP - imóvel de interesse público",
+          "n_objekte": 1,
+          "min_distanz_m": 2073.2
+        },
+        {
+          "klasse": "Capela românica de São Pedro de Vir à Corça | IIP - imóvel de interesse público",
+          "n_objekte": 1,
+          "min_distanz_m": 2219.2
+        }
+      ],
+      "class_fields": [
+        "Designacao",
+        "Categoria"
+      ],
+      "geometrietyp": [
+        "Polygon"
+      ],
+      "layer_gesamt_flaeche_m2": 4729.4,
+      "layer_gesamt_anteil_prozent": 53.51,
+      "abdeckung_hinweis": "Summe der Klassen > 100 % deutet auf überlappende Polygone unterschiedlicher Klassen hin (keine Doppelzählung innerhalb einer Klasse).",
+      "min_distanz_m": 0.0
+    },
+    "patrimonio_restricoes": {
+      "thema": "Denkmalschutz Restriktionen",
+      "quelle": "Património Cultural I.P.",
+      "suchpuffer_m": 5000,
+      "typename": "PatrimonioClassificadoEmViasClassificacao_Atlas_Patrimonio_Servicos:Restricoes",
+      "request_url": "https://geo.patrimoniocultural.gov.pt/arcgis/services/PatrimonioClassificadoEmViasClassificacao/Atlas_Patrimonio_Servicos/MapServer/WFSServer?service=WFS&version=2.0.0&request=GetFeature&typeNames=PatrimonioClassificadoEmViasClassificacao_Atlas_Patrimonio_Servicos%3ARestricoes&bbox=40.00772024266181%2C-7.192625721119212%2C40.098932422318455%2C-7.0742518395192935%2Curn%3Aogc%3Adef%3Acrs%3AEPSG%3A%3A4326&outputFormat=GEOJSON&count=5000",
+      "status": "keine_raeumliche_ueberschneidung",
+      "numberReturned_total": 1,
+      "n_features_im_suchraum": 1,
+      "klassen_im_grundstueck": [],
+      "umgebung": [
+        {
+          "klasse": "ZEP do Castelo e muralhas de Monsanto | ZNA (Zona Non Aedificandi)",
+          "n_objekte": 1,
+          "min_distanz_m": 2185.4
+        }
+      ],
+      "class_fields": [
+        "Designacao",
+        "Zonamento"
+      ],
+      "geometrietyp": [
+        "Polygon"
+      ],
+      "layer_gesamt_flaeche_m2": 0.0,
+      "layer_gesamt_anteil_prozent": 0.0,
+      "abdeckung_hinweis": "Summe der Klassen > 100 % deutet auf überlappende Polygone unterschiedlicher Klassen hin (keine Doppelzählung innerhalb einer Klasse).",
+      "min_distanz_m": 2185.4
+    },
+    "patrimonio_imovel": {
+      "thema": "Denkmäler",
+      "quelle": "Património Cultural I.P.",
+      "suchpuffer_m": 5000,
+      "typename": "PatrimonioClassificadoEmViasClassificacao_Atlas_Patrimonio_Servicos:PatrimonioImovel",
+      "request_url": "https://geo.patrimoniocultural.gov.pt/arcgis/services/PatrimonioClassificadoEmViasClassificacao/Atlas_Patrimonio_Servicos/MapServer/WFSServer?service=WFS&version=2.0.0&request=GetFeature&typeNames=PatrimonioClassificadoEmViasClassificacao_Atlas_Patrimonio_Servicos%3APatrimonioImovel&bbox=40.00772024266181%2C-7.192625721119212%2C40.098932422318455%2C-7.0742518395192935%2Curn%3Aogc%3Adef%3Acrs%3AEPSG%3A%3A4326&outputFormat=GEOJSON&count=5000",
+      "status": "ueberschneidung",
+      "numberReturned_total": 5,
+      "n_features_im_suchraum": 5,
+      "klassen_im_grundstueck": [
+        {
+          "klasse": "Estação Arqueológica Romana de São Lourenço | IIP - imóvel de interesse público",
+          "n_objekte": 1,
+          "min_distanz_m": 0.0,
+          "flaeche_m2": 2862.6,
+          "anteil_prozent": 32.39
+        }
+      ],
+      "umgebung": [
+        {
+          "klasse": "Aldeia Velha de Monsanto | IIP - imóvel de interesse público",
+          "n_objekte": 1,
+          "min_distanz_m": 1991.3
+        },
+        {
+          "klasse": "Pelourinho de Monsanto | IIP - imóvel de interesse público",
+          "n_objekte": 1,
+          "min_distanz_m": 2123.1
+        },
+        {
+          "klasse": "Capela românica de São Pedro de Vir à Corça | IIP - imóvel de interesse público",
+          "n_objekte": 1,
+          "min_distanz_m": 2257.4
+        },
+        {
+          "klasse": "Castelo e muralhas de Monsanto | MN - monumento nacional",
+          "n_objekte": 1,
+          "min_distanz_m": 2418.3
+        }
+      ],
+      "class_fields": [
+        "Designacao",
+        "Categoria"
+      ],
+      "geometrietyp": [
+        "Polygon"
+      ],
+      "layer_gesamt_flaeche_m2": 2862.6,
+      "layer_gesamt_anteil_prozent": 32.39,
+      "abdeckung_hinweis": "Summe der Klassen > 100 % deutet auf überlappende Polygone unterschiedlicher Klassen hin (keine Doppelzählung innerhalb einer Klasse).",
+      "min_distanz_m": 0.0
+    },
+    "arqueologia": {
+      "thema": "Archäologische Fundstellen",
+      "quelle": "Património Cultural I.P.",
+      "suchpuffer_m": 2000,
+      "typename": "PatrimonioArqueologico_Sitios_Arqueologicos:Sitios_Arqueologicos",
+      "request_url": "https://geo.patrimoniocultural.gov.pt/arcgis/services/PatrimonioArqueologico/Sitios_Arqueologicos/MapServer/WFSServer?service=WFS&version=2.0.0&request=GetFeature&typeNames=PatrimonioArqueologico_Sitios_Arqueologicos%3ASitios_Arqueologicos&bbox=40.034736093778385%2C-7.15747787835457%2C40.07191845092546%2C-7.109341694623229%2Curn%3Aogc%3Adef%3Acrs%3AEPSG%3A%3A4326&outputFormat=GEOJSON&count=5000",
+      "status": "keine_raeumliche_ueberschneidung",
+      "numberReturned_total": 30,
+      "n_features_im_suchraum": 30,
+      "klassen_im_grundstueck": [],
+      "umgebung": [
+        {
+          "klasse": "56033.0 | Villa",
+          "n_objekte": 1,
+          "min_distanz_m": 225.4
+        },
+        {
+          "klasse": "56000.0 | Povoado",
+          "n_objekte": 1,
+          "min_distanz_m": 1621.6
+        },
+        {
+          "klasse": "49738.0 | Povoado",
+          "n_objekte": 1,
+          "min_distanz_m": 1657.4
+        },
+        {
+          "klasse": "2939504.0 | Lagar",
+          "n_objekte": 1,
+          "min_distanz_m": 1766.4
+        },
+        {
+          "klasse": "2939575.0 | Lagar",
+          "n_objekte": 1,
+          "min_distanz_m": 1837.6
+        },
+        {
+          "klasse": "2939524.0 | Lagar",
+          "n_objekte": 1,
+          "min_distanz_m": 1869.6
+        },
+        {
+          "klasse": "2939729.0 | Laje Sepulcral",
+          "n_objekte": 1,
+          "min_distanz_m": 1901.3
+        },
+        {
+          "klasse": "2939445.0 | Lagar",
+          "n_objekte": 1,
+          "min_distanz_m": 1947.3
+        },
+        {
+          "klasse": "2937668.0 | Lagar",
+          "n_objekte": 1,
+          "min_distanz_m": 1977.6
+        },
+        {
+          "klasse": "2942449.0 | Lagar",
+          "n_objekte": 1,
+          "min_distanz_m": 2017.9
+        },
+        {
+          "klasse": "2939600.0 | Lagar",
+          "n_objekte": 1,
+          "min_distanz_m": 2025.5
+        },
+        {
+          "klasse": "2939704.0 | Lagar",
+          "n_objekte": 1,
+          "min_distanz_m": 2051.1
+        },
+        {
+          "klasse": "2939716.0 | Laje Sepulcral",
+          "n_objekte": 1,
+          "min_distanz_m": 2055.4
+        },
+        {
+          "klasse": "2939325.0 | Vestígios Diversos",
+          "n_objekte": 1,
+          "min_distanz_m": 2083.5
+        },
+        {
+          "klasse": "2939253.0 | Lagar",
+          "n_objekte": 1,
+          "min_distanz_m": 2111.0
+        },
+        {
+          "klasse": "2939302.0 | Lagar",
+          "n_objekte": 1,
+          "min_distanz_m": 2111.0
+        },
+        {
+          "klasse": "2939401.0 | Tanque",
+          "n_objekte": 1,
+          "min_distanz_m": 2163.5
+        },
+        {
+          "klasse": "2938402.0 | Tanque",
+          "n_objekte": 1,
+          "min_distanz_m": 2202.9
+        },
+        {
+          "klasse": "2942469.0 | Lagar",
+          "n_objekte": 1,
+          "min_distanz_m": 2203.5
+        },
+        {
+          "klasse": "2938288.0 | Tanque",
+          "n_objekte": 1,
+          "min_distanz_m": 2217.7
+        },
+        {
+          "klasse": "2694572.0 | Inscultura",
+          "n_objekte": 1,
+          "min_distanz_m": 2224.0
+        },
+        {
+          "klasse": "2938378.0 | Tanque",
+          "n_objekte": 1,
+          "min_distanz_m": 2229.3
+        },
+        {
+          "klasse": "2939174.0 | Sepultura",
+          "n_objekte": 1,
+          "min_distanz_m": 2249.4
+        },
+        {
+          "klasse": "2939237.0 | Necrópole",
+          "n_objekte": 1,
+          "min_distanz_m": 2249.4
+        },
+        {
+          "klasse": "2693464.0 | Lagar",
+          "n_objekte": 1,
+          "min_distanz_m": 2249.7
+        },
+        {
+          "klasse": "47959.0 | Capela",
+          "n_objekte": 1,
+          "min_distanz_m": 2263.3
+        },
+        {
+          "klasse": "2938162.0 | Pia",
+          "n_objekte": 1,
+          "min_distanz_m": 2323.8
+        },
+        {
+          "klasse": "2938269.0 | Calçada",
+          "n_objekte": 1,
+          "min_distanz_m": 2358.8
+        },
+        {
+          "klasse": "47731.0 | Castelo",
+          "n_objekte": 1,
+          "min_distanz_m": 2435.0
+        },
+        {
+          "klasse": "2502881.0 | Habitat",
+          "n_objekte": 1,
+          "min_distanz_m": 2448.0
+        }
+      ],
+      "class_fields": [
+        "CODE",
+        "Tipo_Principal"
+      ],
+      "geometrietyp": [
+        "Point"
+      ],
+      "min_distanz_m": 225.4
+    },
+    "icnf_zec": {
+      "thema": "Natura 2000 ZEC (ICNF)",
+      "quelle": "ICNF",
+      "suchpuffer_m": 5000,
+      "typename": "BDG:zec",
+      "request_url": "https://si.icnf.pt/wfs/zec?service=WFS&version=2.0.0&request=GetFeature&typeNames=BDG%3Azec&bbox=80196.0%2C38114.7%2C90410.6%2C48356.2%2CEPSG%3A3763&outputFormat=application%2Fjson&count=5000",
+      "status": "keine_raeumliche_ueberschneidung",
+      "numberReturned_total": 0,
+      "n_features_im_suchraum": 0,
+      "klassen_im_grundstueck": [],
+      "umgebung": [],
+      "class_fields": [],
+      "hinweis": "keine Objekte im Umkreis von 5000 m (Dienst antwortete fehlerfrei)"
+    },
+    "icnf_zpe": {
+      "thema": "Natura 2000 ZPE (ICNF)",
+      "quelle": "ICNF",
+      "suchpuffer_m": 5000,
+      "typename": "BDG:zpe",
+      "request_url": "https://si.icnf.pt/wfs/zpe?service=WFS&version=2.0.0&request=GetFeature&typeNames=BDG%3Azpe&bbox=80196.0%2C38114.7%2C90410.6%2C48356.2%2CEPSG%3A3763&outputFormat=application%2Fjson&count=5000",
+      "status": "keine_raeumliche_ueberschneidung",
+      "numberReturned_total": 0,
+      "n_features_im_suchraum": 0,
+      "klassen_im_grundstueck": [],
+      "umgebung": [],
+      "class_fields": [],
+      "hinweis": "keine Objekte im Umkreis von 5000 m (Dienst antwortete fehlerfrei)"
+    },
+    "flood_area": {
+      "thema": "Überschwemmungsgebiete (RL 2007/60/EG)",
+      "quelle": "APA",
+      "suchpuffer_m": 3000,
+      "typename": "INSPIRE_NZ_Diretiva200760CE_ptcont_20:NZ.FloodedArea",
+      "request_url": "https://inspire.apambiente.pt/getogc/services/INSPIRE/NZ_Diretiva200760CE_ptcont_20/MapServer/WFSServer?service=WFS&version=2.0.0&request=GetFeature&typeNames=INSPIRE_NZ_Diretiva200760CE_ptcont_20%3ANZ.FloodedArea&bbox=40.02573082406987%2C-7.169193735123402%2C40.0809231224788%2C-7.097644864240478%2Curn%3Aogc%3Adef%3Acrs%3AEPSG%3A%3A4326&outputFormat=GEOJSON&count=5000",
+      "status": "keine_raeumliche_ueberschneidung",
+      "numberReturned_total": 0,
+      "n_features_im_suchraum": 0,
+      "klassen_im_grundstueck": [],
+      "umgebung": [],
+      "class_fields": [],
+      "hinweis": "keine Objekte im Umkreis von 3000 m (Dienst antwortete fehlerfrei)"
+    },
+    "flood_risk": {
+      "thema": "Hochwasser-Risikozonen",
+      "quelle": "APA",
+      "suchpuffer_m": 3000,
+      "typename": "INSPIRE_NZ_Diretiva200760CE_ptcont_20:NZ.FloodRiskZone",
+      "request_url": "https://inspire.apambiente.pt/getogc/services/INSPIRE/NZ_Diretiva200760CE_ptcont_20/MapServer/WFSServer?service=WFS&version=2.0.0&request=GetFeature&typeNames=INSPIRE_NZ_Diretiva200760CE_ptcont_20%3ANZ.FloodRiskZone&bbox=40.02573082406987%2C-7.169193735123402%2C40.0809231224788%2C-7.097644864240478%2Curn%3Aogc%3Adef%3Acrs%3AEPSG%3A%3A4326&outputFormat=GEOJSON&count=5000",
+      "status": "keine_raeumliche_ueberschneidung",
+      "numberReturned_total": 0,
+      "n_features_im_suchraum": 0,
+      "klassen_im_grundstueck": [],
+      "umgebung": [],
+      "class_fields": [],
+      "hinweis": "keine Objekte im Umkreis von 3000 m (Dienst antwortete fehlerfrei)"
+    }
+  },
+  "wms": [
+    {
+      "thema": "PDM Idanha-a-Nova (Ordenamento/Condicionantes)",
+      "quelle": "DGT SNIT",
+      "url": "https://servicos.dgterritorio.pt/sdisnitWMSPDM1_0505_073_1/wmservice.aspx",
+      "layers": [
+        {
+          "name": "Planta_de_Condicionantes_-_III_-_Outros_Condicionantes",
+          "title": "Planta de Condicionantes - III - Outros Condicionantes"
+        },
+        {
+          "name": "Planta_de_Condicionantes_-_II_-_RAN",
+          "title": "Planta de Condicionantes - II - RAN"
+        },
+        {
+          "name": "Planta_de_Condicionantes_-_I_-_REN",
+          "title": "Planta de Condicionantes - I - REN"
+        },
+        {
+          "name": "Planta_de_Ordenamento",
+          "title": "Planta de Ordenamento"
+        },
+        {
+          "name": "Limite_do_IGT",
+          "title": "Limite do IGT"
+        }
+      ],
+      "getfeatureinfo_formate": [
+        "text/xml",
+        "text/html",
+        "application/gml+xml; version=3.1"
+      ],
+      "getfeatureinfo": [
+        {
+          "layer": "Planta_de_Condicionantes_-_III_-_Outros_Condicionantes",
+          "title": "Planta de Condicionantes - III - Outros Condicionantes",
+          "abfragen": [
+            {
+              "punkt": 0,
+              "lat": 40.053309,
+              "lon": -7.133424,
+              "werte": [
+                {
+                  "IDRASTER": "70",
+                  "IDIGT": "73",
+                  "NAME": "Planta de Condicionantes - III - Outros Condicionantes",
+                  "PRIORITY": "4",
+                  "LEGENDLINK": "https://snit-mais.dgterritorio.gov.pt/SNIT/Imagens/PDM/Condicionantes/pdm0505_co_iii_oc_leg.jpg",
+                  "IMAGENAME": "PDM0505_Co_III_OC.tif",
+                  "IDMETADATA": "4dbd294d-6ff5-4d67-92e2-802ba4110065",
+                  "IDDEPOSITO": "02.05.05.00/OA-94.PD",
+                  "IDESTADO": "2",
+                  "VALIDADE": "1",
+                  "IdValidade": "1",
+                  "_layer": "Planta_de_Condicionantes_-_III_-_Outros_Condicionantes"
+                }
+              ],
+              "roh": "pdm_idanha_gfi_Planta_de_Condicionantes_III_Outros_Condicionantes_0.txt"
+            },
+            {
+              "punkt": 1,
+              "lat": 40.05314,
+              "lon": -7.133615,
+              "werte": [
+                {
+                  "IDRASTER": "70",
+                  "IDIGT": "73",
+                  "NAME": "Planta de Condicionantes - III - Outros Condicionantes",
+                  "PRIORITY": "4",
+                  "LEGENDLINK": "https://snit-mais.dgterritorio.gov.pt/SNIT/Imagens/PDM/Condicionantes/pdm0505_co_iii_oc_leg.jpg",
+                  "IMAGENAME": "PDM0505_Co_III_OC.tif",
+                  "IDMETADATA": "4dbd294d-6ff5-4d67-92e2-802ba4110065",
+                  "IDDEPOSITO": "02.05.05.00/OA-94.PD",
+                  "IDESTADO": "2",
+                  "VALIDADE": "1",
+                  "IdValidade": "1",
+                  "_layer": "Planta_de_Condicionantes_-_III_-_Outros_Condicionantes"
+                }
+              ],
+              "roh": "pdm_idanha_gfi_Planta_de_Condicionantes_III_Outros_Condicionantes_1.txt"
+            },
+            {
+              "punkt": 2,
+              "lat": 40.053527,
+              "lon": -7.133609,
+              "werte": [
+                {
+                  "IDRASTER": "70",
+                  "IDIGT": "73",
+                  "NAME": "Planta de Condicionantes - III - Outros Condicionantes",
+                  "PRIORITY": "4",
+                  "LEGENDLINK": "https://snit-mais.dgterritorio.gov.pt/SNIT/Imagens/PDM/Condicionantes/pdm0505_co_iii_oc_leg.jpg",
+                  "IMAGENAME": "PDM0505_Co_III_OC.tif",
+                  "IDMETADATA": "4dbd294d-6ff5-4d67-92e2-802ba4110065",
+                  "IDDEPOSITO": "02.05.05.00/OA-94.PD",
+                  "IDESTADO": "2",
+                  "VALIDADE": "1",
+                  "IdValidade": "1",
+                  "_layer": "Planta_de_Condicionantes_-_III_-_Outros_Condicionantes"
+                }
+              ],
+              "roh": "pdm_idanha_gfi_Planta_de_Condicionantes_III_Outros_Condicionantes_2.txt"
+            },
+            {
+              "punkt": 3,
+              "lat": 40.053332,
+              "lon": -7.133395,
+              "werte": [
+                {
+                  "IDRASTER": "70",
+                  "IDIGT": "73",
+                  "NAME": "Planta de Condicionantes - III - Outros Condicionantes",
+                  "PRIORITY": "4",
+                  "LEGENDLINK": "https://snit-mais.dgterritorio.gov.pt/SNIT/Imagens/PDM/Condicionantes/pdm0505_co_iii_oc_leg.jpg",
+                  "IMAGENAME": "PDM0505_Co_III_OC.tif",
+                  "IDMETADATA": "4dbd294d-6ff5-4d67-92e2-802ba4110065",
+                  "IDDEPOSITO": "02.05.05.00/OA-94.PD",
+                  "IDESTADO": "2",
+                  "VALIDADE": "1",
+                  "IdValidade": "1",
+                  "_layer": "Planta_de_Condicionantes_-_III_-_Outros_Condicionantes"
+                }
+              ],
+              "roh": "pdm_idanha_gfi_Planta_de_Condicionantes_III_Outros_Condicionantes_3.txt"
+            },
+            {
+              "punkt": 4,
+              "lat": 40.053718,
+              "lon": -7.133389,
+              "werte": [
+                {
+                  "IDRASTER": "70",
+                  "IDIGT": "73",
+                  "NAME": "Planta de Condicionantes - III - Outros Condicionantes",
+                  "PRIORITY": "4",
+                  "LEGENDLINK": "https://snit-mais.dgterritorio.gov.pt/SNIT/Imagens/PDM/Condicionantes/pdm0505_co_iii_oc_leg.jpg",
+                  "IMAGENAME": "PDM0505_Co_III_OC.tif",
+                  "IDMETADATA": "4dbd294d-6ff5-4d67-92e2-802ba4110065",
+                  "IDDEPOSITO": "02.05.05.00/OA-94.PD",
+                  "IDESTADO": "2",
+                  "VALIDADE": "1",
+                  "IdValidade": "1",
+                  "_layer": "Planta_de_Condicionantes_-_III_-_Outros_Condicionantes"
+                }
+              ],
+              "roh": "pdm_idanha_gfi_Planta_de_Condicionantes_III_Outros_Condicionantes_4.txt"
+            },
+            {
+              "punkt": 5,
+              "lat": 40.053136,
+              "lon": -7.13318,
+              "werte": [
+                {
+                  "IDRASTER": "70",
+                  "IDIGT": "73",
+                  "NAME": "Planta de Condicionantes - III - Outros Condicionantes",
+                  "PRIORITY": "4",
+                  "LEGENDLINK": "https://snit-mais.dgterritorio.gov.pt/SNIT/Imagens/PDM/Condicionantes/pdm0505_co_iii_oc_leg.jpg",
+                  "IMAGENAME": "PDM0505_Co_III_OC.tif",
+                  "IDMETADATA": "4dbd294d-6ff5-4d67-92e2-802ba4110065",
+                  "IDDEPOSITO": "02.05.05.00/OA-94.PD",
+                  "IDESTADO": "2",
+                  "VALIDADE": "1",
+                  "IdValidade": "1",
+                  "_layer": "Planta_de_Condicionantes_-_III_-_Outros_Condicionantes"
+                }
+              ],
+              "roh": "pdm_idanha_gfi_Planta_de_Condicionantes_III_Outros_Condicionantes_5.txt"
+            },
+            {
+              "punkt": 6,
+              "lat": 40.053717,
+              "lon": -7.133171,
+              "werte": [
+                {
+                  "IDRASTER": "70",
+                  "IDIGT": "73",
+                  "NAME": "Planta de Condicionantes - III - Outros Condicionantes",
+                  "PRIORITY": "4",
+                  "LEGENDLINK": "https://snit-mais.dgterritorio.gov.pt/SNIT/Imagens/PDM/Condicionantes/pdm0505_co_iii_oc_leg.jpg",
+                  "IMAGENAME": "PDM0505_Co_III_OC.tif",
+                  "IDMETADATA": "4dbd294d-6ff5-4d67-92e2-802ba4110065",
+                  "IDDEPOSITO": "02.05.05.00/OA-94.PD",
+                  "IDESTADO": "2",
+                  "VALIDADE": "1",
+                  "IdValidade": "1",
+                  "_layer": "Planta_de_Condicionantes_-_III_-_Outros_Condicionantes"
+                }
+              ],
+              "roh": "pdm_idanha_gfi_Planta_de_Condicionantes_III_Outros_Condicionantes_6.txt"
+            },
+            {
+              "punkt": 7,
+              "lat": 40.053134,
+              "lon": -7.132963,
+              "werte": [
+                {
+                  "IDRASTER": "70",
+                  "IDIGT": "73",
+                  "NAME": "Planta de Condicionantes - III - Outros Condicionantes",
+                  "PRIORITY": "4",
+                  "LEGENDLINK": "https://snit-mais.dgterritorio.gov.pt/SNIT/Imagens/PDM/Condicionantes/pdm0505_co_iii_oc_leg.jpg",
+                  "IMAGENAME": "PDM0505_Co_III_OC.tif",
+                  "IDMETADATA": "4dbd294d-6ff5-4d67-92e2-802ba4110065",
+                  "IDDEPOSITO": "02.05.05.00/OA-94.PD",
+                  "IDESTADO": "2",
+                  "VALIDADE": "1",
+                  "IdValidade": "1",
+                  "_layer": "Planta_de_Condicionantes_-_III_-_Outros_Condicionantes"
+                }
+              ],
+              "roh": "pdm_idanha_gfi_Planta_de_Condicionantes_III_Outros_Condicionantes_7.txt"
+            },
+            {
+              "punkt": 8,
+              "lat": 40.053715,
+              "lon": -7.132954,
+              "werte": [
+                {
+                  "IDRASTER": "70",
+                  "IDIGT": "73",
+                  "NAME": "Planta de Condicionantes - III - Outros Condicionantes",
+                  "PRIORITY": "4",
+                  "LEGENDLINK": "https://snit-mais.dgterritorio.gov.pt/SNIT/Imagens/PDM/Condicionantes/pdm0505_co_iii_oc_leg.jpg",
+                  "IMAGENAME": "PDM0505_Co_III_OC.tif",
+                  "IDMETADATA": "4dbd294d-6ff5-4d67-92e2-802ba4110065",
+                  "IDDEPOSITO": "02.05.05.00/OA-94.PD",
+                  "IDESTADO": "2",
+                  "VALIDADE": "1",
+                  "IdValidade": "1",
+                  "_layer": "Planta_de_Condicionantes_-_III_-_Outros_Condicionantes"
+                }
+              ],
+              "roh": "pdm_idanha_gfi_Planta_de_Condicionantes_III_Outros_Condicionantes_8.txt"
+            }
+          ],
+          "daten_am_grundstueck": true,
+          "legende": "documents/pdm/legende_pdm_idanha_Planta_de_Condicionantes_III_Outros_Condicionantes.jpg",
+          "getmap_png_detail": "documents/wms_auszuege/pdm_idanha_Planta_de_Condicionantes_III_Outros_Condicionantes_detail.png",
+          "getmap_bbox_epsg3763_detail": [
+            85098.10056131592,
+            43019.966549876255,
+            85509.1937718567,
+            43448.774152531005
+          ],
+          "getmap_png_uebersicht": "documents/wms_auszuege/pdm_idanha_Planta_de_Condicionantes_III_Outros_Condicionantes_uebersicht.png",
+          "getmap_bbox_epsg3763_uebersicht": [
+            84448.11570032671,
+            42370.25753278242,
+            86158.41451657127,
+            44098.63961361079
+          ],
+          "getmap_png": "documents/wms_auszuege/pdm_idanha_Planta_de_Condicionantes_III_Outros_Condicionantes_uebersicht.png",
+          "getmap_bbox_epsg3763": [
+            84448.11570032671,
+            42370.25753278242,
+            86158.41451657127,
+            44098.63961361079
+          ]
+        },
+        {
+          "layer": "Planta_de_Condicionantes_-_II_-_RAN",
+          "title": "Planta de Condicionantes - II - RAN",
+          "abfragen": [
+            {
+              "punkt": 0,
+              "lat": 40.053309,
+              "lon": -7.133424,
+              "werte": [
+                {
+                  "IDRASTER": "3891",
+                  "IDIGT": "73",
+                  "NAME": "Planta de Condicionantes - II - RAN",
+                  "PRIORITY": "3",
+                  "LEGENDLINK": "https://snit-mais.dgterritorio.gov.pt/SNIT/Imagens/PDM/Condicionantes/pdm0505_co_ii_ra_leg.jpg",
+                  "IMAGENAME": "PDM0505_Co_II_RA.tif",
+                  "IDMETADATA": "2f7e3c08-6d2e-41e2-b4ae-4cb343129b43",
+                  "IDDEPOSITO": "02.05.05.00/OA-94.PD",
+                  "IDESTADO": "2",
+                  "VALIDADE": "1",
+                  "IdValidade": "1",
+                  "_layer": "Planta_de_Condicionantes_-_II_-_RAN"
+                }
+              ],
+              "roh": "pdm_idanha_gfi_Planta_de_Condicionantes_II_RAN_0.txt"
+            },
+            {
+              "punkt": 1,
+              "lat": 40.05314,
+              "lon": -7.133615,
+              "werte": [
+                {
+                  "IDRASTER": "3891",
+                  "IDIGT": "73",
+                  "NAME": "Planta de Condicionantes - II - RAN",
+                  "PRIORITY": "3",
+                  "LEGENDLINK": "https://snit-mais.dgterritorio.gov.pt/SNIT/Imagens/PDM/Condicionantes/pdm0505_co_ii_ra_leg.jpg",
+                  "IMAGENAME": "PDM0505_Co_II_RA.tif",
+                  "IDMETADATA": "2f7e3c08-6d2e-41e2-b4ae-4cb343129b43",
+                  "IDDEPOSITO": "02.05.05.00/OA-94.PD",
+                  "IDESTADO": "2",
+                  "VALIDADE": "1",
+                  "IdValidade": "1",
+                  "_layer": "Planta_de_Condicionantes_-_II_-_RAN"
+                }
+              ],
+              "roh": "pdm_idanha_gfi_Planta_de_Condicionantes_II_RAN_1.txt"
+            },
+            {
+              "punkt": 2,
+              "lat": 40.053527,
+              "lon": -7.133609,
+              "werte": [
+                {
+                  "IDRASTER": "3891",
+                  "IDIGT": "73",
+                  "NAME": "Planta de Condicionantes - II - RAN",
+                  "PRIORITY": "3",
+                  "LEGENDLINK": "https://snit-mais.dgterritorio.gov.pt/SNIT/Imagens/PDM/Condicionantes/pdm0505_co_ii_ra_leg.jpg",
+                  "IMAGENAME": "PDM0505_Co_II_RA.tif",
+                  "IDMETADATA": "2f7e3c08-6d2e-41e2-b4ae-4cb343129b43",
+                  "IDDEPOSITO": "02.05.05.00/OA-94.PD",
+                  "IDESTADO": "2",
+                  "VALIDADE": "1",
+                  "IdValidade": "1",
+                  "_layer": "Planta_de_Condicionantes_-_II_-_RAN"
+                }
+              ],
+              "roh": "pdm_idanha_gfi_Planta_de_Condicionantes_II_RAN_2.txt"
+            },
+            {
+              "punkt": 3,
+              "lat": 40.053332,
+              "lon": -7.133395,
+              "werte": [
+                {
+                  "IDRASTER": "3891",
+                  "IDIGT": "73",
+                  "NAME": "Planta de Condicionantes - II - RAN",
+                  "PRIORITY": "3",
+                  "LEGENDLINK": "https://snit-mais.dgterritorio.gov.pt/SNIT/Imagens/PDM/Condicionantes/pdm0505_co_ii_ra_leg.jpg",
+                  "IMAGENAME": "PDM0505_Co_II_RA.tif",
+                  "IDMETADATA": "2f7e3c08-6d2e-41e2-b4ae-4cb343129b43",
+                  "IDDEPOSITO": "02.05.05.00/OA-94.PD",
+                  "IDESTADO": "2",
+                  "VALIDADE": "1",
+                  "IdValidade": "1",
+                  "_layer": "Planta_de_Condicionantes_-_II_-_RAN"
+                }
+              ],
+              "roh": "pdm_idanha_gfi_Planta_de_Condicionantes_II_RAN_3.txt"
+            },
+            {
+              "punkt": 4,
+              "lat": 40.053718,
+              "lon": -7.133389,
+              "werte": [
+                {
+                  "IDRASTER": "3891",
+                  "IDIGT": "73",
+                  "NAME": "Planta de Condicionantes - II - RAN",
+                  "PRIORITY": "3",
+                  "LEGENDLINK": "https://snit-mais.dgterritorio.gov.pt/SNIT/Imagens/PDM/Condicionantes/pdm0505_co_ii_ra_leg.jpg",
+                  "IMAGENAME": "PDM0505_Co_II_RA.tif",
+                  "IDMETADATA": "2f7e3c08-6d2e-41e2-b4ae-4cb343129b43",
+                  "IDDEPOSITO": "02.05.05.00/OA-94.PD",
+                  "IDESTADO": "2",
+                  "VALIDADE": "1",
+                  "IdValidade": "1",
+                  "_layer": "Planta_de_Condicionantes_-_II_-_RAN"
+                }
+              ],
+              "roh": "pdm_idanha_gfi_Planta_de_Condicionantes_II_RAN_4.txt"
+            },
+            {
+              "punkt": 5,
+              "lat": 40.053136,
+              "lon": -7.13318,
+              "werte": [
+                {
+                  "IDRASTER": "3891",
+                  "IDIGT": "73",
+                  "NAME": "Planta de Condicionantes - II - RAN",
+                  "PRIORITY": "3",
+                  "LEGENDLINK": "https://snit-mais.dgterritorio.gov.pt/SNIT/Imagens/PDM/Condicionantes/pdm0505_co_ii_ra_leg.jpg",
+                  "IMAGENAME": "PDM0505_Co_II_RA.tif",
+                  "IDMETADATA": "2f7e3c08-6d2e-41e2-b4ae-4cb343129b43",
+                  "IDDEPOSITO": "02.05.05.00/OA-94.PD",
+                  "IDESTADO": "2",
+                  "VALIDADE": "1",
+                  "IdValidade": "1",
+                  "_layer": "Planta_de_Condicionantes_-_II_-_RAN"
+                }
+              ],
+              "roh": "pdm_idanha_gfi_Planta_de_Condicionantes_II_RAN_5.txt"
+            },
+            {
+              "punkt": 6,
+              "lat": 40.053717,
+              "lon": -7.133171,
+              "werte": [
+                {
+                  "IDRASTER": "3891",
+                  "IDIGT": "73",
+                  "NAME": "Planta de Condicionantes - II - RAN",
+                  "PRIORITY": "3",
+                  "LEGENDLINK": "https://snit-mais.dgterritorio.gov.pt/SNIT/Imagens/PDM/Condicionantes/pdm0505_co_ii_ra_leg.jpg",
+                  "IMAGENAME": "PDM0505_Co_II_RA.tif",
+                  "IDMETADATA": "2f7e3c08-6d2e-41e2-b4ae-4cb343129b43",
+                  "IDDEPOSITO": "02.05.05.00/OA-94.PD",
+                  "IDESTADO": "2",
+                  "VALIDADE": "1",
+                  "IdValidade": "1",
+                  "_layer": "Planta_de_Condicionantes_-_II_-_RAN"
+                }
+              ],
+              "roh": "pdm_idanha_gfi_Planta_de_Condicionantes_II_RAN_6.txt"
+            },
+            {
+              "punkt": 7,
+              "lat": 40.053134,
+              "lon": -7.132963,
+              "werte": [
+                {
+                  "IDRASTER": "3891",
+                  "IDIGT": "73",
+                  "NAME": "Planta de Condicionantes - II - RAN",
+                  "PRIORITY": "3",
+                  "LEGENDLINK": "https://snit-mais.dgterritorio.gov.pt/SNIT/Imagens/PDM/Condicionantes/pdm0505_co_ii_ra_leg.jpg",
+                  "IMAGENAME": "PDM0505_Co_II_RA.tif",
+                  "IDMETADATA": "2f7e3c08-6d2e-41e2-b4ae-4cb343129b43",
+                  "IDDEPOSITO": "02.05.05.00/OA-94.PD",
+                  "IDESTADO": "2",
+                  "VALIDADE": "1",
+                  "IdValidade": "1",
+                  "_layer": "Planta_de_Condicionantes_-_II_-_RAN"
+                }
+              ],
+              "roh": "pdm_idanha_gfi_Planta_de_Condicionantes_II_RAN_7.txt"
+            },
+            {
+              "punkt": 8,
+              "lat": 40.053715,
+              "lon": -7.132954,
+              "werte": [
+                {
+                  "IDRASTER": "3891",
+                  "IDIGT": "73",
+                  "NAME": "Planta de Condicionantes - II - RAN",
+                  "PRIORITY": "3",
+                  "LEGENDLINK": "https://snit-mais.dgterritorio.gov.pt/SNIT/Imagens/PDM/Condicionantes/pdm0505_co_ii_ra_leg.jpg",
+                  "IMAGENAME": "PDM0505_Co_II_RA.tif",
+                  "IDMETADATA": "2f7e3c08-6d2e-41e2-b4ae-4cb343129b43",
+                  "IDDEPOSITO": "02.05.05.00/OA-94.PD",
+                  "IDESTADO": "2",
+                  "VALIDADE": "1",
+                  "IdValidade": "1",
+                  "_layer": "Planta_de_Condicionantes_-_II_-_RAN"
+                }
+              ],
+              "roh": "pdm_idanha_gfi_Planta_de_Condicionantes_II_RAN_8.txt"
+            }
+          ],
+          "daten_am_grundstueck": true,
+          "legende": "documents/pdm/legende_pdm_idanha_Planta_de_Condicionantes_II_RAN.jpg",
+          "getmap_png_detail": "documents/wms_auszuege/pdm_idanha_Planta_de_Condicionantes_II_RAN_detail.png",
+          "getmap_bbox_epsg3763_detail": [
+            85098.10056131592,
+            43019.966549876255,
+            85509.1937718567,
+            43448.774152531005
+          ],
+          "getmap_png_uebersicht": "documents/wms_auszuege/pdm_idanha_Planta_de_Condicionantes_II_RAN_uebersicht.png",
+          "getmap_bbox_epsg3763_uebersicht": [
+            84448.11570032671,
+            42370.25753278242,
+            86158.41451657127,
+            44098.63961361079
+          ],
+          "getmap_png": "documents/wms_auszuege/pdm_idanha_Planta_de_Condicionantes_II_RAN_uebersicht.png",
+          "getmap_bbox_epsg3763": [
+            84448.11570032671,
+            42370.25753278242,
+            86158.41451657127,
+            44098.63961361079
+          ]
+        },
+        {
+          "layer": "Planta_de_Condicionantes_-_I_-_REN",
+          "title": "Planta de Condicionantes - I - REN",
+          "abfragen": [
+            {
+              "punkt": 0,
+              "lat": 40.053309,
+              "lon": -7.133424,
+              "werte": [
+                {
+                  "IDRASTER": "767",
+                  "IDIGT": "73",
+                  "NAME": "Planta de Condicionantes - I - REN",
+                  "PRIORITY": "2",
+                  "LEGENDLINK": "https://snit-mais.dgterritorio.gov.pt/SNIT/Imagens/PDM/Condicionantes/pdm0505_co_i_re_leg.jpg",
+                  "IMAGENAME": "PDM0505_Co_I_RE.tif",
+                  "IDMETADATA": "771d938b-9003-4d3f-95c6-a8b16596ad00",
+                  "IDDEPOSITO": "02.05.05.00/OA-94.PD",
+                  "IDESTADO": "2",
+                  "VALIDADE": "1",
+                  "IdValidade": "1",
+                  "_layer": "Planta_de_Condicionantes_-_I_-_REN"
+                }
+              ],
+              "roh": "pdm_idanha_gfi_Planta_de_Condicionantes_I_REN_0.txt"
+            },
+            {
+              "punkt": 1,
+              "lat": 40.05314,
+              "lon": -7.133615,
+              "werte": [
+                {
+                  "IDRASTER": "767",
+                  "IDIGT": "73",
+                  "NAME": "Planta de Condicionantes - I - REN",
+                  "PRIORITY": "2",
+                  "LEGENDLINK": "https://snit-mais.dgterritorio.gov.pt/SNIT/Imagens/PDM/Condicionantes/pdm0505_co_i_re_leg.jpg",
+                  "IMAGENAME": "PDM0505_Co_I_RE.tif",
+                  "IDMETADATA": "771d938b-9003-4d3f-95c6-a8b16596ad00",
+                  "IDDEPOSITO": "02.05.05.00/OA-94.PD",
+                  "IDESTADO": "2",
+                  "VALIDADE": "1",
+                  "IdValidade": "1",
+                  "_layer": "Planta_de_Condicionantes_-_I_-_REN"
+                }
+              ],
+              "roh": "pdm_idanha_gfi_Planta_de_Condicionantes_I_REN_1.txt"
+            },
+            {
+              "punkt": 2,
+              "lat": 40.053527,
+              "lon": -7.133609,
+              "werte": [
+                {
+                  "IDRASTER": "767",
+                  "IDIGT": "73",
+                  "NAME": "Planta de Condicionantes - I - REN",
+                  "PRIORITY": "2",
+                  "LEGENDLINK": "https://snit-mais.dgterritorio.gov.pt/SNIT/Imagens/PDM/Condicionantes/pdm0505_co_i_re_leg.jpg",
+                  "IMAGENAME": "PDM0505_Co_I_RE.tif",
+                  "IDMETADATA": "771d938b-9003-4d3f-95c6-a8b16596ad00",
+                  "IDDEPOSITO": "02.05.05.00/OA-94.PD",
+                  "IDESTADO": "2",
+                  "VALIDADE": "1",
+                  "IdValidade": "1",
+                  "_layer": "Planta_de_Condicionantes_-_I_-_REN"
+                }
+              ],
+              "roh": "pdm_idanha_gfi_Planta_de_Condicionantes_I_REN_2.txt"
+            },
+            {
+              "punkt": 3,
+              "lat": 40.053332,
+              "lon": -7.133395,
+              "werte": [
+                {
+                  "IDRASTER": "767",
+                  "IDIGT": "73",
+                  "NAME": "Planta de Condicionantes - I - REN",
+                  "PRIORITY": "2",
+                  "LEGENDLINK": "https://snit-mais.dgterritorio.gov.pt/SNIT/Imagens/PDM/Condicionantes/pdm0505_co_i_re_leg.jpg",
+                  "IMAGENAME": "PDM0505_Co_I_RE.tif",
+                  "IDMETADATA": "771d938b-9003-4d3f-95c6-a8b16596ad00",
+                  "IDDEPOSITO": "02.05.05.00/OA-94.PD",
+                  "IDESTADO": "2",
+                  "VALIDADE": "1",
+                  "IdValidade": "1",
+                  "_layer": "Planta_de_Condicionantes_-_I_-_REN"
+                }
+              ],
+              "roh": "pdm_idanha_gfi_Planta_de_Condicionantes_I_REN_3.txt"
+            },
+            {
+              "punkt": 4,
+              "lat": 40.053718,
+              "lon": -7.133389,
+              "werte": [
+                {
+                  "IDRASTER": "767",
+                  "IDIGT": "73",
+                  "NAME": "Planta de Condicionantes - I - REN",
+                  "PRIORITY": "2",
+                  "LEGENDLINK": "https://snit-mais.dgterritorio.gov.pt/SNIT/Imagens/PDM/Condicionantes/pdm0505_co_i_re_leg.jpg",
+                  "IMAGENAME": "PDM0505_Co_I_RE.tif",
+                  "IDMETADATA": "771d938b-9003-4d3f-95c6-a8b16596ad00",
+                  "IDDEPOSITO": "02.05.05.00/OA-94.PD",
+                  "IDESTADO": "2",
+                  "VALIDADE": "1",
+                  "IdValidade": "1",
+                  "_layer": "Planta_de_Condicionantes_-_I_-_REN"
+                }
+              ],
+              "roh": "pdm_idanha_gfi_Planta_de_Condicionantes_I_REN_4.txt"
+            },
+            {
+              "punkt": 5,
+              "lat": 40.053136,
+              "lon": -7.13318,
+              "werte": [
+                {
+                  "IDRASTER": "767",
+                  "IDIGT": "73",
+                  "NAME": "Planta de Condicionantes - I - REN",
+                  "PRIORITY": "2",
+                  "LEGENDLINK": "https://snit-mais.dgterritorio.gov.pt/SNIT/Imagens/PDM/Condicionantes/pdm0505_co_i_re_leg.jpg",
+                  "IMAGENAME": "PDM0505_Co_I_RE.tif",
+                  "IDMETADATA": "771d938b-9003-4d3f-95c6-a8b16596ad00",
+                  "IDDEPOSITO": "02.05.05.00/OA-94.PD",
+                  "IDESTADO": "2",
+                  "VALIDADE": "1",
+                  "IdValidade": "1",
+                  "_layer": "Planta_de_Condicionantes_-_I_-_REN"
+                }
+              ],
+              "roh": "pdm_idanha_gfi_Planta_de_Condicionantes_I_REN_5.txt"
+            },
+            {
+              "punkt": 6,
+              "lat": 40.053717,
+              "lon": -7.133171,
+              "werte": [
+                {
+                  "IDRASTER": "767",
+                  "IDIGT": "73",
+                  "NAME": "Planta de Condicionantes - I - REN",
+                  "PRIORITY": "2",
+                  "LEGENDLINK": "https://snit-mais.dgterritorio.gov.pt/SNIT/Imagens/PDM/Condicionantes/pdm0505_co_i_re_leg.jpg",
+                  "IMAGENAME": "PDM0505_Co_I_RE.tif",
+                  "IDMETADATA": "771d938b-9003-4d3f-95c6-a8b16596ad00",
+                  "IDDEPOSITO": "02.05.05.00/OA-94.PD",
+                  "IDESTADO": "2",
+                  "VALIDADE": "1",
+                  "IdValidade": "1",
+                  "_layer": "Planta_de_Condicionantes_-_I_-_REN"
+                }
+              ],
+              "roh": "pdm_idanha_gfi_Planta_de_Condicionantes_I_REN_6.txt"
+            },
+            {
+              "punkt": 7,
+              "lat": 40.053134,
+              "lon": -7.132963,
+              "werte": [
+                {
+                  "IDRASTER": "767",
+                  "IDIGT": "73",
+                  "NAME": "Planta de Condicionantes - I - REN",
+                  "PRIORITY": "2",
+                  "LEGENDLINK": "https://snit-mais.dgterritorio.gov.pt/SNIT/Imagens/PDM/Condicionantes/pdm0505_co_i_re_leg.jpg",
+                  "IMAGENAME": "PDM0505_Co_I_RE.tif",
+                  "IDMETADATA": "771d938b-9003-4d3f-95c6-a8b16596ad00",
+                  "IDDEPOSITO": "02.05.05.00/OA-94.PD",
+                  "IDESTADO": "2",
+                  "VALIDADE": "1",
+                  "IdValidade": "1",
+                  "_layer": "Planta_de_Condicionantes_-_I_-_REN"
+                }
+              ],
+              "roh": "pdm_idanha_gfi_Planta_de_Condicionantes_I_REN_7.txt"
+            },
+            {
+              "punkt": 8,
+              "lat": 40.053715,
+              "lon": -7.132954,
+              "werte": [
+                {
+                  "IDRASTER": "767",
+                  "IDIGT": "73",
+                  "NAME": "Planta de Condicionantes - I - REN",
+                  "PRIORITY": "2",
+                  "LEGENDLINK": "https://snit-mais.dgterritorio.gov.pt/SNIT/Imagens/PDM/Condicionantes/pdm0505_co_i_re_leg.jpg",
+                  "IMAGENAME": "PDM0505_Co_I_RE.tif",
+                  "IDMETADATA": "771d938b-9003-4d3f-95c6-a8b16596ad00",
+                  "IDDEPOSITO": "02.05.05.00/OA-94.PD",
+                  "IDESTADO": "2",
+                  "VALIDADE": "1",
+                  "IdValidade": "1",
+                  "_layer": "Planta_de_Condicionantes_-_I_-_REN"
+                }
+              ],
+              "roh": "pdm_idanha_gfi_Planta_de_Condicionantes_I_REN_8.txt"
+            }
+          ],
+          "daten_am_grundstueck": true,
+          "legende": "documents/pdm/legende_pdm_idanha_Planta_de_Condicionantes_I_REN.jpg",
+          "getmap_png_detail": "documents/wms_auszuege/pdm_idanha_Planta_de_Condicionantes_I_REN_detail.png",
+          "getmap_bbox_epsg3763_detail": [
+            85098.10056131592,
+            43019.966549876255,
+            85509.1937718567,
+            43448.774152531005
+          ],
+          "getmap_png_uebersicht": "documents/wms_auszuege/pdm_idanha_Planta_de_Condicionantes_I_REN_uebersicht.png",
+          "getmap_bbox_epsg3763_uebersicht": [
+            84448.11570032671,
+            42370.25753278242,
+            86158.41451657127,
+            44098.63961361079
+          ],
+          "getmap_png": "documents/wms_auszuege/pdm_idanha_Planta_de_Condicionantes_I_REN_uebersicht.png",
+          "getmap_bbox_epsg3763": [
+            84448.11570032671,
+            42370.25753278242,
+            86158.41451657127,
+            44098.63961361079
+          ]
+        },
+        {
+          "layer": "Planta_de_Ordenamento",
+          "title": "Planta de Ordenamento",
+          "abfragen": [
+            {
+              "punkt": 0,
+              "lat": 40.053309,
+              "lon": -7.133424,
+              "werte": [
+                {
+                  "IDRASTER": "338",
+                  "IDIGT": "73",
+                  "NAME": "Planta de Ordenamento",
+                  "PRIORITY": "5",
+                  "LEGENDLINK": "https://snit-mais.dgterritorio.gov.pt/SNIT/Imagens/PDM/Ordenamento/pdm0505_or_leg.jpg",
+                  "IMAGENAME": "PDM0505_Or.tif",
+                  "IDMETADATA": "ed153c7e-4d24-4c64-9767-333a35102e49",
+                  "IDDEPOSITO": "02.05.05.00/OA-94.PD",
+                  "IDESTADO": "2",
+                  "VALIDADE": "1",
+                  "IdValidade": "1",
+                  "_layer": "Planta_de_Ordenamento"
+                }
+              ],
+              "roh": "pdm_idanha_gfi_Planta_de_Ordenamento_0.txt"
+            },
+            {
+              "punkt": 1,
+              "lat": 40.05314,
+              "lon": -7.133615,
+              "werte": [
+                {
+                  "IDRASTER": "338",
+                  "IDIGT": "73",
+                  "NAME": "Planta de Ordenamento",
+                  "PRIORITY": "5",
+                  "LEGENDLINK": "https://snit-mais.dgterritorio.gov.pt/SNIT/Imagens/PDM/Ordenamento/pdm0505_or_leg.jpg",
+                  "IMAGENAME": "PDM0505_Or.tif",
+                  "IDMETADATA": "ed153c7e-4d24-4c64-9767-333a35102e49",
+                  "IDDEPOSITO": "02.05.05.00/OA-94.PD",
+                  "IDESTADO": "2",
+                  "VALIDADE": "1",
+                  "IdValidade": "1",
+                  "_layer": "Planta_de_Ordenamento"
+                }
+              ],
+              "roh": "pdm_idanha_gfi_Planta_de_Ordenamento_1.txt"
+            },
+            {
+              "punkt": 2,
+              "lat": 40.053527,
+              "lon": -7.133609,
+              "werte": [
+                {
+                  "IDRASTER": "338",
+                  "IDIGT": "73",
+                  "NAME": "Planta de Ordenamento",
+                  "PRIORITY": "5",
+                  "LEGENDLINK": "https://snit-mais.dgterritorio.gov.pt/SNIT/Imagens/PDM/Ordenamento/pdm0505_or_leg.jpg",
+                  "IMAGENAME": "PDM0505_Or.tif",
+                  "IDMETADATA": "ed153c7e-4d24-4c64-9767-333a35102e49",
+                  "IDDEPOSITO": "02.05.05.00/OA-94.PD",
+                  "IDESTADO": "2",
+                  "VALIDADE": "1",
+                  "IdValidade": "1",
+                  "_layer": "Planta_de_Ordenamento"
+                }
+              ],
+              "roh": "pdm_idanha_gfi_Planta_de_Ordenamento_2.txt"
+            },
+            {
+              "punkt": 3,
+              "lat": 40.053332,
+              "lon": -7.133395,
+              "werte": [
+                {
+                  "IDRASTER": "338",
+                  "IDIGT": "73",
+                  "NAME": "Planta de Ordenamento",
+                  "PRIORITY": "5",
+                  "LEGENDLINK": "https://snit-mais.dgterritorio.gov.pt/SNIT/Imagens/PDM/Ordenamento/pdm0505_or_leg.jpg",
+                  "IMAGENAME": "PDM0505_Or.tif",
+                  "IDMETADATA": "ed153c7e-4d24-4c64-9767-333a35102e49",
+                  "IDDEPOSITO": "02.05.05.00/OA-94.PD",
+                  "IDESTADO": "2",
+                  "VALIDADE": "1",
+                  "IdValidade": "1",
+                  "_layer": "Planta_de_Ordenamento"
+                }
+              ],
+              "roh": "pdm_idanha_gfi_Planta_de_Ordenamento_3.txt"
+            },
+            {
+              "punkt": 4,
+              "lat": 40.053718,
+              "lon": -7.133389,
+              "werte": [
+                {
+                  "IDRASTER": "338",
+                  "IDIGT": "73",
+                  "NAME": "Planta de Ordenamento",
+                  "PRIORITY": "5",
+                  "LEGENDLINK": "https://snit-mais.dgterritorio.gov.pt/SNIT/Imagens/PDM/Ordenamento/pdm0505_or_leg.jpg",
+                  "IMAGENAME": "PDM0505_Or.tif",
+                  "IDMETADATA": "ed153c7e-4d24-4c64-9767-333a35102e49",
+                  "IDDEPOSITO": "02.05.05.00/OA-94.PD",
+                  "IDESTADO": "2",
+                  "VALIDADE": "1",
+                  "IdValidade": "1",
+                  "_layer": "Planta_de_Ordenamento"
+                }
+              ],
+              "roh": "pdm_idanha_gfi_Planta_de_Ordenamento_4.txt"
+            },
+            {
+              "punkt": 5,
+              "lat": 40.053136,
+              "lon": -7.13318,
+              "werte": [
+                {
+                  "IDRASTER": "338",
+                  "IDIGT": "73",
+                  "NAME": "Planta de Ordenamento",
+                  "PRIORITY": "5",
+                  "LEGENDLINK": "https://snit-mais.dgterritorio.gov.pt/SNIT/Imagens/PDM/Ordenamento/pdm0505_or_leg.jpg",
+                  "IMAGENAME": "PDM0505_Or.tif",
+                  "IDMETADATA": "ed153c7e-4d24-4c64-9767-333a35102e49",
+                  "IDDEPOSITO": "02.05.05.00/OA-94.PD",
+                  "IDESTADO": "2",
+                  "VALIDADE": "1",
+                  "IdValidade": "1",
+                  "_layer": "Planta_de_Ordenamento"
+                }
+              ],
+              "roh": "pdm_idanha_gfi_Planta_de_Ordenamento_5.txt"
+            },
+            {
+              "punkt": 6,
+              "lat": 40.053717,
+              "lon": -7.133171,
+              "werte": [
+                {
+                  "IDRASTER": "338",
+                  "IDIGT": "73",
+                  "NAME": "Planta de Ordenamento",
+                  "PRIORITY": "5",
+                  "LEGENDLINK": "https://snit-mais.dgterritorio.gov.pt/SNIT/Imagens/PDM/Ordenamento/pdm0505_or_leg.jpg",
+                  "IMAGENAME": "PDM0505_Or.tif",
+                  "IDMETADATA": "ed153c7e-4d24-4c64-9767-333a35102e49",
+                  "IDDEPOSITO": "02.05.05.00/OA-94.PD",
+                  "IDESTADO": "2",
+                  "VALIDADE": "1",
+                  "IdValidade": "1",
+                  "_layer": "Planta_de_Ordenamento"
+                }
+              ],
+              "roh": "pdm_idanha_gfi_Planta_de_Ordenamento_6.txt"
+            },
+            {
+              "punkt": 7,
+              "lat": 40.053134,
+              "lon": -7.132963,
+              "werte": [
+                {
+                  "IDRASTER": "338",
+                  "IDIGT": "73",
+                  "NAME": "Planta de Ordenamento",
+                  "PRIORITY": "5",
+                  "LEGENDLINK": "https://snit-mais.dgterritorio.gov.pt/SNIT/Imagens/PDM/Ordenamento/pdm0505_or_leg.jpg",
+                  "IMAGENAME": "PDM0505_Or.tif",
+                  "IDMETADATA": "ed153c7e-4d24-4c64-9767-333a35102e49",
+                  "IDDEPOSITO": "02.05.05.00/OA-94.PD",
+                  "IDESTADO": "2",
+                  "VALIDADE": "1",
+                  "IdValidade": "1",
+                  "_layer": "Planta_de_Ordenamento"
+                }
+              ],
+              "roh": "pdm_idanha_gfi_Planta_de_Ordenamento_7.txt"
+            },
+            {
+              "punkt": 8,
+              "lat": 40.053715,
+              "lon": -7.132954,
+              "werte": [
+                {
+                  "IDRASTER": "338",
+                  "IDIGT": "73",
+                  "NAME": "Planta de Ordenamento",
+                  "PRIORITY": "5",
+                  "LEGENDLINK": "https://snit-mais.dgterritorio.gov.pt/SNIT/Imagens/PDM/Ordenamento/pdm0505_or_leg.jpg",
+                  "IMAGENAME": "PDM0505_Or.tif",
+                  "IDMETADATA": "ed153c7e-4d24-4c64-9767-333a35102e49",
+                  "IDDEPOSITO": "02.05.05.00/OA-94.PD",
+                  "IDESTADO": "2",
+                  "VALIDADE": "1",
+                  "IdValidade": "1",
+                  "_layer": "Planta_de_Ordenamento"
+                }
+              ],
+              "roh": "pdm_idanha_gfi_Planta_de_Ordenamento_8.txt"
+            }
+          ],
+          "daten_am_grundstueck": true,
+          "legende": "documents/pdm/legende_pdm_idanha_Planta_de_Ordenamento.jpg",
+          "getmap_png_detail": "documents/wms_auszuege/pdm_idanha_Planta_de_Ordenamento_detail.png",
+          "getmap_bbox_epsg3763_detail": [
+            85098.10056131592,
+            43019.966549876255,
+            85509.1937718567,
+            43448.774152531005
+          ],
+          "getmap_png_uebersicht": "documents/wms_auszuege/pdm_idanha_Planta_de_Ordenamento_uebersicht.png",
+          "getmap_bbox_epsg3763_uebersicht": [
+            84448.11570032671,
+            42370.25753278242,
+            86158.41451657127,
+            44098.63961361079
+          ],
+          "getmap_png": "documents/wms_auszuege/pdm_idanha_Planta_de_Ordenamento_uebersicht.png",
+          "getmap_bbox_epsg3763": [
+            84448.11570032671,
+            42370.25753278242,
+            86158.41451657127,
+            44098.63961361079
+          ]
+        },
+        {
+          "layer": "Limite_do_IGT",
+          "title": "Limite do IGT",
+          "abfragen": [
+            {
+              "punkt": 0,
+              "lat": 40.053309,
+              "lon": -7.133424,
+              "werte": [
+                {
+                  "IDLIMITE": "72",
+                  "IDIGT": "73",
+                  "GEOMETRIA_ORIGEM": "CAOPv6",
+                  "ESCALA_ORIGEM": "N/D",
+                  "SISTEMA_COORDENADAS_ORIGEM": "ETRS89-TM06",
+                  "IDESTADO": "2",
+                  "VALIDADE": "1",
+                  "IdValidade": "1",
+                  "_layer": "Limite_do_IGT"
+                }
+              ],
+              "roh": "pdm_idanha_gfi_Limite_do_IGT_0.txt"
+            },
+            {
+              "punkt": 1,
+              "lat": 40.05314,
+              "lon": -7.133615,
+              "werte": [
+                {
+                  "IDLIMITE": "72",
+                  "IDIGT": "73",
+                  "GEOMETRIA_ORIGEM": "CAOPv6",
+                  "ESCALA_ORIGEM": "N/D",
+                  "SISTEMA_COORDENADAS_ORIGEM": "ETRS89-TM06",
+                  "IDESTADO": "2",
+                  "VALIDADE": "1",
+                  "IdValidade": "1",
+                  "_layer": "Limite_do_IGT"
+                }
+              ],
+              "roh": "pdm_idanha_gfi_Limite_do_IGT_1.txt"
+            },
+            {
+              "punkt": 2,
+              "lat": 40.053527,
+              "lon": -7.133609,
+              "werte": [
+                {
+                  "IDLIMITE": "72",
+                  "IDIGT": "73",
+                  "GEOMETRIA_ORIGEM": "CAOPv6",
+                  "ESCALA_ORIGEM": "N/D",
+                  "SISTEMA_COORDENADAS_ORIGEM": "ETRS89-TM06",
+                  "IDESTADO": "2",
+                  "VALIDADE": "1",
+                  "IdValidade": "1",
+                  "_layer": "Limite_do_IGT"
+                }
+              ],
+              "roh": "pdm_idanha_gfi_Limite_do_IGT_2.txt"
+            },
+            {
+              "punkt": 3,
+              "lat": 40.053332,
+              "lon": -7.133395,
+              "werte": [
+                {
+                  "IDLIMITE": "72",
+                  "IDIGT": "73",
+                  "GEOMETRIA_ORIGEM": "CAOPv6",
+                  "ESCALA_ORIGEM": "N/D",
+                  "SISTEMA_COORDENADAS_ORIGEM": "ETRS89-TM06",
+                  "IDESTADO": "2",
+                  "VALIDADE": "1",
+                  "IdValidade": "1",
+                  "_layer": "Limite_do_IGT"
+                }
+              ],
+              "roh": "pdm_idanha_gfi_Limite_do_IGT_3.txt"
+            },
+            {
+              "punkt": 4,
+              "lat": 40.053718,
+              "lon": -7.133389,
+              "werte": [
+                {
+                  "IDLIMITE": "72",
+                  "IDIGT": "73",
+                  "GEOMETRIA_ORIGEM": "CAOPv6",
+                  "ESCALA_ORIGEM": "N/D",
+                  "SISTEMA_COORDENADAS_ORIGEM": "ETRS89-TM06",
+                  "IDESTADO": "2",
+                  "VALIDADE": "1",
+                  "IdValidade": "1",
+                  "_layer": "Limite_do_IGT"
+                }
+              ],
+              "roh": "pdm_idanha_gfi_Limite_do_IGT_4.txt"
+            },
+            {
+              "punkt": 5,
+              "lat": 40.053136,
+              "lon": -7.13318,
+              "werte": [
+                {
+                  "IDLIMITE": "72",
+                  "IDIGT": "73",
+                  "GEOMETRIA_ORIGEM": "CAOPv6",
+                  "ESCALA_ORIGEM": "N/D",
+                  "SISTEMA_COORDENADAS_ORIGEM": "ETRS89-TM06",
+                  "IDESTADO": "2",
+                  "VALIDADE": "1",
+                  "IdValidade": "1",
+                  "_layer": "Limite_do_IGT"
+                }
+              ],
+              "roh": "pdm_idanha_gfi_Limite_do_IGT_5.txt"
+            },
+            {
+              "punkt": 6,
+              "lat": 40.053717,
+              "lon": -7.133171,
+              "werte": [
+                {
+                  "IDLIMITE": "72",
+                  "IDIGT": "73",
+                  "GEOMETRIA_ORIGEM": "CAOPv6",
+                  "ESCALA_ORIGEM": "N/D",
+                  "SISTEMA_COORDENADAS_ORIGEM": "ETRS89-TM06",
+                  "IDESTADO": "2",
+                  "VALIDADE": "1",
+                  "IdValidade": "1",
+                  "_layer": "Limite_do_IGT"
+                }
+              ],
+              "roh": "pdm_idanha_gfi_Limite_do_IGT_6.txt"
+            },
+            {
+              "punkt": 7,
+              "lat": 40.053134,
+              "lon": -7.132963,
+              "werte": [
+                {
+                  "IDLIMITE": "72",
+                  "IDIGT": "73",
+                  "GEOMETRIA_ORIGEM": "CAOPv6",
+                  "ESCALA_ORIGEM": "N/D",
+                  "SISTEMA_COORDENADAS_ORIGEM": "ETRS89-TM06",
+                  "IDESTADO": "2",
+                  "VALIDADE": "1",
+                  "IdValidade": "1",
+                  "_layer": "Limite_do_IGT"
+                }
+              ],
+              "roh": "pdm_idanha_gfi_Limite_do_IGT_7.txt"
+            },
+            {
+              "punkt": 8,
+              "lat": 40.053715,
+              "lon": -7.132954,
+              "werte": [
+                {
+                  "IDLIMITE": "72",
+                  "IDIGT": "73",
+                  "GEOMETRIA_ORIGEM": "CAOPv6",
+                  "ESCALA_ORIGEM": "N/D",
+                  "SISTEMA_COORDENADAS_ORIGEM": "ETRS89-TM06",
+                  "IDESTADO": "2",
+                  "VALIDADE": "1",
+                  "IdValidade": "1",
+                  "_layer": "Limite_do_IGT"
+                }
+              ],
+              "roh": "pdm_idanha_gfi_Limite_do_IGT_8.txt"
+            }
+          ],
+          "daten_am_grundstueck": true,
+          "getmap_png_detail": "documents/wms_auszuege/pdm_idanha_Limite_do_IGT_detail.png",
+          "getmap_bbox_epsg3763_detail": [
+            85098.10056131592,
+            43019.966549876255,
+            85509.1937718567,
+            43448.774152531005
+          ],
+          "getmap_png_uebersicht": "documents/wms_auszuege/pdm_idanha_Limite_do_IGT_uebersicht.png",
+          "getmap_bbox_epsg3763_uebersicht": [
+            84448.11570032671,
+            42370.25753278242,
+            86158.41451657127,
+            44098.63961361079
+          ],
+          "getmap_png": "documents/wms_auszuege/pdm_idanha_Limite_do_IGT_uebersicht.png",
+          "getmap_bbox_epsg3763": [
+            84448.11570032671,
+            42370.25753278242,
+            86158.41451657127,
+            44098.63961361079
+          ]
+        }
+      ],
+      "status": "nicht_verifiziert",
+      "hinweis": "SNIT-WMS publiziert die Plankarten überwiegend als georeferenzierte Raster; GetFeatureInfo liefert ggf. nur Pixel-/Blattinformationen. Auswertung der PNG-Auszüge gegen die Legende im Regulamento erforderlich (visuelle/fachliche Verifikation)."
+    },
+    {
+      "thema": "Carta da REN Idanha-a-Nova",
+      "quelle": "DGT SNIT",
+      "url": "https://servicos.dgterritorio.pt/SDISNITWMSREN_0505_1/WMService.aspx",
+      "layers": [
+        {
+          "name": "Carta_da_REN_-_Idanha-a-Nova_-_Folha_9",
+          "title": "Carta da REN - Idanha-a-Nova - Folha 9"
+        },
+        {
+          "name": "Carta_da_REN_-_Idanha-a-Nova_-_Folha_8",
+          "title": "Carta da REN - Idanha-a-Nova - Folha 8"
+        },
+        {
+          "name": "Carta_da_REN_-_Idanha-a-Nova_-_Folha_7_-_AB",
+          "title": "Carta da REN - Idanha-a-Nova - Folha 7 - AB"
+        },
+        {
+          "name": "Carta_da_REN_-_Idanha-a-Nova_-_Folha_7",
+          "title": "Carta da REN - Idanha-a-Nova - Folha 7"
+        },
+        {
+          "name": "Carta_da_REN_-_Idanha-a-Nova_-_Folha_6",
+          "title": "Carta da REN - Idanha-a-Nova - Folha 6"
+        },
+        {
+          "name": "Carta_da_REN_-_Idanha-a-Nova_-_Folha_5",
+          "title": "Carta da REN - Idanha-a-Nova - Folha 5"
+        },
+        {
+          "name": "Carta_da_REN_-_Idanha-a-Nova_-_Folha_4",
+          "title": "Carta da REN - Idanha-a-Nova - Folha 4"
+        },
+        {
+          "name": "Carta_da_REN_-_Idanha-a-Nova_-_Folha_3",
+          "title": "Carta da REN - Idanha-a-Nova - Folha 3"
+        },
+        {
+          "name": "Carta_da_REN_-_Idanha-a-Nova_-_Folha_2",
+          "title": "Carta da REN - Idanha-a-Nova - Folha 2"
+        },
+        {
+          "name": "Carta_da_REN_-_Idanha-a-Nova_-_Folha_1",
+          "title": "Carta da REN - Idanha-a-Nova - Folha 1"
+        }
+      ],
+      "getfeatureinfo_formate": [
+        "text/xml",
+        "text/html",
+        "application/gml+xml; version=3.1"
+      ],
+      "getfeatureinfo": [
+        {
+          "layer": "Carta_da_REN_-_Idanha-a-Nova_-_Folha_9",
+          "title": "Carta da REN - Idanha-a-Nova - Folha 9",
+          "abfragen": [
+            {
+              "punkt": 0,
+              "lat": 40.053309,
+              "lon": -7.133424,
+              "werte": [],
+              "roh": "ren_idanha_gfi_Carta_da_REN_Idanha_a_Nova_Folha_9_0.txt"
+            },
+            {
+              "punkt": 1,
+              "lat": 40.05314,
+              "lon": -7.133615,
+              "werte": [],
+              "roh": "ren_idanha_gfi_Carta_da_REN_Idanha_a_Nova_Folha_9_1.txt"
+            },
+            {
+              "punkt": 2,
+              "lat": 40.053527,
+              "lon": -7.133609,
+              "werte": [],
+              "roh": "ren_idanha_gfi_Carta_da_REN_Idanha_a_Nova_Folha_9_2.txt"
+            },
+            {
+              "punkt": 3,
+              "lat": 40.053332,
+              "lon": -7.133395,
+              "werte": [],
+              "roh": "ren_idanha_gfi_Carta_da_REN_Idanha_a_Nova_Folha_9_3.txt"
+            },
+            {
+              "punkt": 4,
+              "lat": 40.053718,
+              "lon": -7.133389,
+              "werte": [],
+              "roh": "ren_idanha_gfi_Carta_da_REN_Idanha_a_Nova_Folha_9_4.txt"
+            },
+            {
+              "punkt": 5,
+              "lat": 40.053136,
+              "lon": -7.13318,
+              "werte": [],
+              "roh": "ren_idanha_gfi_Carta_da_REN_Idanha_a_Nova_Folha_9_5.txt"
+            },
+            {
+              "punkt": 6,
+              "lat": 40.053717,
+              "lon": -7.133171,
+              "werte": [],
+              "roh": "ren_idanha_gfi_Carta_da_REN_Idanha_a_Nova_Folha_9_6.txt"
+            },
+            {
+              "punkt": 7,
+              "lat": 40.053134,
+              "lon": -7.132963,
+              "werte": [],
+              "roh": "ren_idanha_gfi_Carta_da_REN_Idanha_a_Nova_Folha_9_7.txt"
+            },
+            {
+              "punkt": 8,
+              "lat": 40.053715,
+              "lon": -7.132954,
+              "werte": [],
+              "roh": "ren_idanha_gfi_Carta_da_REN_Idanha_a_Nova_Folha_9_8.txt"
+            }
+          ],
+          "daten_am_grundstueck": false
+        },
+        {
+          "layer": "Carta_da_REN_-_Idanha-a-Nova_-_Folha_8",
+          "title": "Carta da REN - Idanha-a-Nova - Folha 8",
+          "abfragen": [
+            {
+              "punkt": 0,
+              "lat": 40.053309,
+              "lon": -7.133424,
+              "werte": [],
+              "roh": "ren_idanha_gfi_Carta_da_REN_Idanha_a_Nova_Folha_8_0.txt"
+            },
+            {
+              "punkt": 1,
+              "lat": 40.05314,
+              "lon": -7.133615,
+              "werte": [],
+              "roh": "ren_idanha_gfi_Carta_da_REN_Idanha_a_Nova_Folha_8_1.txt"
+            },
+            {
+              "punkt": 2,
+              "lat": 40.053527,
+              "lon": -7.133609,
+              "werte": [],
+              "roh": "ren_idanha_gfi_Carta_da_REN_Idanha_a_Nova_Folha_8_2.txt"
+            },
+            {
+              "punkt": 3,
+              "lat": 40.053332,
+              "lon": -7.133395,
+              "werte": [],
+              "roh": "ren_idanha_gfi_Carta_da_REN_Idanha_a_Nova_Folha_8_3.txt"
+            },
+            {
+              "punkt": 4,
+              "lat": 40.053718,
+              "lon": -7.133389,
+              "werte": [],
+              "roh": "ren_idanha_gfi_Carta_da_REN_Idanha_a_Nova_Folha_8_4.txt"
+            },
+            {
+              "punkt": 5,
+              "lat": 40.053136,
+              "lon": -7.13318,
+              "werte": [],
+              "roh": "ren_idanha_gfi_Carta_da_REN_Idanha_a_Nova_Folha_8_5.txt"
+            },
+            {
+              "punkt": 6,
+              "lat": 40.053717,
+              "lon": -7.133171,
+              "werte": [],
+              "roh": "ren_idanha_gfi_Carta_da_REN_Idanha_a_Nova_Folha_8_6.txt"
+            },
+            {
+              "punkt": 7,
+              "lat": 40.053134,
+              "lon": -7.132963,
+              "werte": [],
+              "roh": "ren_idanha_gfi_Carta_da_REN_Idanha_a_Nova_Folha_8_7.txt"
+            },
+            {
+              "punkt": 8,
+              "lat": 40.053715,
+              "lon": -7.132954,
+              "werte": [],
+              "roh": "ren_idanha_gfi_Carta_da_REN_Idanha_a_Nova_Folha_8_8.txt"
+            }
+          ],
+          "daten_am_grundstueck": false
+        },
+        {
+          "layer": "Carta_da_REN_-_Idanha-a-Nova_-_Folha_7_-_AB",
+          "title": "Carta da REN - Idanha-a-Nova - Folha 7 - AB",
+          "abfragen": [
+            {
+              "punkt": 0,
+              "lat": 40.053309,
+              "lon": -7.133424,
+              "werte": [],
+              "roh": "ren_idanha_gfi_Carta_da_REN_Idanha_a_Nova_Folha_7_AB_0.txt"
+            },
+            {
+              "punkt": 1,
+              "lat": 40.05314,
+              "lon": -7.133615,
+              "werte": [],
+              "roh": "ren_idanha_gfi_Carta_da_REN_Idanha_a_Nova_Folha_7_AB_1.txt"
+            },
+            {
+              "punkt": 2,
+              "lat": 40.053527,
+              "lon": -7.133609,
+              "werte": [],
+              "roh": "ren_idanha_gfi_Carta_da_REN_Idanha_a_Nova_Folha_7_AB_2.txt"
+            },
+            {
+              "punkt": 3,
+              "lat": 40.053332,
+              "lon": -7.133395,
+              "werte": [],
+              "roh": "ren_idanha_gfi_Carta_da_REN_Idanha_a_Nova_Folha_7_AB_3.txt"
+            },
+            {
+              "punkt": 4,
+              "lat": 40.053718,
+              "lon": -7.133389,
+              "werte": [],
+              "roh": "ren_idanha_gfi_Carta_da_REN_Idanha_a_Nova_Folha_7_AB_4.txt"
+            },
+            {
+              "punkt": 5,
+              "lat": 40.053136,
+              "lon": -7.13318,
+              "werte": [],
+              "roh": "ren_idanha_gfi_Carta_da_REN_Idanha_a_Nova_Folha_7_AB_5.txt"
+            },
+            {
+              "punkt": 6,
+              "lat": 40.053717,
+              "lon": -7.133171,
+              "werte": [],
+              "roh": "ren_idanha_gfi_Carta_da_REN_Idanha_a_Nova_Folha_7_AB_6.txt"
+            },
+            {
+              "punkt": 7,
+              "lat": 40.053134,
+              "lon": -7.132963,
+              "werte": [],
+              "roh": "ren_idanha_gfi_Carta_da_REN_Idanha_a_Nova_Folha_7_AB_7.txt"
+            },
+            {
+              "punkt": 8,
+              "lat": 40.053715,
+              "lon": -7.132954,
+              "werte": [],
+              "roh": "ren_idanha_gfi_Carta_da_REN_Idanha_a_Nova_Folha_7_AB_8.txt"
+            }
+          ],
+          "daten_am_grundstueck": false
+        },
+        {
+          "layer": "Carta_da_REN_-_Idanha-a-Nova_-_Folha_7",
+          "title": "Carta da REN - Idanha-a-Nova - Folha 7",
+          "abfragen": [
+            {
+              "punkt": 0,
+              "lat": 40.053309,
+              "lon": -7.133424,
+              "werte": [],
+              "roh": "ren_idanha_gfi_Carta_da_REN_Idanha_a_Nova_Folha_7_0.txt"
+            },
+            {
+              "punkt": 1,
+              "lat": 40.05314,
+              "lon": -7.133615,
+              "werte": [],
+              "roh": "ren_idanha_gfi_Carta_da_REN_Idanha_a_Nova_Folha_7_1.txt"
+            },
+            {
+              "punkt": 2,
+              "lat": 40.053527,
+              "lon": -7.133609,
+              "werte": [],
+              "roh": "ren_idanha_gfi_Carta_da_REN_Idanha_a_Nova_Folha_7_2.txt"
+            },
+            {
+              "punkt": 3,
+              "lat": 40.053332,
+              "lon": -7.133395,
+              "werte": [],
+              "roh": "ren_idanha_gfi_Carta_da_REN_Idanha_a_Nova_Folha_7_3.txt"
+            },
+            {
+              "punkt": 4,
+              "lat": 40.053718,
+              "lon": -7.133389,
+              "werte": [],
+              "roh": "ren_idanha_gfi_Carta_da_REN_Idanha_a_Nova_Folha_7_4.txt"
+            },
+            {
+              "punkt": 5,
+              "lat": 40.053136,
+              "lon": -7.13318,
+              "werte": [],
+              "roh": "ren_idanha_gfi_Carta_da_REN_Idanha_a_Nova_Folha_7_5.txt"
+            },
+            {
+              "punkt": 6,
+              "lat": 40.053717,
+              "lon": -7.133171,
+              "werte": [],
+              "roh": "ren_idanha_gfi_Carta_da_REN_Idanha_a_Nova_Folha_7_6.txt"
+            },
+            {
+              "punkt": 7,
+              "lat": 40.053134,
+              "lon": -7.132963,
+              "werte": [],
+              "roh": "ren_idanha_gfi_Carta_da_REN_Idanha_a_Nova_Folha_7_7.txt"
+            },
+            {
+              "punkt": 8,
+              "lat": 40.053715,
+              "lon": -7.132954,
+              "werte": [],
+              "roh": "ren_idanha_gfi_Carta_da_REN_Idanha_a_Nova_Folha_7_8.txt"
+            }
+          ],
+          "daten_am_grundstueck": false
+        },
+        {
+          "layer": "Carta_da_REN_-_Idanha-a-Nova_-_Folha_6",
+          "title": "Carta da REN - Idanha-a-Nova - Folha 6",
+          "abfragen": [
+            {
+              "punkt": 0,
+              "lat": 40.053309,
+              "lon": -7.133424,
+              "werte": [],
+              "roh": "ren_idanha_gfi_Carta_da_REN_Idanha_a_Nova_Folha_6_0.txt"
+            },
+            {
+              "punkt": 1,
+              "lat": 40.05314,
+              "lon": -7.133615,
+              "werte": [],
+              "roh": "ren_idanha_gfi_Carta_da_REN_Idanha_a_Nova_Folha_6_1.txt"
+            },
+            {
+              "punkt": 2,
+              "lat": 40.053527,
+              "lon": -7.133609,
+              "werte": [],
+              "roh": "ren_idanha_gfi_Carta_da_REN_Idanha_a_Nova_Folha_6_2.txt"
+            },
+            {
+              "punkt": 3,
+              "lat": 40.053332,
+              "lon": -7.133395,
+              "werte": [],
+              "roh": "ren_idanha_gfi_Carta_da_REN_Idanha_a_Nova_Folha_6_3.txt"
+            },
+            {
+              "punkt": 4,
+              "lat": 40.053718,
+              "lon": -7.133389,
+              "werte": [],
+              "roh": "ren_idanha_gfi_Carta_da_REN_Idanha_a_Nova_Folha_6_4.txt"
+            },
+            {
+              "punkt": 5,
+              "lat": 40.053136,
+              "lon": -7.13318,
+              "werte": [],
+              "roh": "ren_idanha_gfi_Carta_da_REN_Idanha_a_Nova_Folha_6_5.txt"
+            },
+            {
+              "punkt": 6,
+              "lat": 40.053717,
+              "lon": -7.133171,
+              "werte": [],
+              "roh": "ren_idanha_gfi_Carta_da_REN_Idanha_a_Nova_Folha_6_6.txt"
+            },
+            {
+              "punkt": 7,
+              "lat": 40.053134,
+              "lon": -7.132963,
+              "werte": [],
+              "roh": "ren_idanha_gfi_Carta_da_REN_Idanha_a_Nova_Folha_6_7.txt"
+            },
+            {
+              "punkt": 8,
+              "lat": 40.053715,
+              "lon": -7.132954,
+              "werte": [],
+              "roh": "ren_idanha_gfi_Carta_da_REN_Idanha_a_Nova_Folha_6_8.txt"
+            }
+          ],
+          "daten_am_grundstueck": false
+        },
+        {
+          "layer": "Carta_da_REN_-_Idanha-a-Nova_-_Folha_5",
+          "title": "Carta da REN - Idanha-a-Nova - Folha 5",
+          "abfragen": [
+            {
+              "punkt": 0,
+              "lat": 40.053309,
+              "lon": -7.133424,
+              "werte": [],
+              "roh": "ren_idanha_gfi_Carta_da_REN_Idanha_a_Nova_Folha_5_0.txt"
+            },
+            {
+              "punkt": 1,
+              "lat": 40.05314,
+              "lon": -7.133615,
+              "werte": [],
+              "roh": "ren_idanha_gfi_Carta_da_REN_Idanha_a_Nova_Folha_5_1.txt"
+            },
+            {
+              "punkt": 2,
+              "lat": 40.053527,
+              "lon": -7.133609,
+              "werte": [],
+              "roh": "ren_idanha_gfi_Carta_da_REN_Idanha_a_Nova_Folha_5_2.txt"
+            },
+            {
+              "punkt": 3,
+              "lat": 40.053332,
+              "lon": -7.133395,
+              "werte": [],
+              "roh": "ren_idanha_gfi_Carta_da_REN_Idanha_a_Nova_Folha_5_3.txt"
+            },
+            {
+              "punkt": 4,
+              "lat": 40.053718,
+              "lon": -7.133389,
+              "werte": [],
+              "roh": "ren_idanha_gfi_Carta_da_REN_Idanha_a_Nova_Folha_5_4.txt"
+            },
+            {
+              "punkt": 5,
+              "lat": 40.053136,
+              "lon": -7.13318,
+              "werte": [],
+              "roh": "ren_idanha_gfi_Carta_da_REN_Idanha_a_Nova_Folha_5_5.txt"
+            },
+            {
+              "punkt": 6,
+              "lat": 40.053717,
+              "lon": -7.133171,
+              "werte": [],
+              "roh": "ren_idanha_gfi_Carta_da_REN_Idanha_a_Nova_Folha_5_6.txt"
+            },
+            {
+              "punkt": 7,
+              "lat": 40.053134,
+              "lon": -7.132963,
+              "werte": [],
+              "roh": "ren_idanha_gfi_Carta_da_REN_Idanha_a_Nova_Folha_5_7.txt"
+            },
+            {
+              "punkt": 8,
+              "lat": 40.053715,
+              "lon": -7.132954,
+              "werte": [],
+              "roh": "ren_idanha_gfi_Carta_da_REN_Idanha_a_Nova_Folha_5_8.txt"
+            }
+          ],
+          "daten_am_grundstueck": false
+        },
+        {
+          "layer": "Carta_da_REN_-_Idanha-a-Nova_-_Folha_4",
+          "title": "Carta da REN - Idanha-a-Nova - Folha 4",
+          "abfragen": [
+            {
+              "punkt": 0,
+              "lat": 40.053309,
+              "lon": -7.133424,
+              "werte": [],
+              "roh": "ren_idanha_gfi_Carta_da_REN_Idanha_a_Nova_Folha_4_0.txt"
+            },
+            {
+              "punkt": 1,
+              "lat": 40.05314,
+              "lon": -7.133615,
+              "werte": [],
+              "roh": "ren_idanha_gfi_Carta_da_REN_Idanha_a_Nova_Folha_4_1.txt"
+            },
+            {
+              "punkt": 2,
+              "lat": 40.053527,
+              "lon": -7.133609,
+              "werte": [],
+              "roh": "ren_idanha_gfi_Carta_da_REN_Idanha_a_Nova_Folha_4_2.txt"
+            },
+            {
+              "punkt": 3,
+              "lat": 40.053332,
+              "lon": -7.133395,
+              "werte": [],
+              "roh": "ren_idanha_gfi_Carta_da_REN_Idanha_a_Nova_Folha_4_3.txt"
+            },
+            {
+              "punkt": 4,
+              "lat": 40.053718,
+              "lon": -7.133389,
+              "werte": [],
+              "roh": "ren_idanha_gfi_Carta_da_REN_Idanha_a_Nova_Folha_4_4.txt"
+            },
+            {
+              "punkt": 5,
+              "lat": 40.053136,
+              "lon": -7.13318,
+              "werte": [],
+              "roh": "ren_idanha_gfi_Carta_da_REN_Idanha_a_Nova_Folha_4_5.txt"
+            },
+            {
+              "punkt": 6,
+              "lat": 40.053717,
+              "lon": -7.133171,
+              "werte": [],
+              "roh": "ren_idanha_gfi_Carta_da_REN_Idanha_a_Nova_Folha_4_6.txt"
+            },
+            {
+              "punkt": 7,
+              "lat": 40.053134,
+              "lon": -7.132963,
+              "werte": [],
+              "roh": "ren_idanha_gfi_Carta_da_REN_Idanha_a_Nova_Folha_4_7.txt"
+            },
+            {
+              "punkt": 8,
+              "lat": 40.053715,
+              "lon": -7.132954,
+              "werte": [],
+              "roh": "ren_idanha_gfi_Carta_da_REN_Idanha_a_Nova_Folha_4_8.txt"
+            }
+          ],
+          "daten_am_grundstueck": false
+        },
+        {
+          "layer": "Carta_da_REN_-_Idanha-a-Nova_-_Folha_3",
+          "title": "Carta da REN - Idanha-a-Nova - Folha 3",
+          "abfragen": [
+            {
+              "punkt": 0,
+              "lat": 40.053309,
+              "lon": -7.133424,
+              "werte": [],
+              "roh": "ren_idanha_gfi_Carta_da_REN_Idanha_a_Nova_Folha_3_0.txt"
+            },
+            {
+              "punkt": 1,
+              "lat": 40.05314,
+              "lon": -7.133615,
+              "werte": [],
+              "roh": "ren_idanha_gfi_Carta_da_REN_Idanha_a_Nova_Folha_3_1.txt"
+            },
+            {
+              "punkt": 2,
+              "lat": 40.053527,
+              "lon": -7.133609,
+              "werte": [],
+              "roh": "ren_idanha_gfi_Carta_da_REN_Idanha_a_Nova_Folha_3_2.txt"
+            },
+            {
+              "punkt": 3,
+              "lat": 40.053332,
+              "lon": -7.133395,
+              "werte": [],
+              "roh": "ren_idanha_gfi_Carta_da_REN_Idanha_a_Nova_Folha_3_3.txt"
+            },
+            {
+              "punkt": 4,
+              "lat": 40.053718,
+              "lon": -7.133389,
+              "werte": [],
+              "roh": "ren_idanha_gfi_Carta_da_REN_Idanha_a_Nova_Folha_3_4.txt"
+            },
+            {
+              "punkt": 5,
+              "lat": 40.053136,
+              "lon": -7.13318,
+              "werte": [],
+              "roh": "ren_idanha_gfi_Carta_da_REN_Idanha_a_Nova_Folha_3_5.txt"
+            },
+            {
+              "punkt": 6,
+              "lat": 40.053717,
+              "lon": -7.133171,
+              "werte": [],
+              "roh": "ren_idanha_gfi_Carta_da_REN_Idanha_a_Nova_Folha_3_6.txt"
+            },
+            {
+              "punkt": 7,
+              "lat": 40.053134,
+              "lon": -7.132963,
+              "werte": [],
+              "roh": "ren_idanha_gfi_Carta_da_REN_Idanha_a_Nova_Folha_3_7.txt"
+            },
+            {
+              "punkt": 8,
+              "lat": 40.053715,
+              "lon": -7.132954,
+              "werte": [],
+              "roh": "ren_idanha_gfi_Carta_da_REN_Idanha_a_Nova_Folha_3_8.txt"
+            }
+          ],
+          "daten_am_grundstueck": false
+        },
+        {
+          "layer": "Carta_da_REN_-_Idanha-a-Nova_-_Folha_2",
+          "title": "Carta da REN - Idanha-a-Nova - Folha 2",
+          "abfragen": [
+            {
+              "punkt": 0,
+              "lat": 40.053309,
+              "lon": -7.133424,
+              "werte": [
+                {
+                  "NAMEREN": "Carta da Reserva EcolÃ³gica Nacional - Idanha-a-Nova - Folha 2",
+                  "DTCC": "0505",
+                  "IDESTADO": "1",
+                  "ANOREN": "2017",
+                  "OBS": "Ãrea do municÃ­pio representada por 10 peÃ§as grÃ¡ficas",
+                  "LINK_LEGEND": "https://snit-mais.dgterritorio.gov.pt/SNIT/Imagens/REN/ren0505_2017_f2_ leg.jpg",
+                  "_layer": "Carta_da_REN_-_Idanha-a-Nova_-_Folha_2"
+                }
+              ],
+              "roh": "ren_idanha_gfi_Carta_da_REN_Idanha_a_Nova_Folha_2_0.txt"
+            },
+            {
+              "punkt": 1,
+              "lat": 40.05314,
+              "lon": -7.133615,
+              "werte": [
+                {
+                  "NAMEREN": "Carta da Reserva EcolÃ³gica Nacional - Idanha-a-Nova - Folha 2",
+                  "DTCC": "0505",
+                  "IDESTADO": "1",
+                  "ANOREN": "2017",
+                  "OBS": "Ãrea do municÃ­pio representada por 10 peÃ§as grÃ¡ficas",
+                  "LINK_LEGEND": "https://snit-mais.dgterritorio.gov.pt/SNIT/Imagens/REN/ren0505_2017_f2_ leg.jpg",
+                  "_layer": "Carta_da_REN_-_Idanha-a-Nova_-_Folha_2"
+                }
+              ],
+              "roh": "ren_idanha_gfi_Carta_da_REN_Idanha_a_Nova_Folha_2_1.txt"
+            },
+            {
+              "punkt": 2,
+              "lat": 40.053527,
+              "lon": -7.133609,
+              "werte": [
+                {
+                  "NAMEREN": "Carta da Reserva EcolÃ³gica Nacional - Idanha-a-Nova - Folha 2",
+                  "DTCC": "0505",
+                  "IDESTADO": "1",
+                  "ANOREN": "2017",
+                  "OBS": "Ãrea do municÃ­pio representada por 10 peÃ§as grÃ¡ficas",
+                  "LINK_LEGEND": "https://snit-mais.dgterritorio.gov.pt/SNIT/Imagens/REN/ren0505_2017_f2_ leg.jpg",
+                  "_layer": "Carta_da_REN_-_Idanha-a-Nova_-_Folha_2"
+                }
+              ],
+              "roh": "ren_idanha_gfi_Carta_da_REN_Idanha_a_Nova_Folha_2_2.txt"
+            },
+            {
+              "punkt": 3,
+              "lat": 40.053332,
+              "lon": -7.133395,
+              "werte": [
+                {
+                  "NAMEREN": "Carta da Reserva EcolÃ³gica Nacional - Idanha-a-Nova - Folha 2",
+                  "DTCC": "0505",
+                  "IDESTADO": "1",
+                  "ANOREN": "2017",
+                  "OBS": "Ãrea do municÃ­pio representada por 10 peÃ§as grÃ¡ficas",
+                  "LINK_LEGEND": "https://snit-mais.dgterritorio.gov.pt/SNIT/Imagens/REN/ren0505_2017_f2_ leg.jpg",
+                  "_layer": "Carta_da_REN_-_Idanha-a-Nova_-_Folha_2"
+                }
+              ],
+              "roh": "ren_idanha_gfi_Carta_da_REN_Idanha_a_Nova_Folha_2_3.txt"
+            },
+            {
+              "punkt": 4,
+              "lat": 40.053718,
+              "lon": -7.133389,
+              "werte": [
+                {
+                  "NAMEREN": "Carta da Reserva EcolÃ³gica Nacional - Idanha-a-Nova - Folha 2",
+                  "DTCC": "0505",
+                  "IDESTADO": "1",
+                  "ANOREN": "2017",
+                  "OBS": "Ãrea do municÃ­pio representada por 10 peÃ§as grÃ¡ficas",
+                  "LINK_LEGEND": "https://snit-mais.dgterritorio.gov.pt/SNIT/Imagens/REN/ren0505_2017_f2_ leg.jpg",
+                  "_layer": "Carta_da_REN_-_Idanha-a-Nova_-_Folha_2"
+                }
+              ],
+              "roh": "ren_idanha_gfi_Carta_da_REN_Idanha_a_Nova_Folha_2_4.txt"
+            },
+            {
+              "punkt": 5,
+              "lat": 40.053136,
+              "lon": -7.13318,
+              "werte": [
+                {
+                  "NAMEREN": "Carta da Reserva EcolÃ³gica Nacional - Idanha-a-Nova - Folha 2",
+                  "DTCC": "0505",
+                  "IDESTADO": "1",
+                  "ANOREN": "2017",
+                  "OBS": "Ãrea do municÃ­pio representada por 10 peÃ§as grÃ¡ficas",
+                  "LINK_LEGEND": "https://snit-mais.dgterritorio.gov.pt/SNIT/Imagens/REN/ren0505_2017_f2_ leg.jpg",
+                  "_layer": "Carta_da_REN_-_Idanha-a-Nova_-_Folha_2"
+                }
+              ],
+              "roh": "ren_idanha_gfi_Carta_da_REN_Idanha_a_Nova_Folha_2_5.txt"
+            },
+            {
+              "punkt": 6,
+              "lat": 40.053717,
+              "lon": -7.133171,
+              "werte": [
+                {
+                  "NAMEREN": "Carta da Reserva EcolÃ³gica Nacional - Idanha-a-Nova - Folha 2",
+                  "DTCC": "0505",
+                  "IDESTADO": "1",
+                  "ANOREN": "2017",
+                  "OBS": "Ãrea do municÃ­pio representada por 10 peÃ§as grÃ¡ficas",
+                  "LINK_LEGEND": "https://snit-mais.dgterritorio.gov.pt/SNIT/Imagens/REN/ren0505_2017_f2_ leg.jpg",
+                  "_layer": "Carta_da_REN_-_Idanha-a-Nova_-_Folha_2"
+                }
+              ],
+              "roh": "ren_idanha_gfi_Carta_da_REN_Idanha_a_Nova_Folha_2_6.txt"
+            },
+            {
+              "punkt": 7,
+              "lat": 40.053134,
+              "lon": -7.132963,
+              "werte": [
+                {
+                  "NAMEREN": "Carta da Reserva EcolÃ³gica Nacional - Idanha-a-Nova - Folha 2",
+                  "DTCC": "0505",
+                  "IDESTADO": "1",
+                  "ANOREN": "2017",
+                  "OBS": "Ãrea do municÃ­pio representada por 10 peÃ§as grÃ¡ficas",
+                  "LINK_LEGEND": "https://snit-mais.dgterritorio.gov.pt/SNIT/Imagens/REN/ren0505_2017_f2_ leg.jpg",
+                  "_layer": "Carta_da_REN_-_Idanha-a-Nova_-_Folha_2"
+                }
+              ],
+              "roh": "ren_idanha_gfi_Carta_da_REN_Idanha_a_Nova_Folha_2_7.txt"
+            },
+            {
+              "punkt": 8,
+              "lat": 40.053715,
+              "lon": -7.132954,
+              "werte": [
+                {
+                  "NAMEREN": "Carta da Reserva EcolÃ³gica Nacional - Idanha-a-Nova - Folha 2",
+                  "DTCC": "0505",
+                  "IDESTADO": "1",
+                  "ANOREN": "2017",
+                  "OBS": "Ãrea do municÃ­pio representada por 10 peÃ§as grÃ¡ficas",
+                  "LINK_LEGEND": "https://snit-mais.dgterritorio.gov.pt/SNIT/Imagens/REN/ren0505_2017_f2_ leg.jpg",
+                  "_layer": "Carta_da_REN_-_Idanha-a-Nova_-_Folha_2"
+                }
+              ],
+              "roh": "ren_idanha_gfi_Carta_da_REN_Idanha_a_Nova_Folha_2_8.txt"
+            }
+          ],
+          "daten_am_grundstueck": true,
+          "getmap_png_detail": "documents/wms_auszuege/ren_idanha_Carta_da_REN_Idanha_a_Nova_Folha_2_detail.png",
+          "getmap_bbox_epsg3763_detail": [
+            85098.10056131592,
+            43019.966549876255,
+            85509.1937718567,
+            43448.774152531005
+          ],
+          "getmap_png_uebersicht": "documents/wms_auszuege/ren_idanha_Carta_da_REN_Idanha_a_Nova_Folha_2_uebersicht.png",
+          "getmap_bbox_epsg3763_uebersicht": [
+            84448.11570032671,
+            42370.25753278242,
+            86158.41451657127,
+            44098.63961361079
+          ],
+          "getmap_png": "documents/wms_auszuege/ren_idanha_Carta_da_REN_Idanha_a_Nova_Folha_2_uebersicht.png",
+          "getmap_bbox_epsg3763": [
+            84448.11570032671,
+            42370.25753278242,
+            86158.41451657127,
+            44098.63961361079
+          ]
+        },
+        {
+          "layer": "Carta_da_REN_-_Idanha-a-Nova_-_Folha_1",
+          "title": "Carta da REN - Idanha-a-Nova - Folha 1",
+          "abfragen": [
+            {
+              "punkt": 0,
+              "lat": 40.053309,
+              "lon": -7.133424,
+              "werte": [],
+              "roh": "ren_idanha_gfi_Carta_da_REN_Idanha_a_Nova_Folha_1_0.txt"
+            },
+            {
+              "punkt": 1,
+              "lat": 40.05314,
+              "lon": -7.133615,
+              "werte": [],
+              "roh": "ren_idanha_gfi_Carta_da_REN_Idanha_a_Nova_Folha_1_1.txt"
+            },
+            {
+              "punkt": 2,
+              "lat": 40.053527,
+              "lon": -7.133609,
+              "werte": [],
+              "roh": "ren_idanha_gfi_Carta_da_REN_Idanha_a_Nova_Folha_1_2.txt"
+            },
+            {
+              "punkt": 3,
+              "lat": 40.053332,
+              "lon": -7.133395,
+              "werte": [],
+              "roh": "ren_idanha_gfi_Carta_da_REN_Idanha_a_Nova_Folha_1_3.txt"
+            },
+            {
+              "punkt": 4,
+              "lat": 40.053718,
+              "lon": -7.133389,
+              "werte": [],
+              "roh": "ren_idanha_gfi_Carta_da_REN_Idanha_a_Nova_Folha_1_4.txt"
+            },
+            {
+              "punkt": 5,
+              "lat": 40.053136,
+              "lon": -7.13318,
+              "werte": [],
+              "roh": "ren_idanha_gfi_Carta_da_REN_Idanha_a_Nova_Folha_1_5.txt"
+            },
+            {
+              "punkt": 6,
+              "lat": 40.053717,
+              "lon": -7.133171,
+              "werte": [],
+              "roh": "ren_idanha_gfi_Carta_da_REN_Idanha_a_Nova_Folha_1_6.txt"
+            },
+            {
+              "punkt": 7,
+              "lat": 40.053134,
+              "lon": -7.132963,
+              "werte": [],
+              "roh": "ren_idanha_gfi_Carta_da_REN_Idanha_a_Nova_Folha_1_7.txt"
+            },
+            {
+              "punkt": 8,
+              "lat": 40.053715,
+              "lon": -7.132954,
+              "werte": [],
+              "roh": "ren_idanha_gfi_Carta_da_REN_Idanha_a_Nova_Folha_1_8.txt"
+            }
+          ],
+          "daten_am_grundstueck": false
+        }
+      ],
+      "status": "nicht_verifiziert",
+      "hinweis": "SNIT-WMS publiziert die Plankarten überwiegend als georeferenzierte Raster; GetFeatureInfo liefert ggf. nur Pixel-/Blattinformationen. Auswertung der PNG-Auszüge gegen die Legende im Regulamento erforderlich (visuelle/fachliche Verifikation)."
+    }
+  ],
+  "orthofotos": {
+    "ortos2025-rgb": {
+      "collection": "ortos2025-rgb",
+      "title": "Ortofotos 25 cm - Portugal Continental - 2025 - (Cor Verdadeira)",
+      "temporal": {
+        "interval": [
+          [
+            "2025-01-01T00:00:00+00:00",
+            "2025-12-31T23:59:00+00:00"
+          ]
+        ]
+      },
+      "status": "api_fehler"
+    },
+    "ortos-rgb": {
+      "collection": "ortos-rgb",
+      "title": "OrtoSat 30 cm - Portugal Continental - 2023 (Cor Verdadeira)",
+      "temporal": {
+        "interval": [
+          [
+            null,
+            null
+          ]
+        ]
+      },
+      "status": "ok",
+      "file": "processed/ortho_ortos-rgb.png",
+      "bbox_wgs84": [
+        -7.134749185270202,
+        40.05220636695752,
+        -7.132034146988343,
+        40.05444936057741
+      ],
+      "url": "https://ogcapi.dgterritorio.gov.pt/collections/ortos-rgb/map?f=png&bbox=-7.134749%2C40.052206%2C-7.132034%2C40.054449&width=1000&height=1079"
+    },
+    "ortos2018-rgb": {
+      "collection": "ortos2018-rgb",
+      "title": "Ortofotos 25 cm - Portugal Continental - 2018 - (Cor Verdadeira)",
+      "temporal": {
+        "interval": [
+          [
+            "2018-01-01T00:00:00+00:00",
+            "2018-12-31T23:59:00+00:00"
+          ]
+        ]
+      },
+      "status": "api_fehler"
+    }
+  },
+  "gelaende": {
+    "status": "ok",
+    "quelle": "Copernicus GLO-30 DSM, bilinear auf 10 m EPSG:3763 resampelt",
+    "aufloesung_hinweis": "Native ~30 m: das Grundstück umfasst nur ~10 native Pixel - nur Indikation",
+    "hoehe_min_m": 438.4,
+    "hoehe_max_m": 443.8,
+    "hoehe_mittel_m": 440.1,
+    "neigung_mittel_grad": 2.9,
+    "neigung_max_grad": 7.2,
+    "neigung_p90_grad": 5.1,
+    "neigung_mittel_prozent": 5.1,
+    "exposition_anteile": {
+      "N": 0.298,
+      "O": 0.219,
+      "NO": 0.167,
+      "SO": 0.132,
+      "SW": 0.123,
+      "S": 0.053,
+      "W": 0.009
+    },
+    "n_rasterzellen_10m": 114
+  },
+  "osm": {
+    "osm": {
+      "thema": "OSM Wege/Gebäude/Strom (nicht amtlich)",
+      "status": "api_fehler",
+      "hinweis": "Overpass nicht erreichbar - keine Aussage"
+    }
+  },
+  "nachbarparzellen": {
+    "status": "ok",
+    "n_parzellen_im_suchraum": 19,
+    "angrenzende_parzellen": [
+      {
+        "nationalcadastralreference": "AAA001303322",
+        "areavalue": 75279.0,
+        "distanz_m": 0.0,
+        "grenzlaenge_m": 136.6
+      },
+      {
+        "nationalcadastralreference": "AAA001303315",
+        "areavalue": 14850.0,
+        "distanz_m": 0.0,
+        "grenzlaenge_m": 131.4
+      },
+      {
+        "nationalcadastralreference": "AAA001303313",
+        "areavalue": 13703.0,
+        "distanz_m": 0.0,
+        "grenzlaenge_m": 130.7
+      }
+    ],
+    "hinweis": "Lücken zwischen Parzellen entlang der Nordgrenze entsprechen i.d.R. öffentlichen Wegen (nicht katastriert) - nicht verifiziert"
+  },
+  "dokumente": [
+    {
+      "titel": "clique aqui",
+      "url": "http://www.dgterritorio.pt/AcessoSimples/plantas.aspx?CONCNAME=IDANHA-A-NOVA&TI=PDM&IDIGT=73&TP=TODOS",
+      "status": "link_only",
+      "hinweis": "Plantas (SNIT) - interaktiver Link, nicht automatisiert geladen"
+    },
+    {
+      "titel": "&nbsp;",
+      "url": "http://www.dgterritorio.pt/AcessoSimples/plantas.aspx?CONCNAME=IDANHA-A-NOVA&TI=PDM&IDIGT=73&TP=TODOS",
+      "status": "link_only",
+      "hinweis": "Plantas (SNIT) - interaktiver Link, nicht automatisiert geladen"
+    },
+    {
+      "titel": "clique aqui",
+      "url": "http://www.dgterritorio.pt/sistemas_de_informacao/snit/igt_em_vigor__snit_/acesso_simples/",
+      "status": "link_only",
+      "hinweis": "Plantas (SNIT) - interaktiver Link, nicht automatisiert geladen"
+    },
+    {
+      "titel": "Deliberação camarária",
+      "url": "https://www.cm-idanhanova.pt/media/348752/Deliberacao_Camara_REOT_30_05_2022.pdf",
+      "herkunft": "Câmara Municipal de Idanha-a-Nova - Seite PDM",
+      "status": "ok",
+      "datei": "documents/pdm/Deliberacao_Camara_REOT_30_05_2022.pdf",
+      "bytes": 749841,
+      "sha256": "8e7746de0f21ad1a84dfa03e7d9b14e37f65b8ae15e1cde03c99567a7487b742"
+    },
+    {
+      "titel": "Abertura do período de discussão pública do Relatório sobre o Estado do Ordenamento do Território (REOT) de Idanha-a-Nova",
+      "url": "https://files.dre.pt/2s/2022/06/118000000/0036400364.pdf",
+      "herkunft": "Câmara Municipal de Idanha-a-Nova - Seite PDM",
+      "status": "ok",
+      "datei": "documents/pdm/0036400364.pdf",
+      "bytes": 282139,
+      "sha256": "8748707896873da954449fbd1fd431edce149dcbb5e2e6a9bcdcaba1cb27dc07"
+    },
+    {
+      "titel": "Abertura do procedimento de revisão do Plano Diretor Municipal de Idanha-a-Nova",
+      "url": "https://files.dre.pt/2s/2022/06/120000000/0015100152.pdf",
+      "herkunft": "Câmara Municipal de Idanha-a-Nova - Seite PDM",
+      "status": "ok",
+      "datei": "documents/pdm/0015100152.pdf",
+      "bytes": 319365,
+      "sha256": "cc7f3641999701d0b503078db6a9d990776cc83ef0c90c7d03ac3ec4d857aaec"
+    },
+    {
+      "titel": "Deliberação camarária",
+      "url": "https://www.idanha.pt/media/4922/deliberacao_camara.pdf",
+      "herkunft": "Câmara Municipal de Idanha-a-Nova - Seite PDM",
+      "status": "api_fehler"
+    },
+    {
+      "titel": "Aviso Diário da República",
+      "url": "https://www.cm-idanhanova.pt/media/348664/Aviso_DR.pdf",
+      "herkunft": "Câmara Municipal de Idanha-a-Nova - Seite PDM",
+      "status": "ok",
+      "datei": "documents/pdm/Aviso_DR.pdf",
+      "bytes": 232109,
+      "sha256": "c9a4c4d6ad6605d8e9c3e87c566645d4f24a5b0c651939c41d96a981764a49c4"
+    },
+    {
+      "titel": "Aviso Diário da República - Discussão Pública",
+      "url": "https://www.cm-idanhanova.pt/media/348672/Aviso_DR_Discusso_Publica.pdf",
+      "herkunft": "Câmara Municipal de Idanha-a-Nova - Seite PDM",
+      "status": "ok",
+      "datei": "documents/pdm/Aviso_DR_Discusso_Publica.pdf",
+      "bytes": 223654,
+      "sha256": "0bbd0db0f5d9a27966cce68bab2627865bc7e99b65d8737803db1f97d5748f72"
+    },
+    {
+      "titel": "Relatório Regulamento CCDRC",
+      "url": "https://www.cm-idanhanova.pt/media/348656/Relatorio_Regulamento_CCDRC.pdf",
+      "herkunft": "Câmara Municipal de Idanha-a-Nova - Seite PDM",
+      "status": "ok",
+      "datei": "documents/pdm/Relatorio_Regulamento_CCDRC.pdf",
+      "bytes": 335353,
+      "sha256": "59b9ad538e0c2e8f57229f76177dd9b03d39c7b2b9b7a61aa8f6a4da4533ab0d"
+    },
+    {
+      "titel": "Relatório Fundamentação CCDRC",
+      "url": "https://www.cm-idanhanova.pt/media/348648/Relatorio_Fundamentacao_CCDRC.pdf",
+      "herkunft": "Câmara Municipal de Idanha-a-Nova - Seite PDM",
+      "status": "ok",
+      "datei": "documents/pdm/Relatorio_Fundamentacao_CCDRC.pdf",
+      "bytes": 373396,
+      "sha256": "43313fdef26041ad215a40ee1c549ad2b2a504ac7ce9051d06c5985f2cc458e2"
+    },
+    {
+      "titel": "Plano Diretor Municipal",
+      "url": "https://www.cm-idanhanova.pt/media/132223/PDM.pdf",
+      "herkunft": "Câmara Municipal de Idanha-a-Nova - Seite PDM",
+      "status": "ok",
+      "datei": "documents/pdm/PDM.pdf",
+      "bytes": 1963259,
+      "sha256": "df93ba2aacd2ef33c35063b84f5f49f325089ce1ca44d94b32187f752bda84a5"
+    },
+    {
+      "titel": "Alteração ao PDM 2001",
+      "url": "https://www.cm-idanhanova.pt/media/132217/PDM%201.pdf",
+      "herkunft": "Câmara Municipal de Idanha-a-Nova - Seite PDM",
+      "status": "ok",
+      "datei": "documents/pdm/PDM_1.pdf",
+      "bytes": 92174,
+      "sha256": "0f91a5fbd3bd44745bb7aa709085b62af4a8fa01c8248ee50e862d0fcecca68e"
+    },
+    {
+      "titel": "Alteração ao PDM 2004",
+      "url": "https://www.cm-idanhanova.pt/media/132220/PDM%202.pdf",
+      "herkunft": "Câmara Municipal de Idanha-a-Nova - Seite PDM",
+      "status": "ok",
+      "datei": "documents/pdm/PDM_2.pdf",
+      "bytes": 92215,
+      "sha256": "a4c0972ae2217cf9e96530fd6efde7db758143e397009beb3e4b30d021f0f19e"
+    },
+    {
+      "titel": "Alteração do Plano Diretor Municipal de Idanha-a-Nova",
+      "url": "https://www.cm-idanhanova.pt/media/101800/2014_alteracao_PDM.pdf",
+      "herkunft": "Câmara Municipal de Idanha-a-Nova - Seite PDM",
+      "status": "ok",
+      "datei": "documents/pdm/2014_alteracao_PDM.pdf",
+      "bytes": 271009,
+      "sha256": "aa60186635c8048d1b5d1da2e5009b823f961d58a5dc617cfbbdab972f285f5b"
+    },
+    {
+      "titel": "Diploma der Servitut/Restriktion (aus SRUP-Attribut serv_hiperligacao)",
+      "url": "https://files.dre.pt/1s/1992/06/126b02/00520054.pdf",
+      "herkunft": "DGT SNIT",
+      "status": "ok",
+      "datei": "documents/srup_diplomas/00520054.pdf",
+      "bytes": 172312,
+      "sha256": "830b5c87b18e073484777625bb6bed89766e078b8bbab4552281e398aa041adb"
+    },
+    {
+      "titel": "Diploma der Servitut/Restriktion (aus SRUP-Attribut serv_hiperligacao)",
+      "url": "https://snit-mais.dgterritorio.gov.pt/SNIT/Diplomas/RCM%2043_1994.pdf",
+      "herkunft": "DGT SNIT",
+      "status": "ok",
+      "datei": "documents/srup_diplomas/RCM_43_1994.pdf",
+      "bytes": 1963259,
+      "sha256": "df93ba2aacd2ef33c35063b84f5f49f325089ce1ca44d94b32187f752bda84a5"
+    },
+    {
+      "titel": "Diploma der Servitut/Restriktion (aus SRUP-Attribut serv_hiperligacao)",
+      "url": "https://snit-mais.dgterritorio.gov.pt/SRUP/DL%20124_2006.pdf",
+      "herkunft": "DGT SNIT",
+      "status": "ok",
+      "datei": "documents/srup_diplomas/DL_124_2006.pdf",
+      "bytes": 197176,
+      "sha256": "c29aff9f3e461d9e591e263a205944c65ac63f06224cab616a2ae70e768393a3"
+    }
+  ],
+  "nicht_automatisiert": {
+    "BUPI mapapublico": "Kein dokumentierter öffentlicher API-Endpunkt; Web-Viewer. Für nicht-katastrierte Gebiete relevant – hier liegt ein Cadastro Predial vor.",
+    "SNIC (snic.dgterritorio.gov.pt)": "Zugriff mit HTTP 403 verweigert (siehe errors.json, falls erneut geprüft).",
+    "Finanças / Caderneta Predial, Conservatória (Certidão Permanente)": "Nicht öffentlich/kostenpflichtig - bewusst nicht abgerufen.",
+    "Stromnetz E-REDES (Mittel-/Niederspannung)": "Kein offener amtlicher Geodienst für die Verteilnetz-Trassen gefunden; SRUP enthält nur Transportnetz.",
+    "SNIC_http_check": "nicht erreichbar (siehe errors.json)",
+    "BUPI_http_check": "nicht erreichbar (siehe errors.json)"
+  },
+  "statuslegende": {
+    "ueberschneidung": "Überschneidung",
+    "keine_raeumliche_ueberschneidung": "keine räumliche Überschneidung",
+    "keine_daten_verfuegbar": "keine Daten verfügbar",
+    "api_fehler": "API-Fehler",
+    "unvollstaendige_daten": "unvollständige Daten",
+    "nicht_verifiziert": "nicht verifiziert",
+    "ok": "ok"
+  },
+  "fehleranzahl": 7,
+  "laufzeit_s": 828.8
+}

@@ -1,0 +1,93 @@
+{
+  "id": "COSc2025",
+  "links": [
+    {
+      "type": "text/html",
+      "rel": "canonical",
+      "title": "information",
+      "href": "https://snig.dgterritorio.gov.pt/rndg/srv/por/catalog.search#/metadata/728c64da-b779-4316-aeb4-3cb7c2b1660c",
+      "hreflang": "en-US"
+    },
+    {
+      "type": "application/json",
+      "rel": "root",
+      "title": "The landing page of this server as JSON",
+      "href": "https://ogcapi.dgterritorio.gov.pt?f=json"
+    },
+    {
+      "type": "text/html",
+      "rel": "root",
+      "title": "The landing page of this server as HTML",
+      "href": "https://ogcapi.dgterritorio.gov.pt?f=html"
+    },
+    {
+      "type": "application/json",
+      "rel": "self",
+      "title": "This document as JSON",
+      "href": "https://ogcapi.dgterritorio.gov.pt/collections/COSc2025?f=json"
+    },
+    {
+      "type": "application/ld+json",
+      "rel": "alternate",
+      "title": "This document as RDF (JSON-LD)",
+      "href": "https://ogcapi.dgterritorio.gov.pt/collections/COSc2025?f=jsonld"
+    },
+    {
+      "type": "text/html",
+      "rel": "alternate",
+      "title": "This document as HTML",
+      "href": "https://ogcapi.dgterritorio.gov.pt/collections/COSc2025?f=html"
+    },
+    {
+      "type": "image/png",
+      "rel": "http://www.opengis.net/def/rel/ogc/1.0/map",
+      "title": "Map as png",
+      "href": "https://ogcapi.dgterritorio.gov.pt/collections/COSc2025/map?f=png"
+    }
+  ],
+  "title": "Carta de Ocupação do Solo Conjuntural - 2025",
+  "description": "A COSc foi criada com o objetivo de fornecer informação complementar à Carta de Uso e Ocupação do Solo (COS), e retrata a ocupação do solo num ano específico e não o uso do solo.",
+  "keywords": [
+    "Sentinel",
+    "DGT",
+    "Imagem de Satélite",
+    "Deteção Remota",
+    "Copernicus",
+    "Sentinel-2",
+    "Carta de ocupação do solo",
+    "Cartografia temática",
+    "COSsim",
+    "COSsim2025",
+    "COSc",
+    "COSc2025",
+    "SMOS",
+    "2025",
+    "infoMapAccessService",
+    "infoFeatureAccessService",
+    "HVD",
+    "Observação da Terra e do ambiente",
+    "Cartografia Oficial",
+    "Ocupação do solo"
+  ],
+  "extent": {
+    "spatial": {
+      "bbox": [
+        [
+          -10.1934,
+          36.7643,
+          -5.70954,
+          42.2796
+        ]
+      ],
+      "crs": "http://www.opengis.net/def/crs/EPSG/0/3763"
+    },
+    "temporal": {
+      "interval": [
+        [
+          null,
+          null
+        ]
+      ]
+    }
+  }
+}

@@ -1,0 +1,835 @@
+{
+  "docType": "metadata",
+  "document": "",
+  "metadataIdentifier": "9a9c5548-eb27-48a2-b850-09d3c9069b2d",
+  "isHVD": "Sim",
+  "groupHVD": [
+    "Total",
+    "Observação da terra e do ambiente"
+  ],
+  "cartografia": "Cartografia Oficial",
+  "geographicCoverage": "PT1",
+  "geographicCoverageDesc": "Portugal Continental",
+  "geographicCoverageOrd": "02PT1",
+  "openServiceType": [
+    "view",
+    "download",
+    "viewAndDowload"
+  ],
+  "legalConstraints": "Acesso público sem restrições",
+  "dataPolicy": "Dados abertos",
+  "denominatorRange": "10000_100000",
+  "denominatorRangeDesc": "De 1:10 000 a 1:100 000",
+  "denominatorRangeOrd": "02_10000_100000",
+  "resolutionRange": "undefined",
+  "resolutionRangeDesc": "Não definida",
+  "resolutionRangeOrd": "04_undefined",
+  "referenceDateOrd": "0001-01-01",
+  "dataFormat": [
+    "ESRI Shapefile",
+    "TIFF",
+    "Outros"
+  ],
+  "dataFormatOrd": [
+    "ESRI Shapefile",
+    "TIFF",
+    "ZZ01_other"
+  ],
+  "dataType": "vector",
+  "dataTypeOrd": "01vector",
+  "standardNameObject": {
+    "default": "ISO 19115 Sistema de Metadados dos Açores",
+    "langpor": "ISO 19115 Sistema de Metadados dos Açores"
+  },
+  "resourceTypeNameObject": {
+    "default": "Conjunto de dados geográficos",
+    "langpor": "Conjunto de dados geográficos"
+  },
+  "indexingDate": 1796745127871,
+  "dateStamp": "2026-12-04T00:00:00.000Z",
+  "mainLanguage": "por",
+  "resourceType": [
+    "dataset"
+  ],
+  "OrgObject": {
+    "default": "Direção-Geral do Território",
+    "langpor": "Direção-Geral do Território"
+  },
+  "pointOfContactOrgObject": {
+    "default": "Direção-Geral do Território",
+    "langpor": "Direção-Geral do Território"
+  },
+  "contact": [
+    {
+      "organisationObject": {
+        "default": "Direção-Geral do Território",
+        "langpor": "Direção-Geral do Território"
+      },
+      "role": "pointOfContact",
+      "email": "smos@dgterritorio.pt",
+      "website": "",
+      "logo": "",
+      "individual": "Direção-Geral do Território",
+      "position": "",
+      "phone": "(+351) 213819600",
+      "address": "Rua Artilharia Um, 107, Lisboa, 1099-052 LISBOA, Portugal"
+    }
+  ],
+  "cl_hierarchyLevel": [
+    {
+      "key": "dataset",
+      "default": "Conjunto de dados",
+      "langpor": "Conjunto de dados",
+      "link": "http://standards.iso.org/ittf/PubliclyAvailableStandards/ISO_19139_Schemas/resources/codelist/ML_gmxCodelists.xml#MD_ScopeCode",
+      "text": "dataset"
+    }
+  ],
+  "cl_maintenanceAndUpdateFrequency": [
+    {
+      "key": "asNeeded",
+      "default": "Quando necessário",
+      "langpor": "Quando necessário",
+      "link": "http://standards.iso.org/ittf/PubliclyAvailableStandards/ISO_19139_Schemas/resources/codelist/ML_gmxCodelists.xml#MD_MaintenanceFrequencyCode",
+      "text": "asNeeded"
+    }
+  ],
+  "cl_type": [
+    {
+      "key": "theme",
+      "default": "Tema",
+      "langpor": "Tema",
+      "link": "http://standards.iso.org/ittf/PubliclyAvailableStandards/ISO_19139_Schemas/resources/codelist/ML_gmxCodelists.xml#MD_KeywordTypeCode",
+      "text": "theme"
+    }
+  ],
+  "cl_accessConstraints": [
+    {
+      "key": "otherRestrictions",
+      "default": "Outras restrições",
+      "langpor": "Outras restrições",
+      "link": "http://standards.iso.org/ittf/PubliclyAvailableStandards/ISO_19139_Schemas/resources/codelist/gmxCodelists.xml#MD_RestrictionCode",
+      "text": "otherRestrictions"
+    }
+  ],
+  "cl_spatialRepresentationType": [
+    {
+      "key": "vector",
+      "default": "Vetorial",
+      "langpor": "Vetorial",
+      "link": "http://standards.iso.org/ittf/PubliclyAvailableStandards/ISO_19139_Schemas/resources/codelist/ML_gmxCodelists.xml#MD_SpatialRepresentationTypeCode",
+      "text": "vector"
+    }
+  ],
+  "resourceTitleObject": {
+    "default": "Carta de Uso e Ocupação do Solo (COS) - Série 2 - (2018v3 - 2023v1)",
+    "langpor": "Carta de Uso e Ocupação do Solo (COS) - Série 2 - (2018v3 - 2023v1)"
+  },
+  "publicationDateForResource": [
+    "2025-07-30"
+  ],
+  "publicationYearForResource": "2025",
+  "publicationMonthForResource": "2025-07",
+  "resourceDate": [
+    {
+      "type": "publication",
+      "date": "2025-07-29T23:00:00.000Z"
+    }
+  ],
+  "resourceTemporalDateRange": [
+    {
+      "gte": "2025-07-29T23:00:00.000Z",
+      "lte": "2025-07-29T23:00:00.000Z"
+    }
+  ],
+  "resourceIdentifier": [
+    {
+      "code": "http://id.igeo.pt/cdg/42772bfc-d353-46e9-a190-af22e4d937ec",
+      "codeSpace": "",
+      "link": "http://id.igeo.pt/cdg/e7d91649-71dd-4a3a-ae38-e680fc54be88"
+    }
+  ],
+  "resourceEdition": "",
+  "resourceAbstractObject": {
+    "default": "Este conjunto de dados integra os Conjuntos de Dados de Elevado Valor/HVD identificados de acordo com o Regulamento de Execução n.º 2023/138 da Diretiva (UE) 2019/1024, relativa aos dados abertos e à reutilização de informações do setor público.\n\nA Carta de Uso e Ocupação do Solo (COS) é um produto do Sistema de Monitorização da Ocupação do Solo (SMOS) (https://smos.dgterritorio.gov.pt/) , uma iniciativa inovadora, concebida e desenvolvida pela Direção-Geral do Território (DGT), com o objetivo de produzir de forma contínua informação cartográfica sobre o uso e ocupação do solo. O SMOS utiliza os mais recentes desenvolvimentos das tecnologias do espaço e Inteligência Artificial para criar produtos com mais detalhe, qualidade, rapidez e disponibilizados com política de dados abertos. Todos os produtos podem ser visualizados no viSMOS (https://smos.dgterritorio.gov.pt/vi-smos).\n\nCom a produção e publicação da COS para o ano de referência 2023, a DGT passou a ter duas séries cartográficas independentes. A Série 1 (antiga) integra a COS1995v2, a COS2007v3, a COS2010v2, a COS2015v2 e a COS2018v2. A Série 2 (nova) integra a COS2018v3 e a COS2023v1. As cartografias dentro de cada série são espacial e temporalmente consistentes, mas as duas séries entre si não o são. Consequentemente, as cartografias da Série 1 não podem ser comparadas com as cartografias da Série 2. A DGT decidiu manter a disponibilização da Série 1 pelo seu interesse histórico.\n\nPara compreender a razão de se passar a ter duas séries da COS, importa referir que a COS para o ano de referência de 2023 marca um salto qualitativo na metodologia de produção, integrando imagens de satélite de muito grande resolução espacial (Ortosat 2023), adquiridas pela DGT, e uma forte incorporação de inovação tecnológica e desenvolvimento experimental. As grandes diferenças no modo de produção relacionam-se com a utilização sistemática de bases de dados administrativas, nomeadamente o Sistema de Identificação Parcelar (SIP) e a cartografia dos projetos do Sistema de Informação do Regime Jurídico Aplicável às Ações de Arborização e Rearborização (RJAAR), e de Conjuntos de Dados Geográficos (CDG) de apoio à produção derivados do processamento automático de imagens de satélite. A cobertura LiDAR da DGT também já foi utilizada para derivar alguns CDG de apoio à produção, ainda que de forma limitada por ter ficado disponível já muito perto da conclusão da COS.\n\nA implementação deste novo método de produção da COS com base em processos automáticos permitiu reduzir o tempo de produção da COS de forma significativa, ainda que seja necessário recorrer à interpretação visual de ortoimagens para validar e ajustar os resultados da integração automática das bases de dados auxiliares e dos CDG de apoio à produção. A metodologia implementada também promove e garante um maior alinhamento entre bases de dados territoriais (e.g. COS, SIP, RJAAR e Inventário Florestal Nacional) produzidas pelos diversos setores da Administração Pública, aumentando a eficiência e coerência entre sistemas. \n\nPara além da inovação no método de produção, a COS2023 também inovou nos conceitos de base da classificação do uso e ocupação do solo, com o objetivo de harmonizar a nomenclatura da COS com a nomenclatura nacional e europeia do Inventário Florestal Nacional (IFN) e cumprir a determinação legal de utilização da COS como base do Inventário. As novas especificações técnicas foram definidas em estreita articulação com as entidades da Comissão Nacional do Território (CNT), através de um grupo de trabalho dedicado (GT-COS). \n\nO facto de a COS2023 obedecer a novas especificações técnicas e a diferentes conceitos de base da classificação do uso e ocupação do solo impede a sua comparação com a série anterior, designadamente com a COS2018v2, amplamente utilizada, o que levou à necessidade de produção de uma nova versão da COS2018 (v3), adotando as novas especificações técnicas da COS2023. \n\nRefira-se que as COS da Série 1 têm 83 classes, com exceção da COS1995 que tem 44. As COS da Série 2 têm 93 classes.\n\nAs especificações técnicas da Série 2 da Carta de Uso e Ocupação do Solo (COS) de Portugal Continental podem ser obtidas aqui: https://geo2.dgterritorio.gov.pt/cos/ET/COS-Serie2-EspecificacoesTecnicas.pdf\n\nA informação cartográfica de qualquer edição da COS encontra-se em formato vetorial e divide o espaço em unidades de paisagem (polígonos) que partilham os conceitos de uso e ocupação do solo, não contemplando quaisquer elementos lineares ou pontuais. A COS tem uma unidade mínima cartográfica (UMC) de 1 ha, uma distância mínima entre linhas de 20m e a escala equivalente é 1:25 000. A nomenclatura é constituída por um sistema hierárquico de classes de ocupação/uso do solo. Cada polígono da COS é classificado com o código de ocupação/uso do solo de cada nível hierárquico da nomenclatura.\n\nOs limites da COS na fronteira com Espanha são os da Carta Administrativa Oficial de Portugal (CAOP), versão 2018 para a Série 1 e versão 2023 para a Série 2, e no lado do mar são definidos por fotointerpretação.\n\nO SMOS, para além da COS, também inclui a Carta de Ocupação do Solo Conjuntural (COSc). A COS destaca-se por fornecer informação estrutural e mais relacionada com o uso do solo. A COSc tem um carácter conjuntural e está mais relacionada com a ocupação do solo. A COS continua a ser a cartografia de referência a nível nacional.\n\nImporta ter sempre presente as diferenças entre as duas cartografias. Por exemplo, uma área de uso florestal e assim classificada na COS, pode ser representada na COSc como Matos ou Vegetação herbácea espontânea se nesse ano estiver temporariamente desarborizada devido a um corte ou a um incêndio. Contudo, na COS essa área continua a ser classificada como floresta. A COSc é uma cartografia de conjuntura, pelo que, em planeamento e gestão a médio prazo, a cartografia relevante continua a ser a COS. A COSc poderá ser útil em exercícios de planeamento e programação conjuntural.\n\nSe não está familiarizado com a disponibilização de dados geográficos através de serviços OGC API, visualização e descarregamento (WMS, WMTS, WFS e OGC API) pode consultar os Guias de Apoio na página de dados abertos da DGT (https://www.dgterritorio.gov.pt/dados-abertos).\n\nA Série 2 da Carta de Uso e Ocupação do Solo (COS) é financiada pelo Investimento RE-C08-i02: Cadastro da Propriedade Rústica e Sistema de Monitorização da Ocupação do Solo associado à Reforma RE-13 – Reorganização do sistema de cadastro da propriedade rústica e do Sistema de Monitorização da Ocupação do Solo do Plano de Recuperação e Resiliência (PRR).",
+    "langpor": "Este conjunto de dados integra os Conjuntos de Dados de Elevado Valor/HVD identificados de acordo com o Regulamento de Execução n.º 2023/138 da Diretiva (UE) 2019/1024, relativa aos dados abertos e à reutilização de informações do setor público.\n\nA Carta de Uso e Ocupação do Solo (COS) é um produto do Sistema de Monitorização da Ocupação do Solo (SMOS) (https://smos.dgterritorio.gov.pt/) , uma iniciativa inovadora, concebida e desenvolvida pela Direção-Geral do Território (DGT), com o objetivo de produzir de forma contínua informação cartográfica sobre o uso e ocupação do solo. O SMOS utiliza os mais recentes desenvolvimentos das tecnologias do espaço e Inteligência Artificial para criar produtos com mais detalhe, qualidade, rapidez e disponibilizados com política de dados abertos. Todos os produtos podem ser visualizados no viSMOS (https://smos.dgterritorio.gov.pt/vi-smos).\n\nCom a produção e publicação da COS para o ano de referência 2023, a DGT passou a ter duas séries cartográficas independentes. A Série 1 (antiga) integra a COS1995v2, a COS2007v3, a COS2010v2, a COS2015v2 e a COS2018v2. A Série 2 (nova) integra a COS2018v3 e a COS2023v1. As cartografias dentro de cada série são espacial e temporalmente consistentes, mas as duas séries entre si não o são. Consequentemente, as cartografias da Série 1 não podem ser comparadas com as cartografias da Série 2. A DGT decidiu manter a disponibilização da Série 1 pelo seu interesse histórico.\n\nPara compreender a razão de se passar a ter duas séries da COS, importa referir que a COS para o ano de referência de 2023 marca um salto qualitativo na metodologia de produção, integrando imagens de satélite de muito grande resolução espacial (Ortosat 2023), adquiridas pela DGT, e uma forte incorporação de inovação tecnológica e desenvolvimento experimental. As grandes diferenças no modo de produção relacionam-se com a utilização sistemática de bases de dados administrativas, nomeadamente o Sistema de Identificação Parcelar (SIP) e a cartografia dos projetos do Sistema de Informação do Regime Jurídico Aplicável às Ações de Arborização e Rearborização (RJAAR), e de Conjuntos de Dados Geográficos (CDG) de apoio à produção derivados do processamento automático de imagens de satélite. A cobertura LiDAR da DGT também já foi utilizada para derivar alguns CDG de apoio à produção, ainda que de forma limitada por ter ficado disponível já muito perto da conclusão da COS.\n\nA implementação deste novo método de produção da COS com base em processos automáticos permitiu reduzir o tempo de produção da COS de forma significativa, ainda que seja necessário recorrer à interpretação visual de ortoimagens para validar e ajustar os resultados da integração automática das bases de dados auxiliares e dos CDG de apoio à produção. A metodologia implementada também promove e garante um maior alinhamento entre bases de dados territoriais (e.g. COS, SIP, RJAAR e Inventário Florestal Nacional) produzidas pelos diversos setores da Administração Pública, aumentando a eficiência e coerência entre sistemas. \n\nPara além da inovação no método de produção, a COS2023 também inovou nos conceitos de base da classificação do uso e ocupação do solo, com o objetivo de harmonizar a nomenclatura da COS com a nomenclatura nacional e europeia do Inventário Florestal Nacional (IFN) e cumprir a determinação legal de utilização da COS como base do Inventário. As novas especificações técnicas foram definidas em estreita articulação com as entidades da Comissão Nacional do Território (CNT), através de um grupo de trabalho dedicado (GT-COS). \n\nO facto de a COS2023 obedecer a novas especificações técnicas e a diferentes conceitos de base da classificação do uso e ocupação do solo impede a sua comparação com a série anterior, designadamente com a COS2018v2, amplamente utilizada, o que levou à necessidade de produção de uma nova versão da COS2018 (v3), adotando as novas especificações técnicas da COS2023. \n\nRefira-se que as COS da Série 1 têm 83 classes, com exceção da COS1995 que tem 44. As COS da Série 2 têm 93 classes.\n\nAs especificações técnicas da Série 2 da Carta de Uso e Ocupação do Solo (COS) de Portugal Continental podem ser obtidas aqui: https://geo2.dgterritorio.gov.pt/cos/ET/COS-Serie2-EspecificacoesTecnicas.pdf\n\nA informação cartográfica de qualquer edição da COS encontra-se em formato vetorial e divide o espaço em unidades de paisagem (polígonos) que partilham os conceitos de uso e ocupação do solo, não contemplando quaisquer elementos lineares ou pontuais. A COS tem uma unidade mínima cartográfica (UMC) de 1 ha, uma distância mínima entre linhas de 20m e a escala equivalente é 1:25 000. A nomenclatura é constituída por um sistema hierárquico de classes de ocupação/uso do solo. Cada polígono da COS é classificado com o código de ocupação/uso do solo de cada nível hierárquico da nomenclatura.\n\nOs limites da COS na fronteira com Espanha são os da Carta Administrativa Oficial de Portugal (CAOP), versão 2018 para a Série 1 e versão 2023 para a Série 2, e no lado do mar são definidos por fotointerpretação.\n\nO SMOS, para além da COS, também inclui a Carta de Ocupação do Solo Conjuntural (COSc). A COS destaca-se por fornecer informação estrutural e mais relacionada com o uso do solo. A COSc tem um carácter conjuntural e está mais relacionada com a ocupação do solo. A COS continua a ser a cartografia de referência a nível nacional.\n\nImporta ter sempre presente as diferenças entre as duas cartografias. Por exemplo, uma área de uso florestal e assim classificada na COS, pode ser representada na COSc como Matos ou Vegetação herbácea espontânea se nesse ano estiver temporariamente desarborizada devido a um corte ou a um incêndio. Contudo, na COS essa área continua a ser classificada como floresta. A COSc é uma cartografia de conjuntura, pelo que, em planeamento e gestão a médio prazo, a cartografia relevante continua a ser a COS. A COSc poderá ser útil em exercícios de planeamento e programação conjuntural.\n\nSe não está familiarizado com a disponibilização de dados geográficos através de serviços OGC API, visualização e descarregamento (WMS, WMTS, WFS e OGC API) pode consultar os Guias de Apoio na página de dados abertos da DGT (https://www.dgterritorio.gov.pt/dados-abertos).\n\nA Série 2 da Carta de Uso e Ocupação do Solo (COS) é financiada pelo Investimento RE-C08-i02: Cadastro da Propriedade Rústica e Sistema de Monitorização da Ocupação do Solo associado à Reforma RE-13 – Reorganização do sistema de cadastro da propriedade rústica e do Sistema de Monitorização da Ocupação do Solo do Plano de Recuperação e Resiliência (PRR)."
+  },
+  "OrgForResourceObject": {
+    "default": "Direção-Geral do Território",
+    "langpor": "Direção-Geral do Território"
+  },
+  "pointOfContactOrgForResourceObject": {
+    "default": "Direção-Geral do Território",
+    "langpor": "Direção-Geral do Território"
+  },
+  "contactForResource": [
+    {
+      "organisationObject": {
+        "default": "Direção-Geral do Território",
+        "langpor": "Direção-Geral do Território"
+      },
+      "role": "pointOfContact",
+      "email": "smos@dgterritorio.pt",
+      "website": "",
+      "logo": "",
+      "individual": "Direção-Geral do Território",
+      "position": "",
+      "phone": "(+351) 213819600",
+      "address": "Rua Artilharia Um, 107, Lisboa, 1099-052 LISBOA, Portugal"
+    }
+  ],
+  "purposeObject": {
+    "default": "A Carta de Uso e Ocupação do Solo (COS) tem como objetivo caraterizar com grande detalhe a ocupação/uso do solo no território de Portugal Continental. A cartografia de ocupação/uso do solo tem um papel fundamental no ordenamento do território e na monitorização ambiental, e a sua aplicação tem vindo a ser alargada ao planeamento ambiental, político, económico e social. Este tipo de produto cartográfico retrata um momento temporal específico e constitui uma ferramenta imprescindível no panorama atual para entidades públicas e privadas dos mais diversos setores. Com recurso a este tipo de cartografia, pode-se avaliar a extensão, a distribuição e a relação espacial de classes de ocupação/uso do solo, identificar locais próprios para certas atividades e planear o presente e o futuro de uma forma fundamentada. Simultaneamente, a cartografia de ocupação/uso do solo serve de base para a produção de informação mais complexa sobre outros temas (e.g. erosão do solo, impermeabilização, emissões de gases com efeito de estufa).",
+    "langpor": "A Carta de Uso e Ocupação do Solo (COS) tem como objetivo caraterizar com grande detalhe a ocupação/uso do solo no território de Portugal Continental. A cartografia de ocupação/uso do solo tem um papel fundamental no ordenamento do território e na monitorização ambiental, e a sua aplicação tem vindo a ser alargada ao planeamento ambiental, político, económico e social. Este tipo de produto cartográfico retrata um momento temporal específico e constitui uma ferramenta imprescindível no panorama atual para entidades públicas e privadas dos mais diversos setores. Com recurso a este tipo de cartografia, pode-se avaliar a extensão, a distribuição e a relação espacial de classes de ocupação/uso do solo, identificar locais próprios para certas atividades e planear o presente e o futuro de uma forma fundamentada. Simultaneamente, a cartografia de ocupação/uso do solo serve de base para a produção de informação mais complexa sobre outros temas (e.g. erosão do solo, impermeabilização, emissões de gases com efeito de estufa)."
+  },
+  "hasOverview": "true",
+  "resourceLanguage": [
+    "por"
+  ],
+  "inspireTheme_syn": [
+    "Ocupação do solo"
+  ],
+  "inspireTheme": [
+    "land cover"
+  ],
+  "inspireThemeFirst_syn": "Ocupação do solo",
+  "inspireThemeFirst": "land cover",
+  "inspireAnnexForFirstTheme": "ii",
+  "inspireAnnex": [
+    "ii"
+  ],
+  "inspireThemeUri": [
+    "http://inspire.ec.europa.eu/theme/lc"
+  ],
+  "inspireThemeNumber": "1",
+  "hasInspireTheme": "true",
+  "tag": [
+    {
+      "default": "DGT",
+      "langpor": "DGT"
+    },
+    {
+      "default": "Cartografia Oficial",
+      "langpor": "Cartografia Oficial"
+    },
+    {
+      "default": "infoMapAccessService",
+      "langpor": "infoMapAccessService"
+    },
+    {
+      "default": "infoFeatureAccessService",
+      "langpor": "infoFeatureAccessService"
+    },
+    {
+      "default": "HVD",
+      "langpor": "HVD"
+    },
+    {
+      "default": "Observação da Terra e do ambiente",
+      "langpor": "Observação da Terra e do ambiente"
+    },
+    {
+      "default": "DGT-PRR",
+      "langpor": "DGT-PRR"
+    },
+    {
+      "default": "Ocupação do solo",
+      "langpor": "Ocupação do solo"
+    },
+    {
+      "default": "INSPIRE",
+      "langpor": "INSPIRE"
+    },
+    {
+      "default": "Ocupação do solo",
+      "langpor": "Ocupação do solo"
+    },
+    {
+      "default": "Uso do solo",
+      "langpor": "Uso do solo"
+    },
+    {
+      "default": "Portugal Continental",
+      "langpor": "Portugal Continental"
+    },
+    {
+      "default": "Cartografia temática",
+      "langpor": "Cartografia temática"
+    },
+    {
+      "default": "COS",
+      "langpor": "COS"
+    },
+    {
+      "default": "COS2018",
+      "langpor": "COS2018"
+    },
+    {
+      "default": "COS2018v3-S2",
+      "langpor": "COS2018v3-S2"
+    },
+    {
+      "default": "SMOS",
+      "langpor": "SMOS"
+    },
+    {
+      "default": "OGC API",
+      "langpor": "OGC API"
+    },
+    {
+      "default": "COS2023",
+      "langpor": "COS2023"
+    },
+    {
+      "default": "COS2023v1-S2",
+      "langpor": "COS2023v1-S2"
+    },
+    {
+      "default": "Ocupação do solo",
+      "langpor": "Ocupação do solo",
+      "link": "http://inspire.ec.europa.eu/theme/lc",
+      "key": "http://inspire.ec.europa.eu/theme/lc"
+    },
+    {
+      "default": "Portugal Continental",
+      "langpor": "Portugal Continental"
+    },
+    {
+      "default": "Portugal Continental",
+      "langpor": "Portugal Continental"
+    },
+    {
+      "default": "PT1",
+      "langpor": "PT1"
+    }
+  ],
+  "tagNumber": "24",
+  "isOpenData": "false",
+  "keywordType-theme": [
+    {
+      "default": "Ocupação do solo",
+      "langpor": "Ocupação do solo"
+    },
+    {
+      "default": "Uso do solo",
+      "langpor": "Uso do solo"
+    },
+    {
+      "default": "Portugal Continental",
+      "langpor": "Portugal Continental"
+    },
+    {
+      "default": "Cartografia temática",
+      "langpor": "Cartografia temática"
+    },
+    {
+      "default": "COS",
+      "langpor": "COS"
+    },
+    {
+      "default": "COS2018",
+      "langpor": "COS2018"
+    },
+    {
+      "default": "COS2018v3-S2",
+      "langpor": "COS2018v3-S2"
+    },
+    {
+      "default": "SMOS",
+      "langpor": "SMOS"
+    },
+    {
+      "default": "OGC API",
+      "langpor": "OGC API"
+    },
+    {
+      "default": "COS2023",
+      "langpor": "COS2023"
+    },
+    {
+      "default": "COS2023v1-S2",
+      "langpor": "COS2023v1-S2"
+    },
+    {
+      "default": "Ocupação do solo",
+      "langpor": "Ocupação do solo",
+      "link": "http://inspire.ec.europa.eu/theme/lc"
+    }
+  ],
+  "keywordType-place": [
+    {
+      "default": "Portugal Continental",
+      "langpor": "Portugal Continental"
+    },
+    {
+      "default": "Portugal Continental",
+      "langpor": "Portugal Continental"
+    },
+    {
+      "default": "PT1",
+      "langpor": "PT1"
+    }
+  ],
+  "th_otherKeywords-Number": "9",
+  "th_otherKeywords-": [
+    {
+      "default": "DGT",
+      "langpor": "DGT"
+    },
+    {
+      "default": "Cartografia Oficial",
+      "langpor": "Cartografia Oficial"
+    },
+    {
+      "default": "infoMapAccessService",
+      "langpor": "infoMapAccessService"
+    },
+    {
+      "default": "infoFeatureAccessService",
+      "langpor": "infoFeatureAccessService"
+    },
+    {
+      "default": "HVD",
+      "langpor": "HVD"
+    },
+    {
+      "default": "Observação da Terra e do ambiente",
+      "langpor": "Observação da Terra e do ambiente"
+    },
+    {
+      "default": "DGT-PRR",
+      "langpor": "DGT-PRR"
+    },
+    {
+      "default": "Ocupação do solo",
+      "langpor": "Ocupação do solo"
+    },
+    {
+      "default": "INSPIRE",
+      "langpor": "INSPIRE"
+    }
+  ],
+  "th_otherKeywords-themeNumber": "11",
+  "th_otherKeywords-theme": [
+    {
+      "default": "Ocupação do solo",
+      "langpor": "Ocupação do solo"
+    },
+    {
+      "default": "Uso do solo",
+      "langpor": "Uso do solo"
+    },
+    {
+      "default": "Portugal Continental",
+      "langpor": "Portugal Continental"
+    },
+    {
+      "default": "Cartografia temática",
+      "langpor": "Cartografia temática"
+    },
+    {
+      "default": "COS",
+      "langpor": "COS"
+    },
+    {
+      "default": "COS2018",
+      "langpor": "COS2018"
+    },
+    {
+      "default": "COS2018v3-S2",
+      "langpor": "COS2018v3-S2"
+    },
+    {
+      "default": "SMOS",
+      "langpor": "SMOS"
+    },
+    {
+      "default": "OGC API",
+      "langpor": "OGC API"
+    },
+    {
+      "default": "COS2023",
+      "langpor": "COS2023"
+    },
+    {
+      "default": "COS2023v1-S2",
+      "langpor": "COS2023v1-S2"
+    }
+  ],
+  "th_httpinspireeceuropaeutheme-themeNumber": "1",
+  "th_httpinspireeceuropaeutheme-theme": [
+    {
+      "default": "Ocupação do solo",
+      "langpor": "Ocupação do solo",
+      "link": "http://inspire.ec.europa.eu/theme/lc"
+    }
+  ],
+  "allKeywords": {
+    "th_otherKeywords-": {
+      "title": "otherKeywords-",
+      "theme": "",
+      "keywords": [
+        {
+          "default": "DGT",
+          "langpor": "DGT"
+        },
+        {
+          "default": "Cartografia Oficial",
+          "langpor": "Cartografia Oficial"
+        },
+        {
+          "default": "infoMapAccessService",
+          "langpor": "infoMapAccessService"
+        },
+        {
+          "default": "infoFeatureAccessService",
+          "langpor": "infoFeatureAccessService"
+        },
+        {
+          "default": "HVD",
+          "langpor": "HVD"
+        },
+        {
+          "default": "Observação da Terra e do ambiente",
+          "langpor": "Observação da Terra e do ambiente"
+        },
+        {
+          "default": "DGT-PRR",
+          "langpor": "DGT-PRR"
+        },
+        {
+          "default": "Ocupação do solo",
+          "langpor": "Ocupação do solo"
+        },
+        {
+          "default": "INSPIRE",
+          "langpor": "INSPIRE"
+        }
+      ]
+    },
+    "th_otherKeywords-theme": {
+      "title": "otherKeywords-theme",
+      "theme": "theme",
+      "keywords": [
+        {
+          "default": "Ocupação do solo",
+          "langpor": "Ocupação do solo"
+        },
+        {
+          "default": "Uso do solo",
+          "langpor": "Uso do solo"
+        },
+        {
+          "default": "Portugal Continental",
+          "langpor": "Portugal Continental"
+        },
+        {
+          "default": "Cartografia temática",
+          "langpor": "Cartografia temática"
+        },
+        {
+          "default": "COS",
+          "langpor": "COS"
+        },
+        {
+          "default": "COS2018",
+          "langpor": "COS2018"
+        },
+        {
+          "default": "COS2018v3-S2",
+          "langpor": "COS2018v3-S2"
+        },
+        {
+          "default": "SMOS",
+          "langpor": "SMOS"
+        },
+        {
+          "default": "OGC API",
+          "langpor": "OGC API"
+        },
+        {
+          "default": "COS2023",
+          "langpor": "COS2023"
+        },
+        {
+          "default": "COS2023v1-S2",
+          "langpor": "COS2023v1-S2"
+        }
+      ]
+    },
+    "th_httpinspireeceuropaeutheme-theme": {
+      "id": "geonetwork.thesaurus.external.theme.httpinspireeceuropaeutheme-theme",
+      "multilingualTitle": {
+        "default": "GEMET - INSPIRE themes, version 1.0",
+        "langpor": "GEMET - INSPIRE themes, version 1.0",
+        "link": "http://www.eionet.europa.eu/gemet/inspire_themes"
+      },
+      "theme": "theme",
+      "keywords": [
+        {
+          "default": "Ocupação do solo",
+          "langpor": "Ocupação do solo",
+          "link": "http://inspire.ec.europa.eu/theme/lc"
+        }
+      ]
+    }
+  },
+  "th_httpinspireeceuropaeutheme-theme_tree": {
+    "default": [
+      "Ocupação do solo"
+    ],
+    "key": [
+      "http://inspire.ec.europa.eu/theme/lc"
+    ]
+  },
+  "cl_topic": [
+    {
+      "key": "planningCadastre",
+      "default": "Planeamento e Cadastro",
+      "langpor": "Planeamento e Cadastro"
+    }
+  ],
+  "resolutionScaleDenominator": [
+    "25000"
+  ],
+  "maintenance": [
+    {
+      "frequency": "asNeeded"
+    }
+  ],
+  "MD_LegalConstraintsOtherConstraintsObject": [
+    {
+      "default": "Acesso público sem restrições",
+      "langpor": "Acesso público sem restrições",
+      "link": "http://inspire.ec.europa.eu/metadata-codelist/LimitationsOnPublicAccess/noLimitations"
+    },
+    {
+      "default": "Licença de utilização - CC-BY-4.0 (https://creativecommons.org/licenses/by/4.0/). Em qualquer utilização ou divulgação da informação, deve ser atribuída a respetiva autoria à Direção-Geral do Território (DGT), através da menção «Fonte: Direção-Geral do Território (DGT)», acompanhada da referência à licença CC BY 4.0 e da indicação de eventuais alterações efetuadas à informação.",
+      "langpor": "Licença de utilização - CC-BY-4.0 (https://creativecommons.org/licenses/by/4.0/). Em qualquer utilização ou divulgação da informação, deve ser atribuída a respetiva autoria à Direção-Geral do Território (DGT), através da menção «Fonte: Direção-Geral do Território (DGT)», acompanhada da referência à licença CC BY 4.0 e da indicação de eventuais alterações efetuadas à informação."
+    }
+  ],
+  "licenseObject": [
+    {
+      "default": "Acesso público sem restrições",
+      "langpor": "Acesso público sem restrições",
+      "link": "http://inspire.ec.europa.eu/metadata-codelist/LimitationsOnPublicAccess/noLimitations"
+    },
+    {
+      "default": "Licença de utilização - CC-BY-4.0 (https://creativecommons.org/licenses/by/4.0/). Em qualquer utilização ou divulgação da informação, deve ser atribuída a respetiva autoria à Direção-Geral do Território (DGT), através da menção «Fonte: Direção-Geral do Território (DGT)», acompanhada da referência à licença CC BY 4.0 e da indicação de eventuais alterações efetuadas à informação.",
+      "langpor": "Licença de utilização - CC-BY-4.0 (https://creativecommons.org/licenses/by/4.0/). Em qualquer utilização ou divulgação da informação, deve ser atribuída a respetiva autoria à Direção-Geral do Território (DGT), através da menção «Fonte: Direção-Geral do Território (DGT)», acompanhada da referência à licença CC BY 4.0 e da indicação de eventuais alterações efetuadas à informação."
+    }
+  ],
+  "extentDescriptionObject": [
+    {
+      "default": "Portugal Continental",
+      "langpor": "Portugal Continental"
+    }
+  ],
+  "extentIdentifierObject": [
+    {
+      "default": "Portugal Continental",
+      "langpor": "Portugal Continental"
+    },
+    {
+      "default": "PT1",
+      "langpor": "PT1"
+    }
+  ],
+  "geom": [
+    {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -9.58,
+            36.9
+          ],
+          [
+            -6.09,
+            36.9
+          ],
+          [
+            -6.09,
+            42.23
+          ],
+          [
+            -9.58,
+            42.23
+          ],
+          [
+            -9.58,
+            36.9
+          ]
+        ]
+      ]
+    }
+  ],
+  "location": "39.565,-7.835",
+  "coordinateSystem": [
+    "3763",
+    "EPSG:4258"
+  ],
+  "crsDetails": [
+    {
+      "code": "3763",
+      "codeSpace": "EPSG",
+      "name": "3763",
+      "url": ""
+    },
+    {
+      "code": "EPSG:4258",
+      "codeSpace": "",
+      "name": "EPSG:4258",
+      "url": "http://www.opengis.net/def/crs/EPSG/0/4258"
+    }
+  ],
+  "lineageObject": {
+    "default": "A Carta de Uso e Ocupação do Solo (COS) é um produto do Sistema de Monitorização da Ocupação do Solo (SMOS), uma iniciativa inovadora, concebida e desenvolvida pela Direção-Geral do Território (DGT), com o objetivo de produzir de forma contínua informação cartográfica sobre o uso e ocupação do solo.",
+    "langpor": "A Carta de Uso e Ocupação do Solo (COS) é um produto do Sistema de Monitorização da Ocupação do Solo (SMOS), uma iniciativa inovadora, concebida e desenvolvida pela Direção-Geral do Território (DGT), com o objetivo de produzir de forma contínua informação cartográfica sobre o uso e ocupação do solo."
+  },
+  "format": [
+    "ESRI Shapefile",
+    "PNG",
+    "GIF",
+    "JPEG",
+    "TIFF",
+    "OGC API"
+  ],
+  "linkUrl": [
+    "https://geo2.dgterritorio.gov.pt/geoserver/COS-S2/wms?service=wms&version=1.3.0&request=GetCapabilities",
+    "https://geo2.dgterritorio.gov.pt/cos/S2/COS2018/COS2018v3-S2-gpkg.zip",
+    "https://geo2.dgterritorio.gov.pt/cos/S2/COS2023/COS2023v1-S2-gpkg.zip",
+    "https://ogcapi.dgterritorio.gov.pt/collections/cos2018v3",
+    "https://ogcapi.dgterritorio.gov.pt/collections/cos2023v1"
+  ],
+  "linkProtocol": [
+    "OGC:WMS-1.3.0-http-get-capabilities",
+    "WWW:LINK-1.0-http--link",
+    "WWW:LINK-1.0-http--link",
+    "OGC API – Maps",
+    "OGC API – Maps"
+  ],
+  "linkUrlProtocolOGCWMS130httpgetcapabilities": "https://geo2.dgterritorio.gov.pt/geoserver/COS-S2/wms?service=wms&version=1.3.0&request=GetCapabilities",
+  "link": [
+    {
+      "hash": "9cbdfb26c2ec83e375abfc2cccb204f4",
+      "idx": 1,
+      "protocol": "OGC:WMS-1.3.0-http-get-capabilities",
+      "mimeType": "",
+      "urlObject": {
+        "default": "https://geo2.dgterritorio.gov.pt/geoserver/COS-S2/wms?service=wms&version=1.3.0&request=GetCapabilities",
+        "langpor": "https://geo2.dgterritorio.gov.pt/geoserver/COS-S2/wms?service=wms&version=1.3.0&request=GetCapabilities"
+      },
+      "descriptionObject": {
+        "default": "Serviço de visualização WMS",
+        "langpor": "Serviço de visualização WMS"
+      },
+      "function": "",
+      "applicationProfile": "",
+      "group": 0
+    },
+    {
+      "hash": "90f47e404872db23060dc8330aebc131",
+      "idx": 2,
+      "protocol": "WWW:LINK-1.0-http--link",
+      "mimeType": "",
+      "urlObject": {
+        "default": "https://geo2.dgterritorio.gov.pt/cos/S2/COS2018/COS2018v3-S2-gpkg.zip",
+        "langpor": "https://geo2.dgterritorio.gov.pt/cos/S2/COS2018/COS2018v3-S2-gpkg.zip"
+      },
+      "descriptionObject": {
+        "default": "Descarregamento ZIP",
+        "langpor": "Descarregamento ZIP"
+      },
+      "function": "",
+      "applicationProfile": "",
+      "group": 0
+    },
+    {
+      "hash": "e778281e57e3de2d1b93ea3ca4d1d74d",
+      "idx": 3,
+      "protocol": "WWW:LINK-1.0-http--link",
+      "mimeType": "",
+      "urlObject": {
+        "default": "https://geo2.dgterritorio.gov.pt/cos/S2/COS2023/COS2023v1-S2-gpkg.zip",
+        "langpor": "https://geo2.dgterritorio.gov.pt/cos/S2/COS2023/COS2023v1-S2-gpkg.zip"
+      },
+      "descriptionObject": {
+        "default": "Descarregamento ZIP",
+        "langpor": "Descarregamento ZIP"
+      },
+      "function": "",
+      "applicationProfile": "",
+      "group": 0
+    },
+    {
+      "hash": "3b101d46a56386bcad059d2ab12716c9",
+      "idx": 4,
+      "protocol": "OGC API – Maps",
+      "mimeType": "",
+      "urlObject": {
+        "default": "https://ogcapi.dgterritorio.gov.pt/collections/cos2018v3",
+        "langpor": "https://ogcapi.dgterritorio.gov.pt/collections/cos2018v3"
+      },
+      "function": "",
+      "applicationProfile": "",
+      "group": 0
+    },
+    {
+      "hash": "7065b3955e1a3afb166b017de4834443",
+      "idx": 5,
+      "protocol": "OGC API – Maps",
+      "mimeType": "",
+      "urlObject": {
+        "default": "https://ogcapi.dgterritorio.gov.pt/collections/cos2023v1",
+        "langpor": "https://ogcapi.dgterritorio.gov.pt/collections/cos2023v1"
+      },
+      "function": "",
+      "applicationProfile": "",
+      "group": 0
+    }
+  ],
+  "linkUrlProtocolWWWLINK10httplink": [
+    "https://geo2.dgterritorio.gov.pt/cos/S2/COS2018/COS2018v3-S2-gpkg.zip",
+    "https://geo2.dgterritorio.gov.pt/cos/S2/COS2023/COS2023v1-S2-gpkg.zip"
+  ],
+  "linkUrlProtocolOGCAPIMaps": [
+    "https://ogcapi.dgterritorio.gov.pt/collections/cos2018v3",
+    "https://ogcapi.dgterritorio.gov.pt/collections/cos2023v1"
+  ],
+  "recordGroup": "9a9c5548-eb27-48a2-b850-09d3c9069b2d",
+  "recordOwner": "admin admin",
+  "uuid": "9a9c5548-eb27-48a2-b850-09d3c9069b2d",
+  "harvesterUuid": "0e20518b-3811-438b-852a-03c80b428316",
+  "displayOrder": "0",
+  "groupPublishedId": "1",
+  "popularity": 229,
+  "userinfo": "admin|admin|admin|Administrator",
+  "groupPublished": "all",
+  "isPublishedToAll": "true",
+  "record": "record",
+  "draft": "n",
+  "changeDate": "2026-12-04T00:00:00Z",
+  "id": "18038",
+  "createDate": "2026-09-01T23:00:00Z",
+  "isPublishedToIntranet": "false",
+  "owner": "1",
+  "groupOwner": "2",
+  "logo": "/images/logos/0e20518b-3811-438b-852a-03c80b428316.png",
+  "hasxlinks": "false",
+  "featureOfRecord": "record",
+  "isPublishedToGuest": "false",
+  "extra": "null",
+  "documentStandard": "iso19139",
+  "valid": "-1",
+  "isTemplate": "n",
+  "rating": "0",
+  "isHarvested": "true",
+  "userSavedCount": "0",
+  "sourceCatalogue": "0e20518b-3811-438b-852a-03c80b428316",
+  "overview": [
+    {
+      "data": "data:image/png;base64, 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",
+      "url": "https://geo2.dgterritorio.gov.pt/pedidos/images/DGT_Logo_iniciais.png"
+    }
+  ]
+}

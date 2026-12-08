@@ -1,0 +1,648 @@
+{
+  "docType": "metadata",
+  "document": "",
+  "metadataIdentifier": "81d14922-a193-45ee-b209-75b47615c133",
+  "isHVD": "Sim",
+  "groupHVD": "Total",
+  "cartografia": "Cartografia Oficial",
+  "geographicCoverage": "PT1",
+  "geographicCoverageDesc": "Portugal Continental",
+  "geographicCoverageOrd": "02PT1",
+  "openServiceType": "download",
+  "legalConstraints": "Acesso público sem restrições",
+  "dataPolicy": "Dados abertos",
+  "denominatorRange": "undefined",
+  "denominatorRangeDesc": "Não definida",
+  "denominatorRangeOrd": "04_undefined",
+  "resolutionRange": "undefined",
+  "resolutionRangeDesc": "Não definida",
+  "resolutionRangeOrd": "04_undefined",
+  "referenceDateOrd": "0001-01-01",
+  "dataFormat": "Outros",
+  "dataFormatOrd": "ZZ01_other",
+  "dataType": "Não definido",
+  "dataTypeOrd": "04undefined",
+  "standardNameObject": {
+    "default": "ISO 19115 Sistema de Metadados dos Açores",
+    "langpor": "ISO 19115 Sistema de Metadados dos Açores"
+  },
+  "resourceTypeNameObject": {
+    "default": "Serviço de dados geográficos",
+    "langpor": "Serviço de dados geográficos"
+  },
+  "indexingDate": 1796744846777,
+  "dateStamp": "2026-04-12T23:00:00.000Z",
+  "mainLanguage": "por",
+  "cl_characterSet": [
+    {
+      "key": "utf8",
+      "default": "UTF8",
+      "langpor": "UTF8",
+      "link": "http://standards.iso.org/ittf/PubliclyAvailableStandards/ISO_19139_Schemas/resources/codelist/ML_gmxCodelists.xml#MD_CharacterSetCode",
+      "text": "utf8"
+    }
+  ],
+  "resourceType": [
+    "service"
+  ],
+  "OrgObject": {
+    "default": "Instituto da Conservação da Natureza e das Florestas, I.P.",
+    "langpor": "Instituto da Conservação da Natureza e das Florestas, I.P."
+  },
+  "pointOfContactOrgObject": {
+    "default": "Instituto da Conservação da Natureza e das Florestas, I.P.",
+    "langpor": "Instituto da Conservação da Natureza e das Florestas, I.P."
+  },
+  "contact": [
+    {
+      "organisationObject": {
+        "default": "Instituto da Conservação da Natureza e das Florestas, I.P.",
+        "langpor": "Instituto da Conservação da Natureza e das Florestas, I.P."
+      },
+      "role": "pointOfContact",
+      "email": "sig@icnf.pt",
+      "website": "",
+      "logo": "",
+      "individual": "Instituto da Conservação da Natureza e das Florestas, I.P.",
+      "position": "",
+      "phone": "(351) 213 507 900",
+      "address": "Avenida Dr. Alfredo Magalhães Ramalho, 1, Algés, 1495-165, Portugal"
+    }
+  ],
+  "cl_hierarchyLevel": [
+    {
+      "key": "service",
+      "default": "Serviço",
+      "langpor": "Serviço",
+      "link": "http://standards.iso.org/ittf/PubliclyAvailableStandards/ISO_19139_Schemas/resources/codelist/ML_gmxCodelists.xml#MD_ScopeCode",
+      "text": "service"
+    }
+  ],
+  "cl_maintenanceAndUpdateFrequency": [
+    {
+      "key": "asNeeded",
+      "default": "Quando necessário",
+      "langpor": "Quando necessário",
+      "link": "#MD_MaintenanceFrequencyCode",
+      "text": "asNeeded"
+    }
+  ],
+  "cl_type": [
+    {
+      "key": "theme",
+      "default": "Tema",
+      "langpor": "Tema",
+      "link": "http://www.isotc211.org/2005/resources/Codelist/gmxCodelists.xml#MD_KeywordTypeCode",
+      "text": "theme"
+    }
+  ],
+  "cl_accessConstraints": [
+    {
+      "key": "otherRestrictions",
+      "default": "Outras restrições",
+      "langpor": "Outras restrições",
+      "link": "http://standards.iso.org/ittf/PubliclyAvailableStandards/ISO_19139_Schemas/resources/codelist/gmxCodelists.xml#MD_RestrictionCode",
+      "text": "otherRestrictions"
+    }
+  ],
+  "cl_classification": [
+    {
+      "key": "unclassified",
+      "default": "Não classificado",
+      "langpor": "Não classificado",
+      "link": "http://www.isotc211.org/2005/resources/Codelist/gmxCodelists.xml#MD_ClassificationCode",
+      "text": "unclassified"
+    }
+  ],
+  "cl_couplingType": [
+    {
+      "key": "tight",
+      "default": "Apertado",
+      "langpor": "Apertado",
+      "link": "#SV_CouplingType",
+      "text": "tight"
+    }
+  ],
+  "cl_DCP": [
+    {
+      "key": "XML",
+      "default": "XML",
+      "langpor": "XML",
+      "link": "DCPList",
+      "text": "XML"
+    }
+  ],
+  "resourceTitleObject": {
+    "default": "Zonas Especiais de Conservação / Sítios da Diretiva Habitats (ZEC/SIC) - RN2000 WFS",
+    "langpor": "Zonas Especiais de Conservação / Sítios da Diretiva Habitats (ZEC/SIC) - RN2000 WFS"
+  },
+  "resourceAltTitleObject": [
+    {
+      "default": "Limite das Áreas Classificadas no âmbito da Diretiva Aves da Rede Natura 2000 WFS",
+      "langpor": "Limite das Áreas Classificadas no âmbito da Diretiva Aves da Rede Natura 2000 WFS"
+    }
+  ],
+  "revisionDateForResource": [
+    "2021-07-05"
+  ],
+  "revisionYearForResource": "2021",
+  "revisionMonthForResource": "2021-07",
+  "resourceDate": [
+    {
+      "type": "revision",
+      "date": "2021-07-04T23:00:00.000Z"
+    }
+  ],
+  "resourceTemporalDateRange": [
+    {
+      "gte": "2021-07-04T23:00:00.000Z",
+      "lte": "2021-07-04T23:00:00.000Z"
+    }
+  ],
+  "resourceIdentifier": [
+    {
+      "code": "http://id.igeo.pt/sdg/81d14922-a193-45ee-b209-75b47615c133",
+      "codeSpace": "",
+      "link": ""
+    }
+  ],
+  "resourceAbstractObject": {
+    "default": "Um sítio de importância comunitária no território nacional em que são aplicadas as medidas necessárias para a manutenção ou o restabelecimento do estado de conservação favorável dos habitats naturais ou das populações das espécies para as quais o sítio é designado Decreto-lei nº 140/2005, de 24 fevereiro, na sua redação atual.\nEste conjunto de dados integra os Conjuntos de Dados de Elevado Valor/HVD identificados de acordo com o Regulamento de Execução n.º 2023/138 da Diretiva (UE) 2019/1024, relativa aos dados abertos e à reutilização de informações do setor público.",
+    "langpor": "Um sítio de importância comunitária no território nacional em que são aplicadas as medidas necessárias para a manutenção ou o restabelecimento do estado de conservação favorável dos habitats naturais ou das populações das espécies para as quais o sítio é designado Decreto-lei nº 140/2005, de 24 fevereiro, na sua redação atual.\nEste conjunto de dados integra os Conjuntos de Dados de Elevado Valor/HVD identificados de acordo com o Regulamento de Execução n.º 2023/138 da Diretiva (UE) 2019/1024, relativa aos dados abertos e à reutilização de informações do setor público."
+  },
+  "OrgForResourceObject": {
+    "default": "Instituto da Conservação da Natureza e das Florestas, I.P.",
+    "langpor": "Instituto da Conservação da Natureza e das Florestas, I.P."
+  },
+  "pointOfContactOrgForResourceObject": {
+    "default": "Instituto da Conservação da Natureza e das Florestas, I.P.",
+    "langpor": "Instituto da Conservação da Natureza e das Florestas, I.P."
+  },
+  "contactForResource": [
+    {
+      "organisationObject": {
+        "default": "Instituto da Conservação da Natureza e das Florestas, I.P.",
+        "langpor": "Instituto da Conservação da Natureza e das Florestas, I.P."
+      },
+      "role": "pointOfContact",
+      "email": "sig@icnf.pt",
+      "website": "",
+      "logo": "",
+      "individual": "Instituto da Conservação da Natureza e das Florestas, I.P.",
+      "position": "",
+      "phone": "(351) 213 507 900",
+      "address": "Avenida Dr. Alfredo Magalhães Ramalho, 1, Algés, 1495-165, Portugal"
+    }
+  ],
+  "purposeObject": {
+    "default": "Contribuir para assegurar a biodiversidade, através da conservação ou do restabelecimento dos habitats naturais e da flora e da fauna selvagens num estado de conservação favorável, da proteção, gestão e controlo das espécies, bem como da regulamentação da sua exploração.",
+    "langpor": "Contribuir para assegurar a biodiversidade, através da conservação ou do restabelecimento dos habitats naturais e da flora e da fauna selvagens num estado de conservação favorável, da proteção, gestão e controlo das espécies, bem como da regulamentação da sua exploração."
+  },
+  "hasOverview": "false",
+  "inspireThemeNumber": "0",
+  "hasInspireTheme": "false",
+  "tag": [
+    {
+      "default": "Rede natura 2000",
+      "langpor": "Rede natura 2000"
+    },
+    {
+      "default": "Áreas Classificadas",
+      "langpor": "Áreas Classificadas"
+    },
+    {
+      "default": "Diretiva habitats",
+      "langpor": "Diretiva habitats"
+    },
+    {
+      "default": "Sítios de Importância Comunitária (SIC)",
+      "langpor": "Sítios de Importância Comunitária (SIC)"
+    },
+    {
+      "default": "SNAC",
+      "langpor": "SNAC"
+    },
+    {
+      "default": "ZEC",
+      "langpor": "ZEC"
+    },
+    {
+      "default": "Zonas Especiais de Conservação",
+      "langpor": "Zonas Especiais de Conservação"
+    },
+    {
+      "default": "Instituto da Conservação da Natureza e das Florestas, I.P.",
+      "langpor": "Instituto da Conservação da Natureza e das Florestas, I.P."
+    },
+    {
+      "default": "ICNF, I.P.",
+      "langpor": "ICNF, I.P."
+    },
+    {
+      "default": "ICNF",
+      "langpor": "ICNF"
+    },
+    {
+      "default": "Cartografia Oficial",
+      "langpor": "Cartografia Oficial"
+    },
+    {
+      "default": "infoFeatureAccessService",
+      "langpor": "infoFeatureAccessService"
+    },
+    {
+      "default": "InfoFeatureAccessService",
+      "langpor": "InfoFeatureAccessService"
+    },
+    {
+      "default": "HVD",
+      "langpor": "HVD"
+    },
+    {
+      "default": "Natura 2000 sites (Habitats Directive)",
+      "langpor": "Natura 2000 sites (Habitats Directive)"
+    },
+    {
+      "default": "PT1",
+      "langpor": "PT1"
+    }
+  ],
+  "tagNumber": "16",
+  "isOpenData": "false",
+  "keywordType-theme": [
+    {
+      "default": "Natura 2000 sites (Habitats Directive)",
+      "langpor": "Natura 2000 sites (Habitats Directive)"
+    }
+  ],
+  "keywordType-place": [
+    {
+      "default": "PT1",
+      "langpor": "PT1"
+    }
+  ],
+  "th_otherKeywords-Number": "11",
+  "th_otherKeywords-": [
+    {
+      "default": "Rede natura 2000",
+      "langpor": "Rede natura 2000"
+    },
+    {
+      "default": "Áreas Classificadas",
+      "langpor": "Áreas Classificadas"
+    },
+    {
+      "default": "Diretiva habitats",
+      "langpor": "Diretiva habitats"
+    },
+    {
+      "default": "Sítios de Importância Comunitária (SIC)",
+      "langpor": "Sítios de Importância Comunitária (SIC)"
+    },
+    {
+      "default": "SNAC",
+      "langpor": "SNAC"
+    },
+    {
+      "default": "ZEC",
+      "langpor": "ZEC"
+    },
+    {
+      "default": "Zonas Especiais de Conservação",
+      "langpor": "Zonas Especiais de Conservação"
+    },
+    {
+      "default": "Instituto da Conservação da Natureza e das Florestas, I.P.",
+      "langpor": "Instituto da Conservação da Natureza e das Florestas, I.P."
+    },
+    {
+      "default": "ICNF, I.P.",
+      "langpor": "ICNF, I.P."
+    },
+    {
+      "default": "ICNF",
+      "langpor": "ICNF"
+    },
+    {
+      "default": "Cartografia Oficial",
+      "langpor": "Cartografia Oficial"
+    }
+  ],
+  "th_ISO-19119geographicservicestaxonomyNumber": "1",
+  "th_ISO-19119geographicservicestaxonomy": [
+    {
+      "default": "infoFeatureAccessService",
+      "langpor": "infoFeatureAccessService"
+    }
+  ],
+  "th_ISO19119servicetaxonomyNumber": "2",
+  "th_ISO19119servicetaxonomy": [
+    {
+      "default": "InfoFeatureAccessService",
+      "langpor": "InfoFeatureAccessService"
+    },
+    {
+      "default": "HVD",
+      "langpor": "HVD"
+    }
+  ],
+  "th_Natura2000sitesHabitatsDirectiveNumber": "1",
+  "th_Natura2000sitesHabitatsDirective": [
+    {
+      "default": "Natura 2000 sites (Habitats Directive)",
+      "langpor": "Natura 2000 sites (Habitats Directive)"
+    }
+  ],
+  "allKeywords": {
+    "th_otherKeywords-": {
+      "title": "otherKeywords-",
+      "theme": "",
+      "keywords": [
+        {
+          "default": "Rede natura 2000",
+          "langpor": "Rede natura 2000"
+        },
+        {
+          "default": "Áreas Classificadas",
+          "langpor": "Áreas Classificadas"
+        },
+        {
+          "default": "Diretiva habitats",
+          "langpor": "Diretiva habitats"
+        },
+        {
+          "default": "Sítios de Importância Comunitária (SIC)",
+          "langpor": "Sítios de Importância Comunitária (SIC)"
+        },
+        {
+          "default": "SNAC",
+          "langpor": "SNAC"
+        },
+        {
+          "default": "ZEC",
+          "langpor": "ZEC"
+        },
+        {
+          "default": "Zonas Especiais de Conservação",
+          "langpor": "Zonas Especiais de Conservação"
+        },
+        {
+          "default": "Instituto da Conservação da Natureza e das Florestas, I.P.",
+          "langpor": "Instituto da Conservação da Natureza e das Florestas, I.P."
+        },
+        {
+          "default": "ICNF, I.P.",
+          "langpor": "ICNF, I.P."
+        },
+        {
+          "default": "ICNF",
+          "langpor": "ICNF"
+        },
+        {
+          "default": "Cartografia Oficial",
+          "langpor": "Cartografia Oficial"
+        }
+      ]
+    },
+    "th_ISO-19119geographicservicestaxonomy": {
+      "multilingualTitle": {
+        "default": "ISO - 19119 geographic services taxonomy",
+        "langpor": "ISO - 19119 geographic services taxonomy"
+      },
+      "theme": "",
+      "keywords": [
+        {
+          "default": "infoFeatureAccessService",
+          "langpor": "infoFeatureAccessService"
+        }
+      ]
+    },
+    "th_ISO19119servicetaxonomy": {
+      "multilingualTitle": {
+        "default": "ISO 19119 service taxonomy",
+        "langpor": "ISO 19119 service taxonomy"
+      },
+      "theme": "",
+      "keywords": [
+        {
+          "default": "InfoFeatureAccessService",
+          "langpor": "InfoFeatureAccessService"
+        },
+        {
+          "default": "HVD",
+          "langpor": "HVD"
+        }
+      ]
+    },
+    "th_Natura2000sitesHabitatsDirective": {
+      "multilingualTitle": {
+        "default": "Natura 2000 sites (Habitats Directive)",
+        "langpor": "Natura 2000 sites (Habitats Directive)"
+      },
+      "theme": "theme",
+      "keywords": [
+        {
+          "default": "Natura 2000 sites (Habitats Directive)",
+          "langpor": "Natura 2000 sites (Habitats Directive)"
+        }
+      ]
+    }
+  },
+  "maintenance": [
+    {
+      "frequency": "asNeeded"
+    }
+  ],
+  "MD_LegalConstraintsOtherConstraintsObject": [
+    {
+      "default": "Acesso público sem restrições",
+      "langpor": "Acesso público sem restrições",
+      "link": "http://inspire.ec.europa.eu/metadata-codelist/LimitationsOnPublicAccess/noLimitations"
+    },
+    {
+      "default": "Licença de utilização - CC-BY-4.0 (https://creativecommons.org/licenses/by/4.0/)",
+      "langpor": "Licença de utilização - CC-BY-4.0 (https://creativecommons.org/licenses/by/4.0/)"
+    }
+  ],
+  "MD_ConstraintsUseLimitationObject": [
+    {
+      "default": "Sem restrições",
+      "langpor": "Sem restrições"
+    }
+  ],
+  "licenseObject": [
+    {
+      "default": "Acesso público sem restrições",
+      "langpor": "Acesso público sem restrições",
+      "link": "http://inspire.ec.europa.eu/metadata-codelist/LimitationsOnPublicAccess/noLimitations"
+    },
+    {
+      "default": "Licença de utilização - CC-BY-4.0 (https://creativecommons.org/licenses/by/4.0/)",
+      "langpor": "Licença de utilização - CC-BY-4.0 (https://creativecommons.org/licenses/by/4.0/)"
+    }
+  ],
+  "extentIdentifierObject": [
+    {
+      "default": "PT1",
+      "langpor": "PT1"
+    }
+  ],
+  "geom": [
+    {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -10.0,
+            36.8
+          ],
+          [
+            -6.0,
+            36.8
+          ],
+          [
+            -6.0,
+            42.5
+          ],
+          [
+            -10.0,
+            42.5
+          ],
+          [
+            -10.0,
+            36.8
+          ]
+        ]
+      ]
+    }
+  ],
+  "location": "39.65,-8",
+  "serviceType": "download",
+  "inspireServiceType": "download",
+  "coordinateSystem": [
+    "3763"
+  ],
+  "crsDetails": [
+    {
+      "code": "3763",
+      "codeSpace": "EPSG",
+      "name": "3763",
+      "url": ""
+    }
+  ],
+  "specificationConformance": [
+    {
+      "title": "REGULAMENTO (UE) N. o 1089/2010 DA COMISSÃO de 23 de Novembro de 2010 que estabelece as disposições de execução da Directiva 2007/2/CE do Parlamento Europeu e do Conselho relativamente à interoperabilidade dos conjuntos e serviços de dados geográficos",
+      "date": "2010-11-23",
+      "explanation": "Ver a especificação citada.",
+      "pass": "false"
+    }
+  ],
+  "conformTo_REGULAMENTOUENo10892010DACOMISSOde23deNovembrode2010queestabeleceasdisposiesdeexecuodaDirectiva20072CEdoParlamentoEuropeuedoConselhorelativamenteinteroperabilidadedosconjuntoseserviosdedadosgeogrficos": "false",
+  "lineageObject": {
+    "default": "Elaborado com base nos limites dos Sítios de Importância Comunitária adotados pelas Decisões de Execução (UE) da Comissão 2019/19 , de 14 de dezembro de 2018, e 2020/96, de 28 de novembro de 2019, que adotam a décima segunda e a décima terceira atualizações da lista dos sítios de importância comunitária da região biogeográfica atlântica e mediterrânica.",
+    "langpor": "Elaborado com base nos limites dos Sítios de Importância Comunitária adotados pelas Decisões de Execução (UE) da Comissão 2019/19 , de 14 de dezembro de 2018, e 2020/96, de 28 de novembro de 2019, que adotam a décima segunda e a décima terceira atualizações da lista dos sítios de importância comunitária da região biogeográfica atlântica e mediterrânica."
+  },
+  "processSteps": [
+    {
+      "descriptionObject": {
+        "default": "Aferição dos limites para a escala 1:25 000.",
+        "langpor": "Aferição dos limites para a escala 1:25 000."
+      },
+      "date": "2020-03-16T00:00:00",
+      "source": []
+    }
+  ],
+  "format": [
+    "WFS"
+  ],
+  "OrgForDistributionObject": {
+    "default": "Instituto da Conservação da Natureza e das Florestas, I.P.",
+    "langpor": "Instituto da Conservação da Natureza e das Florestas, I.P."
+  },
+  "pointOfContactOrgForDistributionObject": {
+    "default": "Instituto da Conservação da Natureza e das Florestas, I.P.",
+    "langpor": "Instituto da Conservação da Natureza e das Florestas, I.P."
+  },
+  "contactForDistribution": [
+    {
+      "organisationObject": {
+        "default": "Instituto da Conservação da Natureza e das Florestas, I.P.",
+        "langpor": "Instituto da Conservação da Natureza e das Florestas, I.P."
+      },
+      "role": "pointOfContact",
+      "email": "sig@icnf.pt",
+      "website": "",
+      "logo": "",
+      "individual": "Instituto da Conservação da Natureza e das Florestas, I.P.",
+      "position": "",
+      "phone": "(351) 213 507 900",
+      "address": "Avenida Dr. Alfredo Magalhães Ramalho, 1, Algés, 1495-165, Portugal"
+    }
+  ],
+  "linkUrl": "https://si.icnf.pt/wfs/zec?service=wfs&version=2.0.0&request=GetCapabilities",
+  "linkUrlProtocol": "https://si.icnf.pt/wfs/zec?service=wfs&version=2.0.0&request=GetCapabilities",
+  "link": [
+    {
+      "hash": "cb78a76e54f9fa7eb0b9c6ea0b5af775",
+      "idx": 1,
+      "protocol": "",
+      "mimeType": "",
+      "urlObject": {
+        "default": "https://si.icnf.pt/wfs/zec?service=wfs&version=2.0.0&request=GetCapabilities",
+        "langpor": "https://si.icnf.pt/wfs/zec?service=wfs&version=2.0.0&request=GetCapabilities"
+      },
+      "descriptionObject": {
+        "default": "accessPoint",
+        "langpor": "accessPoint",
+        "link": "http://inspire.ec.europa.eu/metadata-codelist/OnLineDescriptionCode/accessPoint"
+      },
+      "function": "",
+      "applicationProfile": "",
+      "group": 0
+    }
+  ],
+  "recordOperateOn": "824af467-47ae-4ee4-9c20-093d1fca7c5c",
+  "recordLink": [
+    {
+      "type": "datasets",
+      "to": "824af467-47ae-4ee4-9c20-093d1fca7c5c",
+      "url": "https://snig.dgterritorio.gov.pt/rndg/srv/eng/csw?service=CSW&request=GetRecordById&version=2.0.2&id=824af467-47ae-4ee4-9c20-093d1fca7c5c&outputFormat=application/xml&outputSchema=http://www.isotc211.org/2005/gmd&ElementSetName=full",
+      "title": "Zonas Especiais de Conservação / Sítios da Diretiva Habitats (ZEC/SIC) - RN2000",
+      "origin": "catalog"
+    }
+  ],
+  "recordLink_datasets": "Zonas Especiais de Conserva\\u00E7\\u00E3o \\/ S\\u00EDtios da Diretiva Habitats (ZEC\\/SIC) - RN2000",
+  "recordLink_datasets_uuid": "824af467-47ae-4ee4-9c20-093d1fca7c5c",
+  "recordLink_datasets_url": "https://snig.dgterritorio.gov.pt/rndg/srv/eng/csw?service=CSW&request=GetRecordById&version=2.0.2&id=824af467-47ae-4ee4-9c20-093d1fca7c5c&outputFormat=application/xml&outputSchema=http://www.isotc211.org/2005/gmd&ElementSetName=full",
+  "recordGroup": "81d14922-a193-45ee-b209-75b47615c133",
+  "recordOwner": "admin admin",
+  "uuid": "81d14922-a193-45ee-b209-75b47615c133",
+  "harvesterUuid": "0e20518b-3811-438b-852a-03c80b428316",
+  "displayOrder": "0",
+  "groupPublishedId": "1",
+  "popularity": 15,
+  "userinfo": "admin|admin|admin|Administrator",
+  "groupPublished": "all",
+  "isPublishedToAll": "true",
+  "record": "record",
+  "draft": "n",
+  "changeDate": "2026-04-12T23:00:00Z",
+  "id": "17627",
+  "createDate": "2026-04-12T23:00:00Z",
+  "isPublishedToIntranet": "false",
+  "owner": "1",
+  "groupOwner": "2",
+  "logo": "/images/logos/0e20518b-3811-438b-852a-03c80b428316.png",
+  "hasxlinks": "false",
+  "featureOfRecord": "record",
+  "isPublishedToGuest": "false",
+  "extra": "null",
+  "documentStandard": "iso19139",
+  "valid": "-1",
+  "isTemplate": "n",
+  "rating": "0",
+  "isHarvested": "true",
+  "userSavedCount": "0",
+  "sourceCatalogue": "0e20518b-3811-438b-852a-03c80b428316"
+}

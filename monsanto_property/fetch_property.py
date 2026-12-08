@@ -192,7 +192,7 @@ def ogc_collection_meta(cid: str) -> dict | None:
     return meta
 
 
-def ogc_items(cid: str, bbox_ll, name: str, extra=None, limit=1000, max_pages=50):
+def ogc_items(cid: str, bbox_ll, name: str, extra=None, limit=1000, max_pages=50, check_complete=True):
     """Lädt alle Features (mit Paginierung über rel=next). Rohseiten werden unverändert gespeichert."""
     params = {"f": "json", "limit": limit}
     if bbox_ll is not None:
@@ -226,7 +226,7 @@ def ogc_items(cid: str, bbox_ll, name: str, extra=None, limit=1000, max_pages=50
     info["pages"] = page
     info["numberMatched"] = matched
     info["numberReturned_total"] = len(feats)
-    if info["status"] == "ok" and matched is not None and matched != len(feats):
+    if check_complete and info["status"] == "ok" and matched is not None and matched != len(feats):
         info["status"] = S_INCOMPLETE
         log_error("DGT OGC API", cid, info.get("request_url", ""), 200,
                   f"numberMatched={matched} aber {len(feats)} Features geladen", kind=S_INCOMPLETE)
@@ -302,6 +302,9 @@ def pick_fields(gdf, wanted):
         f = [w for w in wanted if w in gdf.columns]
         if f:
             return f
+    n4 = [c for c in gdf.columns if re.search(r"_n4_[cl]$", c)]
+    if n4:
+        return sorted(n4)
     for cand in ("tipologia", "designacao", "categoria", "classe", "nome", "servidao"):
         if cand in gdf.columns:
             return [cand]
@@ -558,7 +561,8 @@ def step_ogc_layers(prop_m, concelho_bbox, available):
             entry["status"] = S_NO_OVERLAP
         else:
             # 0 Objekte im Suchraum: ist die Collection im Concelho überhaupt befüllt?
-            gc, ci = ogc_items(cid, concelho_bbox, f"_coverage_{name}", limit=1, max_pages=1)
+            gc, ci = ogc_items(cid, concelho_bbox, f"_coverage_{name}", limit=1, max_pages=1,
+                                 check_complete=False)
             (RAW / f"_coverage_{name}.geojson").unlink(missing_ok=True)
             if ci["status"] == S_API_ERR:
                 entry["status"] = S_UNVERIFIED
@@ -864,7 +868,8 @@ def step_osm(prop_m):
     r = fetch("https://overpass-api.de/api/interpreter", params={"data": q}, source="OSM Overpass",
               layer="highway/building/power", timeout=120, expect="json")
     if r is None:
-        return {"status": S_API_ERR}, {}
+        return {"osm": {"thema": "OSM Wege/Gebäude/Strom (nicht amtlich)", "status": S_API_ERR,
+                        "hinweis": "Overpass nicht erreichbar - keine Aussage"}}, {}
     (RAW / "osm_overpass.json").write_bytes(r.content)
     feats = []
     for el in r.json().get("elements", []):
@@ -942,7 +947,7 @@ def step_documents(srup_links: set[str]):
         if url in seen:
             continue
         seen.add(url)
-        sub = "pdm" if "cm-idanhanova" in url or "dre.pt" in url else "srup_diplomas"
+        sub = "pdm" if "cm-idanhanova" in url or "2s/" in url else "srup_diplomas"
         (DOCS / sub).mkdir(exist_ok=True)
         rr = fetch(url, source=origin, layer="document", expect="pdf", timeout=180)
         rec = {"titel": label, "url": url, "herkunft": origin}
@@ -1041,6 +1046,16 @@ def write_markdown(summary):
              "CRUS ≠ verbindlicher Baurechtsnachweis; maßgeblich sind der gültige PDM (Regulamento, Planta de "
              "Ordenamento, Planta de Condicionantes) und eine Auskunft der Câmara Municipal (z. B. Pedido de "
              "Informação Prévia, PIP).\n")
+    L.append("## Kernbefunde (automatisch, nur Überschneidungen mit dem Katasterpolygon)\n")
+    for section in ("dgt_ogc_layer", "externe_wfs"):
+        for name, e in (summary.get(section) or {}).items():
+            if isinstance(e, dict) and e.get("status") == S_OVERLAP:
+                L.append(f"- **{e.get('thema', name)}** (`{name}`): {fmt_classes(e)}")
+    errs = [f"`{n}`" for sec in ("dgt_ogc_layer", "externe_wfs", "osm") for n, e in (summary.get(sec) or {}).items()
+            if isinstance(e, dict) and e.get("status") in (S_API_ERR, S_INCOMPLETE)]
+    if errs:
+        L.append(f"- Ohne Aussage wegen API-Fehler/Unvollständigkeit: {', '.join(errs)}")
+    L.append("")
     L.append("## 1. Grundstück und Validierung\n")
     L.append("| Prüfung | Ergebnis |\n|---|---|")
     rows = [
@@ -1067,6 +1082,8 @@ def write_markdown(summary):
     L.append("| Ebene | Thema | Status | Ergebnis |\n|---|---|---|---|")
     for section in ("dgt_ogc_layer", "externe_wfs", "osm"):
         for name, e in (summary.get(section) or {}).items():
+            if not isinstance(e, dict):
+                continue
             L.append(f"| `{name}` | {e.get('thema', '')} | {STATUS_DE.get(e.get('status'), e.get('status'))} | {fmt_classes(e)} |")
     L.append("\n## 3. PDM Idanha-a-Nova (SNIT-WMS)\n")
     for w in summary.get("wms", []):
@@ -1149,6 +1166,11 @@ def main():
         if "serv_hiperligacao" in g.columns:
             hit = g[g.to_crs(CRS_M).intersects(prop_m)]
             srup_links |= {u for u in hit["serv_hiperligacao"].dropna() if u.startswith("http")}
+        for col in ("LegFounDoc", "Dip_Clas", "Dip_ZEP"):  # Classificação-Diplome (Património)
+            if col in g.columns:
+                hit = g[g.to_crs(CRS_M).intersects(prop_m)]
+                for v in hit[col].dropna().astype(str):
+                    srup_links |= set(re.findall(r"https?://[^\s\"\\<>]+\.pdf", v))
     docs = step_documents(srup_links)
 
     # Ergebnisdateien Geodaten
@@ -1216,7 +1238,8 @@ def main():
     zpath = ROOT.parent / "monsanto_property.zip"
     with zipfile.ZipFile(zpath, "w", zipfile.ZIP_DEFLATED) as z:
         for p in sorted(ROOT.rglob("*")):
-            if p.is_file() and CACHE not in p.parents and "__pycache__" not in p.parts:
+            if (p.is_file() and CACHE not in p.parents and "__pycache__" not in p.parts
+                    and p.suffix != ".zip"):
                 z.write(p, Path(ROOT.name) / p.relative_to(ROOT))
     print(f"\nFertig in {summary['laufzeit_s']} s · {len(ERRORS)} Fehler/Hinweise · {zpath}")
 

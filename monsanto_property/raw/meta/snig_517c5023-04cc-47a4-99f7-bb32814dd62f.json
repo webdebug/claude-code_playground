@@ -1,0 +1,754 @@
+{
+  "docType": "metadata",
+  "document": "",
+  "metadataIdentifier": "517c5023-04cc-47a4-99f7-bb32814dd62f",
+  "cartografia": "Cartografia Oficial",
+  "geographicCoverage": "PT1",
+  "geographicCoverageDesc": "Portugal Continental",
+  "geographicCoverageOrd": "02PT1",
+  "inspirecore": "Sim",
+  "openServiceType": [
+    "view",
+    "download",
+    "viewAndDowload"
+  ],
+  "legalConstraints": "Acesso público sem restrições",
+  "dataPolicy": "Dados abertos",
+  "denominatorRange": "10000_100000",
+  "denominatorRangeDesc": "De 1:10 000 a 1:100 000",
+  "denominatorRangeOrd": "02_10000_100000",
+  "resolutionRange": "undefined",
+  "resolutionRangeDesc": "Não definida",
+  "resolutionRangeOrd": "04_undefined",
+  "referenceDateOrd": "0001-01-01",
+  "dataFormat": [
+    "GML",
+    "TIFF",
+    "Outros"
+  ],
+  "dataFormatOrd": [
+    "GML",
+    "TIFF",
+    "ZZ01_other"
+  ],
+  "dataType": "vector",
+  "dataTypeOrd": "01vector",
+  "standardNameObject": {
+    "default": "ISO 19115 Sistema de Metadados dos Açores",
+    "langpor": "ISO 19115 Sistema de Metadados dos Açores"
+  },
+  "standardVersionObject": {
+    "default": "Perfil MOTU",
+    "langpor": "Perfil MOTU"
+  },
+  "resourceTypeNameObject": {
+    "default": "Séries de dados geográficos",
+    "langpor": "Séries de dados geográficos"
+  },
+  "indexingDate": 1796758414597,
+  "dateStamp": "2026-03-06T00:00:00.000Z",
+  "mainLanguage": "por",
+  "cl_characterSet": [
+    {
+      "key": "utf8",
+      "default": "UTF8",
+      "langpor": "UTF8",
+      "link": "http://www.isotc211.org/2005/resources/Codelist/gmxCodelists.xml#MD_CharacterSetCode",
+      "text": "utf8"
+    }
+  ],
+  "resourceType": [
+    "series"
+  ],
+  "OrgObject": {
+    "default": "Direção-Geral do Território",
+    "langpor": "Direção-Geral do Território"
+  },
+  "pointOfContactOrgObject": {
+    "default": "Direção-Geral do Território",
+    "langpor": "Direção-Geral do Território"
+  },
+  "contact": [
+    {
+      "organisationObject": {
+        "default": "Direção-Geral do Território",
+        "langpor": "Direção-Geral do Território"
+      },
+      "role": "pointOfContact",
+      "email": "dgterritorio@dgterritorio.pt",
+      "website": "https://www.dgterritorio.gov.pt",
+      "logo": "",
+      "individual": "Direção-Geral do Território",
+      "position": "",
+      "phone": "(+351) 213 819 600",
+      "address": "Rua Artilharia Um, 107, Lisboa, 1099-052, Portugal"
+    }
+  ],
+  "cl_hierarchyLevel": [
+    {
+      "key": "series",
+      "default": "Série",
+      "langpor": "Série",
+      "link": "http://standards.iso.org/ittf/PubliclyAvailableStandards/ISO_19139_Schemas/resources/Codelist/ML_gmxCodelists.xml#MD_ScopeCode",
+      "text": "series"
+    }
+  ],
+  "cl_function": [
+    {
+      "key": "information",
+      "default": "Informação",
+      "langpor": "Informação",
+      "link": "http://www.isotc211.org/2005/resources/Codelist/gmxCodelists.xml#CI_OnLineFunctionCode",
+      "text": "Informação"
+    },
+    {
+      "key": "download",
+      "default": "Download",
+      "langpor": "Download",
+      "link": "http://standards.iso.org/ittf/PubliclyAvailableStandards/ISO_19139_Schemas/resources/Codelist/ML_gmx Codelists.xml#CI_OnLineFunctionCode",
+      "text": "Importação/ Download"
+    }
+  ],
+  "cl_type": [
+    {
+      "key": "theme",
+      "default": "Tema",
+      "langpor": "Tema",
+      "link": "http://www.isotc211.org/2005/resources/Codelist/gmxCodelists.xml#MD_KeywordTypeCode",
+      "text": "theme"
+    }
+  ],
+  "cl_accessConstraints": [
+    {
+      "key": "otherRestrictions",
+      "default": "Outras restrições",
+      "langpor": "Outras restrições",
+      "link": "http://standards.iso.org/ittf/PubliclyAvailableStandards/ISO_19139_Schemas/resources/codelist/gmxCodelists.xml#MD_RestrictionCode",
+      "text": "otherRestrictions"
+    }
+  ],
+  "cl_spatialRepresentationType": [
+    {
+      "key": "vector",
+      "default": "Vetorial",
+      "langpor": "Vetorial",
+      "link": "http://standards.iso.org/ittf/PubliclyAvailableStandards/ISO_19139_Schemas/resources/Codelist/gmxCodelists.xml#MD_SpatialRepresentationTypeCode",
+      "text": "Vectorial"
+    }
+  ],
+  "resourceTitleObject": {
+    "default": "Carta do Regime de Uso do Solo - Portugal Continental",
+    "langpor": "Carta do Regime de Uso do Solo - Portugal Continental"
+  },
+  "resourceAltTitleObject": [
+    {
+      "default": "CRUS - Portugal Continental",
+      "langpor": "CRUS - Portugal Continental"
+    }
+  ],
+  "publicationDateForResource": [
+    "2008-04-18"
+  ],
+  "publicationYearForResource": "2008",
+  "publicationMonthForResource": "2008-04",
+  "resourceDate": [
+    {
+      "type": "publication",
+      "date": "2008-04-17T23:00:00.000Z"
+    }
+  ],
+  "resourceTemporalDateRange": [
+    {
+      "gte": "2008-04-17T23:00:00.000Z",
+      "lte": "2008-04-17T23:00:00.000Z"
+    }
+  ],
+  "resourceIdentifier": [
+    {
+      "code": "http://id.igeo.pt/cdg/517c5023-04cc-47a4-99f7-bb32814dd62f",
+      "codeSpace": "",
+      "link": ""
+    }
+  ],
+  "resourceAbstractObject": {
+    "default": "Carta do Regime de Uso do Solo - Portugal Continental.\nA informação disponibilizada está em constante atualização, sendo os novos dados geográficos atualizados, em alguns casos, diariamente em face das dinâmicas de classificação e qualificação do solo que ocorrem nos Planos Municipais de Ordenamento do Território (PMOT). \nA informação geográfica é extraída das plantas de ordenamento, zonamento e implantação dos PMOT em vigor que estabelecem o regime de ordenamento do solo a que está sujeito o território nacional. As escalas são variáveis, embora haja uma predominância para as escalas 1:10000 e 1:25000.\nInformação geográfica gerida pela DGT. A presente ficha de metadados foi atualizada em 06 de março de 2026.",
+    "langpor": "Carta do Regime de Uso do Solo - Portugal Continental.\nA informação disponibilizada está em constante atualização, sendo os novos dados geográficos atualizados, em alguns casos, diariamente em face das dinâmicas de classificação e qualificação do solo que ocorrem nos Planos Municipais de Ordenamento do Território (PMOT). \nA informação geográfica é extraída das plantas de ordenamento, zonamento e implantação dos PMOT em vigor que estabelecem o regime de ordenamento do solo a que está sujeito o território nacional. As escalas são variáveis, embora haja uma predominância para as escalas 1:10000 e 1:25000.\nInformação geográfica gerida pela DGT. A presente ficha de metadados foi atualizada em 06 de março de 2026."
+  },
+  "cl_resourceCharacterSet": [
+    {
+      "key": "utf8",
+      "default": "UTF8",
+      "langpor": "UTF8",
+      "link": "http://www.isotc211.org/2005/resources/Codelist/gmxCodelists.xml#MD_CharacterSetCode",
+      "text": "utf8"
+    }
+  ],
+  "OrgForResourceObject": {
+    "default": "Direção-Geral do Território",
+    "langpor": "Direção-Geral do Território"
+  },
+  "pointOfContactOrgForResourceObject": {
+    "default": "Direção-Geral do Território",
+    "langpor": "Direção-Geral do Território"
+  },
+  "contactForResource": [
+    {
+      "organisationObject": {
+        "default": "Direção-Geral do Território",
+        "langpor": "Direção-Geral do Território"
+      },
+      "role": "pointOfContact",
+      "email": "dgterritorio@dgterritorio.pt",
+      "website": "https://www.dgterritorio.gov.pt",
+      "logo": "",
+      "individual": "Direção-Geral do Território",
+      "position": "",
+      "phone": "(+351) 213 819 600",
+      "address": "Rua Artilharia Um, 107, Lisboa, 1099-052, Portugal"
+    }
+  ],
+  "hasOverview": "false",
+  "resourceLanguage": [
+    "por"
+  ],
+  "inspireTheme_syn": [
+    "Uso do solo"
+  ],
+  "inspireTheme": [
+    "land use"
+  ],
+  "inspireThemeFirst_syn": "Uso do solo",
+  "inspireThemeFirst": "land use",
+  "inspireAnnexForFirstTheme": "iii",
+  "inspireAnnex": [
+    "iii"
+  ],
+  "inspireThemeUri": [
+    "http://inspire.ec.europa.eu/theme/lu"
+  ],
+  "inspireThemeNumber": "1",
+  "hasInspireTheme": "true",
+  "tag": [
+    {
+      "default": "Uso do solo",
+      "langpor": "Uso do solo",
+      "link": "http://inspire.ec.europa.eu/theme/lu",
+      "key": "http://inspire.ec.europa.eu/theme/lu"
+    },
+    {
+      "default": "CRUS",
+      "langpor": "CRUS"
+    },
+    {
+      "default": "IGT",
+      "langpor": "IGT"
+    },
+    {
+      "default": "Uso do Solo",
+      "langpor": "Uso do Solo"
+    },
+    {
+      "default": "Ordenamento",
+      "langpor": "Ordenamento"
+    },
+    {
+      "default": "SNIT",
+      "langpor": "SNIT"
+    },
+    {
+      "default": "DGT",
+      "langpor": "DGT"
+    },
+    {
+      "default": "infoMapAccessService",
+      "langpor": "infoMapAccessService"
+    },
+    {
+      "default": "infoFeatureAccessService",
+      "langpor": "infoFeatureAccessService"
+    },
+    {
+      "default": "Cartografia Oficial",
+      "langpor": "Cartografia Oficial"
+    },
+    {
+      "default": "Regime de Uso do Solo",
+      "langpor": "Regime de Uso do Solo"
+    },
+    {
+      "default": "point",
+      "langpor": "point"
+    },
+    {
+      "default": "INSPIRECORE",
+      "langpor": "INSPIRECORE"
+    },
+    {
+      "default": "Nacional",
+      "langpor": "Nacional"
+    },
+    {
+      "default": "Limite de Portugal Continental",
+      "langpor": "Limite de Portugal Continental"
+    },
+    {
+      "default": "PT1",
+      "langpor": "PT1"
+    }
+  ],
+  "tagNumber": "16",
+  "isOpenData": "false",
+  "keywordType-theme": [
+    {
+      "default": "Uso do solo",
+      "langpor": "Uso do solo",
+      "link": "http://inspire.ec.europa.eu/theme/lu"
+    },
+    {
+      "default": "CRUS",
+      "langpor": "CRUS"
+    },
+    {
+      "default": "IGT",
+      "langpor": "IGT"
+    },
+    {
+      "default": "Uso do Solo",
+      "langpor": "Uso do Solo"
+    },
+    {
+      "default": "Ordenamento",
+      "langpor": "Ordenamento"
+    },
+    {
+      "default": "SNIT",
+      "langpor": "SNIT"
+    },
+    {
+      "default": "DGT",
+      "langpor": "DGT"
+    },
+    {
+      "default": "infoMapAccessService",
+      "langpor": "infoMapAccessService"
+    },
+    {
+      "default": "infoFeatureAccessService",
+      "langpor": "infoFeatureAccessService"
+    },
+    {
+      "default": "Cartografia Oficial",
+      "langpor": "Cartografia Oficial"
+    },
+    {
+      "default": "Regime de Uso do Solo",
+      "langpor": "Regime de Uso do Solo"
+    },
+    {
+      "default": "point",
+      "langpor": "point"
+    }
+  ],
+  "keywordType-place": [
+    {
+      "default": "Limite de Portugal Continental",
+      "langpor": "Limite de Portugal Continental"
+    },
+    {
+      "default": "PT1",
+      "langpor": "PT1"
+    }
+  ],
+  "th_httpinspireeceuropaeutheme-themeNumber": "1",
+  "th_httpinspireeceuropaeutheme-theme": [
+    {
+      "default": "Uso do solo",
+      "langpor": "Uso do solo",
+      "link": "http://inspire.ec.europa.eu/theme/lu"
+    }
+  ],
+  "th_MOTUNumber": "11",
+  "th_MOTU": [
+    {
+      "default": "CRUS",
+      "langpor": "CRUS"
+    },
+    {
+      "default": "IGT",
+      "langpor": "IGT"
+    },
+    {
+      "default": "Uso do Solo",
+      "langpor": "Uso do Solo"
+    },
+    {
+      "default": "Ordenamento",
+      "langpor": "Ordenamento"
+    },
+    {
+      "default": "SNIT",
+      "langpor": "SNIT"
+    },
+    {
+      "default": "DGT",
+      "langpor": "DGT"
+    },
+    {
+      "default": "infoMapAccessService",
+      "langpor": "infoMapAccessService"
+    },
+    {
+      "default": "infoFeatureAccessService",
+      "langpor": "infoFeatureAccessService"
+    },
+    {
+      "default": "Cartografia Oficial",
+      "langpor": "Cartografia Oficial"
+    },
+    {
+      "default": "Regime de Uso do Solo",
+      "langpor": "Regime de Uso do Solo"
+    },
+    {
+      "default": "point",
+      "langpor": "point"
+    }
+  ],
+  "th_OptionsNumber": "1",
+  "th_Options": [
+    {
+      "default": "INSPIRECORE",
+      "langpor": "INSPIRECORE"
+    }
+  ],
+  "th_SpatialscopeNumber": "1",
+  "th_Spatialscope": [
+    {
+      "default": "Nacional",
+      "langpor": "Nacional"
+    }
+  ],
+  "allKeywords": {
+    "th_httpinspireeceuropaeutheme-theme": {
+      "id": "geonetwork.thesaurus.external.theme.httpinspireeceuropaeutheme-theme",
+      "multilingualTitle": {
+        "default": "GEMET - INSPIRE themes, version 1.0",
+        "langpor": "GEMET - INSPIRE themes, version 1.0",
+        "link": "http://www.eionet.europa.eu/gemet/inspire_themes"
+      },
+      "theme": "theme",
+      "keywords": [
+        {
+          "default": "Uso do solo",
+          "langpor": "Uso do solo",
+          "link": "http://inspire.ec.europa.eu/theme/lu"
+        }
+      ]
+    },
+    "th_MOTU": {
+      "multilingualTitle": {
+        "default": "MOTU",
+        "langpor": "MOTU"
+      },
+      "theme": "theme",
+      "keywords": [
+        {
+          "default": "CRUS",
+          "langpor": "CRUS"
+        },
+        {
+          "default": "IGT",
+          "langpor": "IGT"
+        },
+        {
+          "default": "Uso do Solo",
+          "langpor": "Uso do Solo"
+        },
+        {
+          "default": "Ordenamento",
+          "langpor": "Ordenamento"
+        },
+        {
+          "default": "SNIT",
+          "langpor": "SNIT"
+        },
+        {
+          "default": "DGT",
+          "langpor": "DGT"
+        },
+        {
+          "default": "infoMapAccessService",
+          "langpor": "infoMapAccessService"
+        },
+        {
+          "default": "infoFeatureAccessService",
+          "langpor": "infoFeatureAccessService"
+        },
+        {
+          "default": "Cartografia Oficial",
+          "langpor": "Cartografia Oficial"
+        },
+        {
+          "default": "Regime de Uso do Solo",
+          "langpor": "Regime de Uso do Solo"
+        },
+        {
+          "default": "point",
+          "langpor": "point"
+        }
+      ]
+    },
+    "th_Options": {
+      "multilingualTitle": {
+        "default": "Options",
+        "langpor": "Options"
+      },
+      "theme": "",
+      "keywords": [
+        {
+          "default": "INSPIRECORE",
+          "langpor": "INSPIRECORE"
+        }
+      ]
+    },
+    "th_Spatialscope": {
+      "multilingualTitle": {
+        "default": "Spatial scope",
+        "langpor": "Spatial scope"
+      },
+      "theme": "",
+      "keywords": [
+        {
+          "default": "Nacional",
+          "langpor": "Nacional"
+        }
+      ]
+    }
+  },
+  "th_httpinspireeceuropaeutheme-theme_tree": {
+    "default": [
+      "Uso do solo"
+    ],
+    "key": [
+      "http://inspire.ec.europa.eu/theme/lu"
+    ]
+  },
+  "cl_topic": [
+    {
+      "key": "planningCadastre",
+      "default": "Planeamento e Cadastro",
+      "langpor": "Planeamento e Cadastro"
+    }
+  ],
+  "resolutionScaleDenominator": [
+    "10000"
+  ],
+  "MD_LegalConstraintsOtherConstraintsObject": [
+    {
+      "default": "Acesso público sem restrições",
+      "langpor": "Acesso público sem restrições",
+      "link": "http://inspire.ec.europa.eu/metadata-codelist/LimitationsOnPublicAccess/noLimitations"
+    },
+    {
+      "default": "A informação disponibilizada no SNIT destina-se à consulta e visualização, sendo interdita a sua comercialização. A informação obtida através do SNIT, nomeadamente utilizando a funcionalidade de impressão, não se destina a ser utilizada para a instrução de procedimentos administrativos, salvo autorização expressa por parte da entidade pública responsável pelo procedimento. A sua incorporação em documentos publicados implica sempre a indicação dos diplomas legais e regulamentares que lhe estão associados. A presente informação geográfica é disponibilizada em regime de dados abertos, ao abrigo da licença Creative Commons Attribution 4.0 International (CC BY 4.0). Nos termos desta licença, a utilização da informação é permitida, incluindo a sua reprodução, adaptação e reutilização, para os fins entendidos, desde que seja assegurada a devida atribuição da fonte, com referência clara à entidade disponibilizadora dos dados e à licença aplicável. Contacte a DGT para obter mais informações (https://www.dgterritorio.gov.pt).",
+      "langpor": "A informação disponibilizada no SNIT destina-se à consulta e visualização, sendo interdita a sua comercialização. A informação obtida através do SNIT, nomeadamente utilizando a funcionalidade de impressão, não se destina a ser utilizada para a instrução de procedimentos administrativos, salvo autorização expressa por parte da entidade pública responsável pelo procedimento. A sua incorporação em documentos publicados implica sempre a indicação dos diplomas legais e regulamentares que lhe estão associados. A presente informação geográfica é disponibilizada em regime de dados abertos, ao abrigo da licença Creative Commons Attribution 4.0 International (CC BY 4.0). Nos termos desta licença, a utilização da informação é permitida, incluindo a sua reprodução, adaptação e reutilização, para os fins entendidos, desde que seja assegurada a devida atribuição da fonte, com referência clara à entidade disponibilizadora dos dados e à licença aplicável. Contacte a DGT para obter mais informações (https://www.dgterritorio.gov.pt)."
+    }
+  ],
+  "licenseObject": [
+    {
+      "default": "Acesso público sem restrições",
+      "langpor": "Acesso público sem restrições",
+      "link": "http://inspire.ec.europa.eu/metadata-codelist/LimitationsOnPublicAccess/noLimitations"
+    },
+    {
+      "default": "A informação disponibilizada no SNIT destina-se à consulta e visualização, sendo interdita a sua comercialização. A informação obtida através do SNIT, nomeadamente utilizando a funcionalidade de impressão, não se destina a ser utilizada para a instrução de procedimentos administrativos, salvo autorização expressa por parte da entidade pública responsável pelo procedimento. A sua incorporação em documentos publicados implica sempre a indicação dos diplomas legais e regulamentares que lhe estão associados. A presente informação geográfica é disponibilizada em regime de dados abertos, ao abrigo da licença Creative Commons Attribution 4.0 International (CC BY 4.0). Nos termos desta licença, a utilização da informação é permitida, incluindo a sua reprodução, adaptação e reutilização, para os fins entendidos, desde que seja assegurada a devida atribuição da fonte, com referência clara à entidade disponibilizadora dos dados e à licença aplicável. Contacte a DGT para obter mais informações (https://www.dgterritorio.gov.pt).",
+      "langpor": "A informação disponibilizada no SNIT destina-se à consulta e visualização, sendo interdita a sua comercialização. A informação obtida através do SNIT, nomeadamente utilizando a funcionalidade de impressão, não se destina a ser utilizada para a instrução de procedimentos administrativos, salvo autorização expressa por parte da entidade pública responsável pelo procedimento. A sua incorporação em documentos publicados implica sempre a indicação dos diplomas legais e regulamentares que lhe estão associados. A presente informação geográfica é disponibilizada em regime de dados abertos, ao abrigo da licença Creative Commons Attribution 4.0 International (CC BY 4.0). Nos termos desta licença, a utilização da informação é permitida, incluindo a sua reprodução, adaptação e reutilização, para os fins entendidos, desde que seja assegurada a devida atribuição da fonte, com referência clara à entidade disponibilizadora dos dados e à licença aplicável. Contacte a DGT para obter mais informações (https://www.dgterritorio.gov.pt)."
+    }
+  ],
+  "extentDescriptionObject": [
+    {
+      "default": "Limite de Portugal Continental",
+      "langpor": "Limite de Portugal Continental"
+    }
+  ],
+  "extentIdentifierObject": [
+    {
+      "default": "PT1",
+      "langpor": "PT1"
+    }
+  ],
+  "geom": [
+    {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -9.785164,
+            36.962833
+          ],
+          [
+            -6.0,
+            36.962833
+          ],
+          [
+            -6.0,
+            42.104653
+          ],
+          [
+            -9.785164,
+            42.104653
+          ],
+          [
+            -9.785164,
+            36.962833
+          ]
+        ]
+      ]
+    }
+  ],
+  "location": "39.533743,-7.892582",
+  "coordinateSystem": [
+    "EPSG:4258",
+    "http://www.opengis.net/def/crs/EPSG/0/3763",
+    "http://www.opengis.net/def/crs/EPSG/0/4326"
+  ],
+  "crsDetails": [
+    {
+      "code": "EPSG:4258",
+      "codeSpace": "",
+      "name": "EPSG:4258",
+      "url": "http://www.opengis.net/def/crs/EPSG/0/4258"
+    },
+    {
+      "code": "http://www.opengis.net/def/crs/EPSG/0/3763",
+      "codeSpace": "EPSG",
+      "name": "http://www.opengis.net/def/crs/EPSG/0/3763",
+      "url": ""
+    },
+    {
+      "code": "http://www.opengis.net/def/crs/EPSG/0/4326",
+      "codeSpace": "EPSG",
+      "name": "http://www.opengis.net/def/crs/EPSG/0/4326",
+      "url": ""
+    }
+  ],
+  "specificationConformance": [
+    {
+      "title": "REGULAMENTO (UE) N.o 1089/2010 DA COMISSÃO de 23 de Novembro de 2010 que estabelece as disposições de execução da Directiva 2007/2/CE do Parlamento Europeu e do Conselho relativamente à interoperabilidade dos conjuntos e serviços de dados geográficos",
+      "date": "2010-12-08",
+      "explanation": "Informação extraída das plantas de ordenamento, zonamento e implantação dos Planos Municipais de Ordenamento do Território (PMOT) em vigor que estabelecem o regime de ordenamento do solo a que está sujeito o território nacional.",
+      "pass": "true"
+    }
+  ],
+  "conformTo_REGULAMENTOUENo10892010DACOMISSOde23deNovembrode2010queestabeleceasdisposiesdeexecuodaDirectiva20072CEdoParlamentoEuropeuedoConselhorelativamenteinteroperabilidadedosconjuntoseserviosdedadosgeogrficos": "true",
+  "lineageObject": {
+    "default": "A Carta do Regime de Uso do Solo (CRUS) é um produto de informação territorial oficial, de âmbito nacional, produzida pela DGT, e que tem por base o regime do uso do solo estabelecido nas plantas de ordenamento dos Planos Diretores Municipais (PDM), nas plantas de zonamento dos Planos de Urbanização (PU) e nas plantas de implantação dos Planos de Pormenor (PP), que se encontram em vigor. A CRUS visa, para efeitos estatístico e de avaliação das políticas públicas, a uniformização das diversas classes dos usos do solo ao nível do continente. Informação no sistema de referência EPSG: 3763 (PT-TM06/ETRS89). Os parâmetros técnicos aplicáveis ao processamento podem ser consultados na DGT.",
+    "langpor": "A Carta do Regime de Uso do Solo (CRUS) é um produto de informação territorial oficial, de âmbito nacional, produzida pela DGT, e que tem por base o regime do uso do solo estabelecido nas plantas de ordenamento dos Planos Diretores Municipais (PDM), nas plantas de zonamento dos Planos de Urbanização (PU) e nas plantas de implantação dos Planos de Pormenor (PP), que se encontram em vigor. A CRUS visa, para efeitos estatístico e de avaliação das políticas públicas, a uniformização das diversas classes dos usos do solo ao nível do continente. Informação no sistema de referência EPSG: 3763 (PT-TM06/ETRS89). Os parâmetros técnicos aplicáveis ao processamento podem ser consultados na DGT."
+  },
+  "format": [
+    "GML",
+    "JPEG",
+    "PNG",
+    "TIFF"
+  ],
+  "OrgForDistributionObject": {
+    "default": "Direção-Geral do Território",
+    "langpor": "Direção-Geral do Território"
+  },
+  "distributorOrgForDistributionObject": {
+    "default": "Direção-Geral do Território",
+    "langpor": "Direção-Geral do Território"
+  },
+  "contactForDistribution": [
+    {
+      "organisationObject": {
+        "default": "Direção-Geral do Território",
+        "langpor": "Direção-Geral do Território"
+      },
+      "role": "distributor",
+      "email": "dgterritorio@dgterritorio.pt",
+      "website": "https://www.dgterritorio.gov.pt",
+      "logo": "",
+      "individual": "",
+      "position": "",
+      "phone": "(+351) 213 819 600",
+      "address": "Rua Artilharia Um, 107, Lisboa, 1099-052, Portugal"
+    }
+  ],
+  "linkUrl": [
+    "https://servicos.dgterritorio.pt/SDISNITWMSCRUS/WMService.aspx?service=WMS&request=getcapabilities&VERSION=1.3.0",
+    "https://servicos.dgterritorio.pt/SDISNITWFSCRUS/WFService.aspx?service=WFS&request=getcapabilities&VERSION=2.0.0"
+  ],
+  "linkUrlProtocol": [
+    "https://servicos.dgterritorio.pt/SDISNITWMSCRUS/WMService.aspx?service=WMS&request=getcapabilities&VERSION=1.3.0",
+    "https://servicos.dgterritorio.pt/SDISNITWFSCRUS/WFService.aspx?service=WFS&request=getcapabilities&VERSION=2.0.0"
+  ],
+  "link": [
+    {
+      "hash": "46ff1ed34418db25e4c0aca584973dcd",
+      "idx": 1,
+      "protocol": "",
+      "mimeType": "",
+      "urlObject": {
+        "default": "https://servicos.dgterritorio.pt/SDISNITWMSCRUS/WMService.aspx?service=WMS&request=getcapabilities&VERSION=1.3.0",
+        "langpor": "https://servicos.dgterritorio.pt/SDISNITWMSCRUS/WMService.aspx?service=WMS&request=getcapabilities&VERSION=1.3.0"
+      },
+      "descriptionObject": {
+        "default": "accessPoint",
+        "langpor": "accessPoint",
+        "link": "http://inspire.ec.europa.eu/metadata-codelist/OnLineDescriptionCode/accessPoint"
+      },
+      "function": "information",
+      "applicationProfile": "",
+      "group": 0
+    },
+    {
+      "hash": "46d0545759995cbc709bac5cc3bbedf4",
+      "idx": 2,
+      "protocol": "",
+      "mimeType": "",
+      "urlObject": {
+        "default": "https://servicos.dgterritorio.pt/SDISNITWFSCRUS/WFService.aspx?service=WFS&request=getcapabilities&VERSION=2.0.0",
+        "langpor": "https://servicos.dgterritorio.pt/SDISNITWFSCRUS/WFService.aspx?service=WFS&request=getcapabilities&VERSION=2.0.0"
+      },
+      "descriptionObject": {
+        "default": "accessPoint",
+        "langpor": "accessPoint",
+        "link": "http://inspire.ec.europa.eu/metadata-codelist/OnLineDescriptionCode/accessPoint"
+      },
+      "function": "download",
+      "applicationProfile": "",
+      "group": 0
+    }
+  ],
+  "recordGroup": "517c5023-04cc-47a4-99f7-bb32814dd62f",
+  "recordOwner": "admin admin",
+  "uuid": "517c5023-04cc-47a4-99f7-bb32814dd62f",
+  "harvesterUuid": "0e20518b-3811-438b-852a-03c80b428316",
+  "displayOrder": "0",
+  "groupPublishedId": "1",
+  "popularity": 293,
+  "userinfo": "admin|admin|admin|Administrator",
+  "groupPublished": "all",
+  "isPublishedToAll": "true",
+  "record": "record",
+  "draft": "n",
+  "changeDate": "2026-03-06T00:00:00Z",
+  "id": "14150",
+  "createDate": "2026-03-06T00:00:00Z",
+  "isPublishedToIntranet": "false",
+  "owner": "1",
+  "groupOwner": "2",
+  "logo": "/images/logos/0e20518b-3811-438b-852a-03c80b428316.png",
+  "hasxlinks": "false",
+  "featureOfRecord": "record",
+  "isPublishedToGuest": "false",
+  "extra": "null",
+  "documentStandard": "iso19139",
+  "valid": "-1",
+  "isTemplate": "n",
+  "rating": "0",
+  "isHarvested": "true",
+  "userSavedCount": "0",
+  "sourceCatalogue": "0e20518b-3811-438b-852a-03c80b428316"
+}

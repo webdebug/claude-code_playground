@@ -1,0 +1,1713 @@
+{
+  "cadastro": {
+    "retrieved_at": "2026-12-08T20:30:42+00:00",
+    "name": "Cadastro Predial (Continente) - DGT",
+    "url": "https://ogcapi.dgterritorio.gov.pt/collections/cadastro/items?f=json&nationalcadastralreference=AAA001303314",
+    "collection_title": "Cadastro Predial (Continente)",
+    "data_date": "2023-11-21T00:00:00+00:00",
+    "snig_uuid": "73282c48-7f23-435c-ba41-592a96470080",
+    "snig_url": "https://snig.dgterritorio.gov.pt/rndg/srv/por/catalog.search#/metadata/73282c48-7f23-435c-ba41-592a96470080",
+    "title": "Cadastro Predial",
+    "license_constraints": [
+      "Acesso público sem restrições",
+      "Este Conjunto de Dados Geográfico está licenciado sob os termos da licença Creative Commons Attribution 4.0 - CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). A utilização destes dados obriga à indicação da fonte nos seguintes termos – \"Carta Cadastral Digital – Sistema Nacional de Informação Cadastral – Direção-Geral do Território\""
+    ],
+    "dates": {
+      "resourceDate": [
+        {
+          "type": "creation",
+          "date": "2023-11-23T00:00:00.000Z"
+        },
+        {
+          "type": "publication",
+          "date": "2024-07-31T23:00:00.000Z"
+        },
+        {
+          "type": "revision",
+          "date": "2024-08-21T23:00:00.000Z"
+        }
+      ],
+      "publicationDateForResource": [
+        "2024-08-01"
+      ],
+      "changeDate": "2026-10-22T23:00:00Z",
+      "revisionDateForResource": [
+        "2024-08-22"
+      ],
+      "creationDateForResource": [
+        "2023-11-23"
+      ],
+      "resourceTemporalDateRange": [
+        {
+          "gte": "2023-11-23T00:00:00.000Z",
+          "lte": "2023-11-23T00:00:00.000Z"
+        },
+        {
+          "gte": "2024-07-31T23:00:00.000Z",
+          "lte": "2024-07-31T23:00:00.000Z"
+        },
+        {
+          "gte": "2024-08-21T23:00:00.000Z",
+          "lte": "2024-08-21T23:00:00.000Z"
+        }
+      ],
+      "dateStamp": "2026-10-22T23:00:00.000Z"
+    },
+    "organisation": [
+      "Direção-Geral do Território"
+    ]
+  },
+  "caop_freguesias": {
+    "retrieved_at": "2026-12-08T20:30:42+00:00",
+    "name": "CAOP2025 freguesias - DGT",
+    "url": "https://ogcapi.dgterritorio.gov.pt/collections/freguesias/items?f=json&limit=1000&bbox=-7.134058%2C40.052738%2C-7.132724%2C40.053918",
+    "snig_uuid": "198497815bf647ecaa990c34c42e932e",
+    "snig_url": "https://snig.dgterritorio.gov.pt/rndg/srv/por/catalog.search#/metadata/198497815bf647ecaa990c34c42e932e",
+    "title": "Carta Administrativa Oficial de Portugal - CAOP2025 (Continente)",
+    "license_constraints": [
+      "Acesso público sem restrições",
+      "Licença de utilização - CC-BY-4.0 (https://creativecommons.org/licenses/by/4.0/). Em qualquer utilização ou divulgação da informação, deve ser atribuída a respetiva autoria à Direção-Geral do Território (DGT), através da menção «Fonte: Direção-Geral do Território (DGT)», acompanhada da referência à licença CC BY 4.0 e da indicação de eventuais alterações efetuadas à informação."
+    ],
+    "dates": {
+      "resourceDate": [
+        {
+          "type": "publication",
+          "date": "2026-02-18T00:00:00.000Z"
+        }
+      ],
+      "publicationDateForResource": [
+        "2026-02-18"
+      ],
+      "changeDate": "2026-12-04T00:00:00Z",
+      "resourceTemporalDateRange": [
+        {
+          "gte": "2026-02-18T00:00:00.000Z",
+          "lte": "2026-02-18T00:00:00.000Z"
+        }
+      ],
+      "dateStamp": "2026-12-04T00:00:00.000Z"
+    },
+    "organisation": [
+      "Direção-Geral do Território"
+    ]
+  },
+  "caop_municipios": {
+    "retrieved_at": "2026-12-08T20:30:42+00:00",
+    "name": "CAOP2025 municipios - DGT",
+    "url": "https://ogcapi.dgterritorio.gov.pt/collections/municipios/items?f=json&limit=1000&bbox=-7.134058%2C40.052738%2C-7.132724%2C40.053918",
+    "snig_uuid": "198497815bf647ecaa990c34c42e932e",
+    "snig_url": "https://snig.dgterritorio.gov.pt/rndg/srv/por/catalog.search#/metadata/198497815bf647ecaa990c34c42e932e",
+    "title": "Carta Administrativa Oficial de Portugal - CAOP2025 (Continente)",
+    "license_constraints": [
+      "Acesso público sem restrições",
+      "Licença de utilização - CC-BY-4.0 (https://creativecommons.org/licenses/by/4.0/). Em qualquer utilização ou divulgação da informação, deve ser atribuída a respetiva autoria à Direção-Geral do Território (DGT), através da menção «Fonte: Direção-Geral do Território (DGT)», acompanhada da referência à licença CC BY 4.0 e da indicação de eventuais alterações efetuadas à informação."
+    ],
+    "dates": {
+      "resourceDate": [
+        {
+          "type": "publication",
+          "date": "2026-02-18T00:00:00.000Z"
+        }
+      ],
+      "publicationDateForResource": [
+        "2026-02-18"
+      ],
+      "changeDate": "2026-12-04T00:00:00Z",
+      "resourceTemporalDateRange": [
+        {
+          "gte": "2026-02-18T00:00:00.000Z",
+          "lte": "2026-02-18T00:00:00.000Z"
+        }
+      ],
+      "dateStamp": "2026-12-04T00:00:00.000Z"
+    },
+    "organisation": [
+      "Direção-Geral do Território"
+    ]
+  },
+  "ogc_crus": {
+    "retrieved_at": "2026-12-08T20:30:42+00:00",
+    "name": "CRUS Portugal Continental - DGT OGC API",
+    "url": "https://ogcapi.dgterritorio.gov.pt/collections/crus/items?f=json&limit=1000&bbox=-7.137560%2C40.050045%2C-7.129227%2C40.056611",
+    "collection": "crus",
+    "temporal_extent": {
+      "interval": [
+        [
+          null,
+          null
+        ]
+      ]
+    },
+    "snig_uuid": "517c5023-04cc-47a4-99f7-bb32814dd62f",
+    "snig_url": "https://snig.dgterritorio.gov.pt/rndg/srv/por/catalog.search#/metadata/517c5023-04cc-47a4-99f7-bb32814dd62f",
+    "title": "Carta do Regime de Uso do Solo - Portugal Continental",
+    "license_constraints": [
+      "Acesso público sem restrições",
+      "A informação disponibilizada no SNIT destina-se à consulta e visualização, sendo interdita a sua comercialização. A informação obtida através do SNIT, nomeadamente utilizando a funcionalidade de impressão, não se destina a ser utilizada para a instrução de procedimentos administrativos, salvo autorização expressa por parte da entidade pública responsável pelo procedimento. A sua incorporação em documentos publicados implica sempre a indicação dos diplomas legais e regulamentares que lhe estão associados. A presente informação geográfica é disponibilizada em regime de dados abertos, ao abrigo da licença Creative Commons Attribution 4.0 International (CC BY 4.0). Nos termos desta licença, a utilização da informação é permitida, incluindo a sua reprodução, adaptação e reutilização, para os fins entendidos, desde que seja assegurada a devida atribuição da fonte, com referência clara à entidade disponibilizadora dos dados e à licença aplicável. Contacte a DGT para obter mais informações (https://www.dgterritorio.gov.pt)."
+    ],
+    "dates": {
+      "resourceDate": [
+        {
+          "type": "publication",
+          "date": "2008-04-17T23:00:00.000Z"
+        }
+      ],
+      "publicationDateForResource": [
+        "2008-04-18"
+      ],
+      "changeDate": "2026-03-06T00:00:00Z",
+      "resourceTemporalDateRange": [
+        {
+          "gte": "2008-04-17T23:00:00.000Z",
+          "lte": "2008-04-17T23:00:00.000Z"
+        }
+      ],
+      "dateStamp": "2026-03-06T00:00:00.000Z"
+    },
+    "organisation": [
+      "Direção-Geral do Território"
+    ]
+  },
+  "ogc_srup_ran": {
+    "retrieved_at": "2026-12-08T20:30:42+00:00",
+    "name": "SRUP - Reserva Agrícola Nacional - DGT OGC API",
+    "url": "https://ogcapi.dgterritorio.gov.pt/collections/srup_ran/items?f=json&limit=1000&bbox=-7.137560%2C40.050045%2C-7.129227%2C40.056611",
+    "collection": "srup_ran",
+    "temporal_extent": {
+      "interval": [
+        [
+          null,
+          null
+        ]
+      ]
+    },
+    "snig_uuid": "528a3b46-555a-4472-85d3-d06c18c34be5",
+    "snig_url": "https://snig.dgterritorio.gov.pt/rndg/srv/por/catalog.search#/metadata/528a3b46-555a-4472-85d3-d06c18c34be5",
+    "title": "SRUP - Reserva Agrícola Nacional",
+    "license_constraints": [
+      "A informação disponibilizada no SNIT destina-se à consulta e visualização, sendo interdita a sua comercialização. A informação obtida através do SNIT, nomeadamente utilizando a funcionalidade de impressão, não se destina a ser utilizada para a instrução de procedimentos administrativos, salvo autorização expressa por parte da entidade pública responsável pelo procedimento. A sua incorporação em documentos publicados implica sempre a indicação dos diplomas legais e regulamentares que lhe estão associados. A presente informação geográfica é disponibilizada em regime de dados abertos, ao abrigo da licença Creative Commons Attribution 4.0 International (CC BY 4.0). Nos termos desta licença, a utilização da informação é permitida, incluindo a sua reprodução, adaptação e reutilização, para os fins entendidos, desde que seja assegurada a devida atribuição da fonte, com referência clara à entidade disponibilizadora dos dados e à licença aplicável. Contacte a DGT para obter mais informações (https://www.dgterritorio.gov.pt).",
+      "Sem restrições"
+    ],
+    "dates": {
+      "resourceDate": [
+        {
+          "type": "creation",
+          "date": "2021-01-04T00:00:00.000Z"
+        }
+      ],
+      "changeDate": "2026-03-06T00:00:00Z",
+      "creationDateForResource": [
+        "2021-01-04"
+      ],
+      "resourceTemporalDateRange": [
+        {
+          "gte": "2021-01-04T00:00:00.000Z",
+          "lte": "2021-01-04T00:00:00.000Z"
+        }
+      ],
+      "dateStamp": "2026-03-06T00:00:00.000Z"
+    },
+    "organisation": [
+      "Direção-Geral do Território"
+    ]
+  },
+  "ogc_srup_ren_areal": {
+    "retrieved_at": "2026-12-08T20:30:42+00:00",
+    "name": "SRUP - Reserva Ecológica Nacional - Áreas - DGT OGC API",
+    "url": "https://ogcapi.dgterritorio.gov.pt/collections/srup_ren_areal/items?f=json&limit=1000&bbox=-7.137560%2C40.050045%2C-7.129227%2C40.056611",
+    "collection": "srup_ren_areal",
+    "temporal_extent": {
+      "interval": [
+        [
+          null,
+          null
+        ]
+      ]
+    },
+    "snig_uuid": "ad95b02a-fbd2-4b8e-89b6-f699a9ff3c0d",
+    "snig_url": "https://snig.dgterritorio.gov.pt/rndg/srv/por/catalog.search#/metadata/ad95b02a-fbd2-4b8e-89b6-f699a9ff3c0d",
+    "title": "SRUP - Reserva Ecológica Nacional",
+    "license_constraints": [
+      "A informação disponibilizada no SNIT destina-se à consulta e visualização, sendo interdita a sua comercialização. A informação obtida através do SNIT, nomeadamente utilizando a funcionalidade de impressão, não se destina a ser utilizada para a instrução de procedimentos administrativos, salvo autorização expressa por parte da entidade pública responsável pelo procedimento. A sua incorporação em documentos publicados implica sempre a indicação dos diplomas legais e regulamentares que lhe estão associados. A presente informação geográfica é disponibilizada em regime de dados abertos, ao abrigo da licença Creative Commons Attribution 4.0 International (CC BY 4.0). Nos termos desta licença, a utilização da informação é permitida, incluindo a sua reprodução, adaptação e reutilização, para os fins entendidos, desde que seja assegurada a devida atribuição da fonte, com referência clara à entidade disponibilizadora dos dados e à licença aplicável. Contacte a DGT para obter mais informações (https://www.dgterritorio.gov.pt).",
+      "Sem restrições"
+    ],
+    "dates": {
+      "resourceDate": [
+        {
+          "type": "creation",
+          "date": "2021-01-04T00:00:00.000Z"
+        }
+      ],
+      "changeDate": "2026-06-21T23:00:00Z",
+      "creationDateForResource": [
+        "2021-01-04"
+      ],
+      "resourceTemporalDateRange": [
+        {
+          "gte": "2021-01-04T00:00:00.000Z",
+          "lte": "2021-01-04T00:00:00.000Z"
+        }
+      ],
+      "dateStamp": "2026-06-21T23:00:00.000Z"
+    },
+    "organisation": [
+      "Direção-Geral do Território"
+    ]
+  },
+  "ogc_srup_ren_linear": {
+    "retrieved_at": "2026-12-08T20:30:42+00:00",
+    "name": "SRUP - Reserva Ecológica Nacional - Linhas - DGT OGC API",
+    "url": "https://ogcapi.dgterritorio.gov.pt/collections/srup_ren_linear/items?f=json&limit=1000&bbox=-7.137560%2C40.050045%2C-7.129227%2C40.056611",
+    "collection": "srup_ren_linear",
+    "temporal_extent": {
+      "interval": [
+        [
+          null,
+          null
+        ]
+      ]
+    },
+    "snig_uuid": "ad95b02a-fbd2-4b8e-89b6-f699a9ff3c0d",
+    "snig_url": "https://snig.dgterritorio.gov.pt/rndg/srv/por/catalog.search#/metadata/ad95b02a-fbd2-4b8e-89b6-f699a9ff3c0d",
+    "title": "SRUP - Reserva Ecológica Nacional",
+    "license_constraints": [
+      "A informação disponibilizada no SNIT destina-se à consulta e visualização, sendo interdita a sua comercialização. A informação obtida através do SNIT, nomeadamente utilizando a funcionalidade de impressão, não se destina a ser utilizada para a instrução de procedimentos administrativos, salvo autorização expressa por parte da entidade pública responsável pelo procedimento. A sua incorporação em documentos publicados implica sempre a indicação dos diplomas legais e regulamentares que lhe estão associados. A presente informação geográfica é disponibilizada em regime de dados abertos, ao abrigo da licença Creative Commons Attribution 4.0 International (CC BY 4.0). Nos termos desta licença, a utilização da informação é permitida, incluindo a sua reprodução, adaptação e reutilização, para os fins entendidos, desde que seja assegurada a devida atribuição da fonte, com referência clara à entidade disponibilizadora dos dados e à licença aplicável. Contacte a DGT para obter mais informações (https://www.dgterritorio.gov.pt).",
+      "Sem restrições"
+    ],
+    "dates": {
+      "resourceDate": [
+        {
+          "type": "creation",
+          "date": "2021-01-04T00:00:00.000Z"
+        }
+      ],
+      "changeDate": "2026-06-21T23:00:00Z",
+      "creationDateForResource": [
+        "2021-01-04"
+      ],
+      "resourceTemporalDateRange": [
+        {
+          "gte": "2021-01-04T00:00:00.000Z",
+          "lte": "2021-01-04T00:00:00.000Z"
+        }
+      ],
+      "dateStamp": "2026-06-21T23:00:00.000Z"
+    },
+    "organisation": [
+      "Direção-Geral do Território"
+    ]
+  },
+  "ogc_cos2025v1": {
+    "retrieved_at": "2026-12-08T20:30:42+00:00",
+    "name": "COS2025v1-S2 - DGT OGC API",
+    "url": "https://ogcapi.dgterritorio.gov.pt/collections/cos2025v1/items?f=json&limit=1000&bbox=-7.137560%2C40.050045%2C-7.129227%2C40.056611",
+    "collection": "cos2025v1",
+    "temporal_extent": {
+      "interval": [
+        [
+          "2000-10-30T18:24:39+00:00",
+          "2007-10-30T08:57:29+00:00"
+        ]
+      ]
+    },
+    "snig_uuid": "e7d91649-71dd-4a3a-ae38-e680fc54be88",
+    "snig_url": "https://snig.dgterritorio.gov.pt/rndg/srv/por/catalog.search#/metadata/e7d91649-71dd-4a3a-ae38-e680fc54be88",
+    "note": "SNIG-Record nicht gefunden"
+  },
+  "ogc_cos2023v1": {
+    "retrieved_at": "2026-12-08T20:30:42+00:00",
+    "name": "COS2023v1-S2 - DGT OGC API",
+    "url": "https://ogcapi.dgterritorio.gov.pt/collections/cos2023v1/items?f=json&limit=1000&bbox=-7.137560%2C40.050045%2C-7.129227%2C40.056611",
+    "collection": "cos2023v1",
+    "temporal_extent": {
+      "interval": [
+        [
+          "2000-10-30T18:24:39+00:00",
+          "2007-10-30T08:57:29+00:00"
+        ]
+      ]
+    },
+    "snig_uuid": "9a9c5548-eb27-48a2-b850-09d3c9069b2d",
+    "snig_url": "https://snig.dgterritorio.gov.pt/rndg/srv/por/catalog.search#/metadata/9a9c5548-eb27-48a2-b850-09d3c9069b2d",
+    "title": "Carta de Uso e Ocupação do Solo (COS) - Série 2 - (2018v3 - 2023v1)",
+    "license_constraints": [
+      "Acesso público sem restrições",
+      "Licença de utilização - CC-BY-4.0 (https://creativecommons.org/licenses/by/4.0/). Em qualquer utilização ou divulgação da informação, deve ser atribuída a respetiva autoria à Direção-Geral do Território (DGT), através da menção «Fonte: Direção-Geral do Território (DGT)», acompanhada da referência à licença CC BY 4.0 e da indicação de eventuais alterações efetuadas à informação."
+    ],
+    "dates": {
+      "resourceDate": [
+        {
+          "type": "publication",
+          "date": "2025-07-29T23:00:00.000Z"
+        }
+      ],
+      "publicationDateForResource": [
+        "2025-07-30"
+      ],
+      "changeDate": "2026-12-04T00:00:00Z",
+      "resourceTemporalDateRange": [
+        {
+          "gte": "2025-07-29T23:00:00.000Z",
+          "lte": "2025-07-29T23:00:00.000Z"
+        }
+      ],
+      "dateStamp": "2026-12-04T00:00:00.000Z"
+    },
+    "organisation": [
+      "Direção-Geral do Território"
+    ]
+  },
+  "ogc_srup_perigosidade_inc_rural": {
+    "retrieved_at": "2026-12-08T20:30:42+00:00",
+    "name": "SRUP - Carta de Perigosidade de Incêndio Rural - DGT OGC API",
+    "url": "https://ogcapi.dgterritorio.gov.pt/collections/srup_perigosidade_inc_rural/items?f=json&limit=1000&bbox=-7.137560%2C40.050045%2C-7.129227%2C40.056611",
+    "collection": "srup_perigosidade_inc_rural",
+    "temporal_extent": {
+      "interval": [
+        [
+          null,
+          null
+        ]
+      ]
+    },
+    "snig_uuid": "97ff884a-b0a8-41a7-865f-129b88110988",
+    "snig_url": "https://snig.dgterritorio.gov.pt/rndg/srv/por/catalog.search#/metadata/97ff884a-b0a8-41a7-865f-129b88110988",
+    "title": "SRUP - Carta de Perigosidade de Incêndio Rural",
+    "license_constraints": [
+      "A informação disponibilizada no SNIT destina-se à consulta e visualização, sendo interdita a sua comercialização. A informação obtida através do SNIT, nomeadamente utilizando a funcionalidade de impressão, não se destina a ser utilizada para a instrução de procedimentos administrativos, salvo autorização expressa por parte da entidade pública responsável pelo procedimento. A sua incorporação em documentos publicados implica sempre a indicação dos diplomas legais e regulamentares que lhe estão associados. A presente informação geográfica é disponibilizada em regime de dados abertos, ao abrigo da licença Creative Commons Attribution 4.0 International (CC BY 4.0). Nos termos desta licença, a utilização da informação é permitida, incluindo a sua reprodução, adaptação e reutilização, para os fins entendidos, desde que seja assegurada a devida atribuição da fonte, com referência clara à entidade disponibilizadora dos dados e à licença aplicável. Contacte a DGT para obter mais informações (https://www.dgterritorio.gov.pt).",
+      "Sem restrições"
+    ],
+    "dates": {
+      "resourceDate": [
+        {
+          "type": "publication",
+          "date": "2022-03-27T23:00:00.000Z"
+        }
+      ],
+      "publicationDateForResource": [
+        "2022-03-28"
+      ],
+      "changeDate": "2026-03-06T00:00:00Z",
+      "resourceTemporalDateRange": [
+        {
+          "gte": "2022-03-27T23:00:00.000Z",
+          "lte": "2022-03-27T23:00:00.000Z"
+        }
+      ],
+      "dateStamp": "2026-03-06T00:00:00.000Z"
+    },
+    "organisation": [
+      "Instituto da Conservação da Natureza e das Florestas, I.P."
+    ]
+  },
+  "ogc_sgifr_areas": {
+    "retrieved_at": "2026-12-08T20:30:42+00:00",
+    "name": "SRUP - Sistemas de Gestão Integrada de Fogos Rurais - Áreas - DGT OGC API",
+    "url": "https://ogcapi.dgterritorio.gov.pt/collections/sgifr_areas/items?f=json&limit=1000&bbox=-7.145762%2C40.043743%2C-7.121039%2C40.062913",
+    "collection": "sgifr_areas",
+    "temporal_extent": {
+      "interval": [
+        [
+          null,
+          null
+        ]
+      ]
+    }
+  },
+  "ogc_sgifr_linhas": {
+    "retrieved_at": "2026-12-08T20:30:42+00:00",
+    "name": "SRUP - Sistemas de Gestão Integrada de Fogos Rurais - Linhas - DGT OGC API",
+    "url": "https://ogcapi.dgterritorio.gov.pt/collections/sgifr_linhas/items?f=json&limit=1000&bbox=-7.145762%2C40.043743%2C-7.121039%2C40.062913",
+    "collection": "sgifr_linhas",
+    "temporal_extent": {
+      "interval": [
+        [
+          null,
+          null
+        ]
+      ]
+    }
+  },
+  "ogc_sgifr_pontos": {
+    "retrieved_at": "2026-12-08T20:30:42+00:00",
+    "name": "SRUP - Sistemas de Gestão Integrada de Fogos Rurais - Pontos - DGT OGC API",
+    "url": "https://ogcapi.dgterritorio.gov.pt/collections/sgifr_pontos/items?f=json&limit=1000&bbox=-7.145762%2C40.043743%2C-7.121039%2C40.062913",
+    "collection": "sgifr_pontos",
+    "temporal_extent": {
+      "interval": [
+        [
+          null,
+          null
+        ]
+      ]
+    }
+  },
+  "ogc_srup_zpe": {
+    "retrieved_at": "2026-12-08T20:30:42+00:00",
+    "name": "SRUP - Rede Natura 2000 - Zonas de Proteção Especial - Áreas - DGT OGC API",
+    "url": "https://ogcapi.dgterritorio.gov.pt/collections/srup_zpe/items?f=json&limit=1000&bbox=-7.192626%2C40.007720%2C-7.074252%2C40.098932",
+    "collection": "srup_zpe",
+    "temporal_extent": {
+      "interval": [
+        [
+          null,
+          null
+        ]
+      ]
+    },
+    "snig_uuid": "a56f0425-3967-4c59-bdde-95a79958ab73",
+    "snig_url": "https://snig.dgterritorio.gov.pt/rndg/srv/por/catalog.search#/metadata/a56f0425-3967-4c59-bdde-95a79958ab73",
+    "title": "SRUP - Rede Natura 2000 - Zonas de Proteção Especial",
+    "license_constraints": [
+      "A informação disponibilizada no SNIT destina-se à consulta e visualização, sendo interdita a sua comercialização. A informação obtida através do SNIT, nomeadamente utilizando a funcionalidade de impressão, não se destina a ser utilizada para a instrução de procedimentos administrativos, salvo autorização expressa por parte da entidade pública responsável pelo procedimento. A sua incorporação em documentos publicados implica sempre a indicação dos diplomas legais e regulamentares que lhe estão associados. A presente informação geográfica é disponibilizada em regime de dados abertos, ao abrigo da licença Creative Commons Attribution 4.0 International (CC BY 4.0). Nos termos desta licença, a utilização da informação é permitida, incluindo a sua reprodução, adaptação e reutilização, para os fins entendidos, desde que seja assegurada a devida atribuição da fonte, com referência clara à entidade disponibilizadora dos dados e à licença aplicável. Contacte a DGT para obter mais informações (https://www.dgterritorio.gov.pt).",
+      "Sem restrições"
+    ],
+    "dates": {
+      "resourceDate": [
+        {
+          "type": "creation",
+          "date": "2021-06-24T23:00:00.000Z"
+        }
+      ],
+      "changeDate": "2026-03-06T00:00:00Z",
+      "creationDateForResource": [
+        "2021-06-25"
+      ],
+      "resourceTemporalDateRange": [
+        {
+          "gte": "2021-06-24T23:00:00.000Z",
+          "lte": "2021-06-24T23:00:00.000Z"
+        }
+      ],
+      "dateStamp": "2026-03-06T00:00:00.000Z"
+    },
+    "organisation": [
+      "Direção-Geral do Território"
+    ]
+  },
+  "ogc_srup_zec": {
+    "retrieved_at": "2026-12-08T20:30:42+00:00",
+    "name": "SRUP - Rede Natura 2000 - Zonas Especiais de Conservação - DGT OGC API",
+    "url": "https://ogcapi.dgterritorio.gov.pt/collections/srup_zec/items?f=json&limit=1000&bbox=-7.192626%2C40.007720%2C-7.074252%2C40.098932",
+    "collection": "srup_zec",
+    "temporal_extent": {
+      "interval": [
+        [
+          null,
+          null
+        ]
+      ]
+    },
+    "snig_uuid": "0c23461e-3a64-4651-b4e7-7c013e3728d4",
+    "snig_url": "https://snig.dgterritorio.gov.pt/rndg/srv/por/catalog.search#/metadata/0c23461e-3a64-4651-b4e7-7c013e3728d4",
+    "title": "SRUP - Rede Natura 2000 - Zonas Especiais de Conservação",
+    "license_constraints": [
+      "A informação disponibilizada no SNIT destina-se à consulta e visualização, sendo interdita a sua comercialização. A informação obtida através do SNIT, nomeadamente utilizando a funcionalidade de impressão, não se destina a ser utilizada para a instrução de procedimentos administrativos, salvo autorização expressa por parte da entidade pública responsável pelo procedimento. A sua incorporação em documentos publicados implica sempre a indicação dos diplomas legais e regulamentares que lhe estão associados. A presente informação geográfica é disponibilizada em regime de dados abertos, ao abrigo da licença Creative Commons Attribution 4.0 International (CC BY 4.0). Nos termos desta licença, a utilização da informação é permitida, incluindo a sua reprodução, adaptação e reutilização, para os fins entendidos, desde que seja assegurada a devida atribuição da fonte, com referência clara à entidade disponibilizadora dos dados e à licença aplicável. Contacte a DGT para obter mais informações (https://www.dgterritorio.gov.pt).",
+      "Sem restrições"
+    ],
+    "dates": {
+      "resourceDate": [
+        {
+          "type": "creation",
+          "date": "2021-06-24T23:00:00.000Z"
+        }
+      ],
+      "changeDate": "2026-03-06T00:00:00Z",
+      "creationDateForResource": [
+        "2021-06-25"
+      ],
+      "resourceTemporalDateRange": [
+        {
+          "gte": "2021-06-24T23:00:00.000Z",
+          "lte": "2021-06-24T23:00:00.000Z"
+        }
+      ],
+      "dateStamp": "2026-03-06T00:00:00.000Z"
+    },
+    "organisation": [
+      "Direção-Geral do Território"
+    ]
+  },
+  "ogc_srup_areas_protegidas": {
+    "retrieved_at": "2026-12-08T20:30:42+00:00",
+    "name": "SRUP - Áreas Protegidas - DGT OGC API",
+    "url": "https://ogcapi.dgterritorio.gov.pt/collections/srup_areas_protegidas/items?f=json&limit=1000&bbox=-7.192626%2C40.007720%2C-7.074252%2C40.098932",
+    "collection": "srup_areas_protegidas",
+    "temporal_extent": {
+      "interval": [
+        [
+          null,
+          null
+        ]
+      ]
+    },
+    "snig_uuid": "f656b20e-c253-4c4e-879f-d64d29a2a0f1",
+    "snig_url": "https://snig.dgterritorio.gov.pt/rndg/srv/por/catalog.search#/metadata/f656b20e-c253-4c4e-879f-d64d29a2a0f1",
+    "title": "SRUP - Áreas Protegidas",
+    "license_constraints": [
+      "A informação disponibilizada no SNIT destina-se à consulta e visualização, sendo interdita a sua comercialização. A informação obtida através do SNIT, nomeadamente utilizando a funcionalidade de impressão, não se destina a ser utilizada para a instrução de procedimentos administrativos, salvo autorização expressa por parte da entidade pública responsável pelo procedimento. A sua incorporação em documentos publicados implica sempre a indicação dos diplomas legais e regulamentares que lhe estão associados. A presente informação geográfica é disponibilizada em regime de dados abertos, ao abrigo da licença Creative Commons Attribution 4.0 International (CC BY 4.0). Nos termos desta licença, a utilização da informação é permitida, incluindo a sua reprodução, adaptação e reutilização, para os fins entendidos, desde que seja assegurada a devida atribuição da fonte, com referência clara à entidade disponibilizadora dos dados e à licença aplicável. Contacte a DGT para obter mais informações (https://www.dgterritorio.gov.pt).",
+      "Sem restrições"
+    ],
+    "dates": {
+      "resourceDate": [
+        {
+          "type": "creation",
+          "date": "2021-05-03T23:00:00.000Z"
+        }
+      ],
+      "changeDate": "2026-03-06T00:00:00Z",
+      "creationDateForResource": [
+        "2021-05-04"
+      ],
+      "resourceTemporalDateRange": [
+        {
+          "gte": "2021-05-03T23:00:00.000Z",
+          "lte": "2021-05-03T23:00:00.000Z"
+        }
+      ],
+      "dateStamp": "2026-03-06T00:00:00.000Z"
+    },
+    "organisation": [
+      "Direção-Geral do Território"
+    ]
+  },
+  "ogc_srup_arvores_areal": {
+    "retrieved_at": "2026-12-08T20:30:42+00:00",
+    "name": "SRUP - Árvores de Interesse Público - Áreas - DGT OGC API",
+    "url": "https://ogcapi.dgterritorio.gov.pt/collections/srup_arvores_areal/items?f=json&limit=1000&bbox=-7.145762%2C40.043743%2C-7.121039%2C40.062913",
+    "collection": "srup_arvores_areal",
+    "temporal_extent": {
+      "interval": [
+        [
+          null,
+          null
+        ]
+      ]
+    },
+    "snig_uuid": "5f1fd08d-e404-4fa2-a4db-54632e57da31",
+    "snig_url": "https://snig.dgterritorio.gov.pt/rndg/srv/por/catalog.search#/metadata/5f1fd08d-e404-4fa2-a4db-54632e57da31",
+    "title": "SRUP - Árvores de Interesse Público",
+    "license_constraints": [
+      "A informação disponibilizada no SNIT destina-se à consulta e visualização, sendo interdita a sua comercialização. A informação obtida através do SNIT, nomeadamente utilizando a funcionalidade de impressão, não se destina a ser utilizada para a instrução de procedimentos administrativos, salvo autorização expressa por parte da entidade pública responsável pelo procedimento. A sua incorporação em documentos publicados implica sempre a indicação dos diplomas legais e regulamentares que lhe estão associados. A presente informação geográfica é disponibilizada em regime de dados abertos, ao abrigo da licença Creative Commons Attribution 4.0 International (CC BY 4.0). Nos termos desta licença, a utilização da informação é permitida, incluindo a sua reprodução, adaptação e reutilização, para os fins entendidos, desde que seja assegurada a devida atribuição da fonte, com referência clara à entidade disponibilizadora dos dados e à licença aplicável. Contacte a DGT para obter mais informações (https://www.dgterritorio.gov.pt).",
+      "Sem restrições"
+    ],
+    "dates": {
+      "resourceDate": [
+        {
+          "type": "creation",
+          "date": "2021-06-24T23:00:00.000Z"
+        }
+      ],
+      "changeDate": "2026-03-06T00:00:00Z",
+      "creationDateForResource": [
+        "2021-06-25"
+      ],
+      "resourceTemporalDateRange": [
+        {
+          "gte": "2021-06-24T23:00:00.000Z",
+          "lte": "2021-06-24T23:00:00.000Z"
+        }
+      ],
+      "dateStamp": "2026-03-06T00:00:00.000Z"
+    },
+    "organisation": [
+      "Direção-Geral do Território"
+    ]
+  },
+  "ogc_srup_arvores_point": {
+    "retrieved_at": "2026-12-08T20:30:42+00:00",
+    "name": "SRUP - Árvores de Interesse Público - Pontos - DGT OGC API",
+    "url": "https://ogcapi.dgterritorio.gov.pt/collections/srup_arvores_point/items?f=json&limit=1000&bbox=-7.145762%2C40.043743%2C-7.121039%2C40.062913",
+    "collection": "srup_arvores_point",
+    "temporal_extent": {
+      "interval": [
+        [
+          null,
+          null
+        ]
+      ]
+    },
+    "snig_uuid": "5f1fd08d-e404-4fa2-a4db-54632e57da31",
+    "snig_url": "https://snig.dgterritorio.gov.pt/rndg/srv/por/catalog.search#/metadata/5f1fd08d-e404-4fa2-a4db-54632e57da31",
+    "title": "SRUP - Árvores de Interesse Público",
+    "license_constraints": [
+      "A informação disponibilizada no SNIT destina-se à consulta e visualização, sendo interdita a sua comercialização. A informação obtida através do SNIT, nomeadamente utilizando a funcionalidade de impressão, não se destina a ser utilizada para a instrução de procedimentos administrativos, salvo autorização expressa por parte da entidade pública responsável pelo procedimento. A sua incorporação em documentos publicados implica sempre a indicação dos diplomas legais e regulamentares que lhe estão associados. A presente informação geográfica é disponibilizada em regime de dados abertos, ao abrigo da licença Creative Commons Attribution 4.0 International (CC BY 4.0). Nos termos desta licença, a utilização da informação é permitida, incluindo a sua reprodução, adaptação e reutilização, para os fins entendidos, desde que seja assegurada a devida atribuição da fonte, com referência clara à entidade disponibilizadora dos dados e à licença aplicável. Contacte a DGT para obter mais informações (https://www.dgterritorio.gov.pt).",
+      "Sem restrições"
+    ],
+    "dates": {
+      "resourceDate": [
+        {
+          "type": "creation",
+          "date": "2021-06-24T23:00:00.000Z"
+        }
+      ],
+      "changeDate": "2026-03-06T00:00:00Z",
+      "creationDateForResource": [
+        "2021-06-25"
+      ],
+      "resourceTemporalDateRange": [
+        {
+          "gte": "2021-06-24T23:00:00.000Z",
+          "lte": "2021-06-24T23:00:00.000Z"
+        }
+      ],
+      "dateStamp": "2026-03-06T00:00:00.000Z"
+    },
+    "organisation": [
+      "Direção-Geral do Território"
+    ]
+  },
+  "ogc_srup_albufeiras": {
+    "retrieved_at": "2026-12-08T20:30:42+00:00",
+    "name": "SRUP - Albufeiras de águas públicas classificadas - DGT OGC API",
+    "url": "https://ogcapi.dgterritorio.gov.pt/collections/srup_albufeiras/items?f=json&limit=1000&bbox=-7.169194%2C40.025731%2C-7.097645%2C40.080923",
+    "collection": "srup_albufeiras",
+    "temporal_extent": {
+      "interval": [
+        [
+          null,
+          null
+        ]
+      ]
+    },
+    "snig_uuid": "e62e0267-b32b-43bb-b953-7731f9a886f4",
+    "snig_url": "https://snig.dgterritorio.gov.pt/rndg/srv/por/catalog.search#/metadata/e62e0267-b32b-43bb-b953-7731f9a886f4",
+    "title": "SRUP - Albufeiras de Águas Públicas Classificadas",
+    "license_constraints": [
+      "A informação disponibilizada no SNIT destina-se à consulta e visualização, sendo interdita a sua comercialização. A informação obtida através do SNIT, nomeadamente utilizando a funcionalidade de impressão, não se destina a ser utilizada para a instrução de procedimentos administrativos, salvo autorização expressa por parte da entidade pública responsável pelo procedimento. A sua incorporação em documentos publicados implica sempre a indicação dos diplomas legais e regulamentares que lhe estão associados. A presente informação geográfica é disponibilizada em regime de dados abertos, ao abrigo da licença Creative Commons Attribution 4.0 International (CC BY 4.0). Nos termos desta licença, a utilização da informação é permitida, incluindo a sua reprodução, adaptação e reutilização, para os fins entendidos, desde que seja assegurada a devida atribuição da fonte, com referência clara à entidade disponibilizadora dos dados e à licença aplicável. Contacte a DGT para obter mais informações (https://www.dgterritorio.gov.pt).",
+      "Sem restrições"
+    ],
+    "dates": {
+      "resourceDate": [
+        {
+          "type": "creation",
+          "date": "2021-05-03T23:00:00.000Z"
+        }
+      ],
+      "changeDate": "2026-03-06T00:00:00Z",
+      "creationDateForResource": [
+        "2021-05-04"
+      ],
+      "resourceTemporalDateRange": [
+        {
+          "gte": "2021-05-03T23:00:00.000Z",
+          "lte": "2021-05-03T23:00:00.000Z"
+        }
+      ],
+      "dateStamp": "2026-03-06T00:00:00.000Z"
+    },
+    "organisation": [
+      "Direção-Geral do Território"
+    ]
+  },
+  "ogc_srup_aquiferos": {
+    "retrieved_at": "2026-12-08T20:30:42+00:00",
+    "name": "SRUP - Captação de águas subterrâneas para abastecimento público - DGT OGC API",
+    "url": "https://ogcapi.dgterritorio.gov.pt/collections/srup_aquiferos/items?f=json&limit=1000&bbox=-7.169194%2C40.025731%2C-7.097645%2C40.080923",
+    "collection": "srup_aquiferos",
+    "temporal_extent": {
+      "interval": [
+        [
+          null,
+          null
+        ]
+      ]
+    },
+    "snig_uuid": "bcf660bf-9832-4134-a475-700974dcdd5e",
+    "snig_url": "https://snig.dgterritorio.gov.pt/rndg/srv/por/catalog.search#/metadata/bcf660bf-9832-4134-a475-700974dcdd5e",
+    "title": "SRUP - Captações de Águas Subterrâneas para Abastecimento Público",
+    "license_constraints": [
+      "A informação disponibilizada no SNIT destina-se à consulta e visualização, sendo interdita a sua comercialização. A informação obtida através do SNIT, nomeadamente utilizando a funcionalidade de impressão, não se destina a ser utilizada para a instrução de procedimentos administrativos, salvo autorização expressa por parte da entidade pública responsável pelo procedimento. A sua incorporação em documentos publicados implica sempre a indicação dos diplomas legais e regulamentares que lhe estão associados. A presente informação geográfica é disponibilizada em regime de dados abertos, ao abrigo da licença Creative Commons Attribution 4.0 International (CC BY 4.0). Nos termos desta licença, a utilização da informação é permitida, incluindo a sua reprodução, adaptação e reutilização, para os fins entendidos, desde que seja assegurada a devida atribuição da fonte, com referência clara à entidade disponibilizadora dos dados e à licença aplicável. Contacte a DGT para obter mais informações (https://www.dgterritorio.gov.pt).",
+      "Sem restrições"
+    ],
+    "dates": {
+      "resourceDate": [
+        {
+          "type": "creation",
+          "date": "2021-06-03T23:00:00.000Z"
+        }
+      ],
+      "changeDate": "2026-03-06T00:00:00Z",
+      "creationDateForResource": [
+        "2021-06-04"
+      ],
+      "resourceTemporalDateRange": [
+        {
+          "gte": "2021-06-03T23:00:00.000Z",
+          "lte": "2021-06-03T23:00:00.000Z"
+        }
+      ],
+      "dateStamp": "2026-03-06T00:00:00.000Z"
+    },
+    "organisation": [
+      "Direção-Geral do Território"
+    ]
+  },
+  "ogc_srup_defesa_militar": {
+    "retrieved_at": "2026-12-08T20:30:42+00:00",
+    "name": "SRUP - Defesa Nacional - Defesa Militar - DGT OGC API",
+    "url": "https://ogcapi.dgterritorio.gov.pt/collections/srup_defesa_militar/items?f=json&limit=1000&bbox=-7.169194%2C40.025731%2C-7.097645%2C40.080923",
+    "collection": "srup_defesa_militar",
+    "temporal_extent": {
+      "interval": [
+        [
+          null,
+          null
+        ]
+      ]
+    },
+    "snig_uuid": "c8ab6171-c1e7-4133-ae65-82f18835fdde",
+    "snig_url": "https://snig.dgterritorio.gov.pt/rndg/srv/por/catalog.search#/metadata/c8ab6171-c1e7-4133-ae65-82f18835fdde",
+    "title": "SRUP - Defesa Nacional",
+    "license_constraints": [
+      "A informação disponibilizada no SNIT destina-se à consulta e visualização, sendo interdita a sua comercialização. A informação obtida através do SNIT, nomeadamente utilizando a funcionalidade de impressão, não se destina a ser utilizada para a instrução de procedimentos administrativos, salvo autorização expressa por parte da entidade pública responsável pelo procedimento. A sua incorporação em documentos publicados implica sempre a indicação dos diplomas legais e regulamentares que lhe estão associados. A presente informação geográfica é disponibilizada em regime de dados abertos, ao abrigo da licença Creative Commons Attribution 4.0 International (CC BY 4.0). Nos termos desta licença, a utilização da informação é permitida, incluindo a sua reprodução, adaptação e reutilização, para os fins entendidos, desde que seja assegurada a devida atribuição da fonte, com referência clara à entidade disponibilizadora dos dados e à licença aplicável. Contacte a DGT para obter mais informações (https://www.dgterritorio.gov.pt).",
+      "Sem restrições"
+    ],
+    "dates": {
+      "resourceDate": [
+        {
+          "type": "creation",
+          "date": "2022-01-19T00:00:00.000Z"
+        }
+      ],
+      "changeDate": "2026-03-06T00:00:00Z",
+      "creationDateForResource": [
+        "2022-01-19"
+      ],
+      "resourceTemporalDateRange": [
+        {
+          "gte": "2022-01-19T00:00:00.000Z",
+          "lte": "2022-01-19T00:00:00.000Z"
+        }
+      ],
+      "dateStamp": "2026-03-06T00:00:00.000Z"
+    },
+    "organisation": [
+      "Direção-Geral do Território"
+    ]
+  },
+  "ogc_srup_defesa_militar_zonas": {
+    "retrieved_at": "2026-12-08T20:30:42+00:00",
+    "name": "SRUP - Defesa Nacional - Defesa Militar Zonas - DGT OGC API",
+    "url": "https://ogcapi.dgterritorio.gov.pt/collections/srup_defesa_militar_zonas/items?f=json&limit=1000&bbox=-7.169194%2C40.025731%2C-7.097645%2C40.080923",
+    "collection": "srup_defesa_militar_zonas",
+    "temporal_extent": {
+      "interval": [
+        [
+          null,
+          null
+        ]
+      ]
+    },
+    "snig_uuid": "c8ab6171-c1e7-4133-ae65-82f18835fdde",
+    "snig_url": "https://snig.dgterritorio.gov.pt/rndg/srv/por/catalog.search#/metadata/c8ab6171-c1e7-4133-ae65-82f18835fdde",
+    "title": "SRUP - Defesa Nacional",
+    "license_constraints": [
+      "A informação disponibilizada no SNIT destina-se à consulta e visualização, sendo interdita a sua comercialização. A informação obtida através do SNIT, nomeadamente utilizando a funcionalidade de impressão, não se destina a ser utilizada para a instrução de procedimentos administrativos, salvo autorização expressa por parte da entidade pública responsável pelo procedimento. A sua incorporação em documentos publicados implica sempre a indicação dos diplomas legais e regulamentares que lhe estão associados. A presente informação geográfica é disponibilizada em regime de dados abertos, ao abrigo da licença Creative Commons Attribution 4.0 International (CC BY 4.0). Nos termos desta licença, a utilização da informação é permitida, incluindo a sua reprodução, adaptação e reutilização, para os fins entendidos, desde que seja assegurada a devida atribuição da fonte, com referência clara à entidade disponibilizadora dos dados e à licença aplicável. Contacte a DGT para obter mais informações (https://www.dgterritorio.gov.pt).",
+      "Sem restrições"
+    ],
+    "dates": {
+      "resourceDate": [
+        {
+          "type": "creation",
+          "date": "2022-01-19T00:00:00.000Z"
+        }
+      ],
+      "changeDate": "2026-03-06T00:00:00Z",
+      "creationDateForResource": [
+        "2022-01-19"
+      ],
+      "resourceTemporalDateRange": [
+        {
+          "gte": "2022-01-19T00:00:00.000Z",
+          "lte": "2022-01-19T00:00:00.000Z"
+        }
+      ],
+      "dateStamp": "2026-03-06T00:00:00.000Z"
+    },
+    "organisation": [
+      "Direção-Geral do Território"
+    ]
+  },
+  "ogc_srup_aeronautica": {
+    "retrieved_at": "2026-12-08T20:30:42+00:00",
+    "name": "SRUP - Aeroportos e Aeródromos - Aeronautica - DGT OGC API",
+    "url": "https://ogcapi.dgterritorio.gov.pt/collections/srup_aeronautica/items?f=json&limit=1000&bbox=-7.169194%2C40.025731%2C-7.097645%2C40.080923",
+    "collection": "srup_aeronautica",
+    "temporal_extent": {
+      "interval": [
+        [
+          null,
+          null
+        ]
+      ]
+    },
+    "snig_uuid": "49672683-cea0-4854-be7a-afa5eb7e448a",
+    "snig_url": "https://snig.dgterritorio.gov.pt/rndg/srv/por/catalog.search#/metadata/49672683-cea0-4854-be7a-afa5eb7e448a",
+    "title": "SRUP - Aeroportos e Aeródromos",
+    "license_constraints": [
+      "A informação disponibilizada no SNIT destina-se à consulta e visualização, sendo interdita a sua comercialização. A informação obtida através do SNIT, nomeadamente utilizando a funcionalidade de impressão, não se destina a ser utilizada para a instrução de procedimentos administrativos, salvo autorização expressa por parte da entidade pública responsável pelo procedimento. A sua incorporação em documentos publicados implica sempre a indicação dos diplomas legais e regulamentares que lhe estão associados. A presente informação geográfica é disponibilizada em regime de dados abertos, ao abrigo da licença Creative Commons Attribution 4.0 International (CC BY 4.0). Nos termos desta licença, a utilização da informação é permitida, incluindo a sua reprodução, adaptação e reutilização, para os fins entendidos, desde que seja assegurada a devida atribuição da fonte, com referência clara à entidade disponibilizadora dos dados e à licença aplicável. Contacte a DGT para obter mais informações (https://www.dgterritorio.gov.pt).",
+      "Sem restrições"
+    ],
+    "dates": {
+      "resourceDate": [
+        {
+          "type": "creation",
+          "date": "2021-09-13T23:00:00.000Z"
+        }
+      ],
+      "changeDate": "2026-03-06T00:00:00Z",
+      "creationDateForResource": [
+        "2021-09-14"
+      ],
+      "resourceTemporalDateRange": [
+        {
+          "gte": "2021-09-13T23:00:00.000Z",
+          "lte": "2021-09-13T23:00:00.000Z"
+        }
+      ],
+      "dateStamp": "2026-03-06T00:00:00.000Z"
+    },
+    "organisation": [
+      "Direção-Geral do Território"
+    ]
+  },
+  "ogc_srup_marcos_geod": {
+    "retrieved_at": "2026-12-08T20:30:42+00:00",
+    "name": "SRUP - Marcos Geodésicos - DGT OGC API",
+    "url": "https://ogcapi.dgterritorio.gov.pt/collections/srup_marcos_geod/items?f=json&limit=1000&bbox=-7.145762%2C40.043743%2C-7.121039%2C40.062913",
+    "collection": "srup_marcos_geod",
+    "temporal_extent": {
+      "interval": [
+        [
+          null,
+          null
+        ]
+      ]
+    },
+    "snig_uuid": "15447243-5307-4f25-908a-5d40eafcd862",
+    "snig_url": "https://snig.dgterritorio.gov.pt/rndg/srv/por/catalog.search#/metadata/15447243-5307-4f25-908a-5d40eafcd862",
+    "title": "SRUP - Marcos Geodésicos",
+    "license_constraints": [
+      "A informação disponibilizada no SNIT destina-se à consulta e visualização, sendo interdita a sua comercialização. A informação obtida através do SNIT, nomeadamente utilizando a funcionalidade de impressão, não se destina a ser utilizada para a instrução de procedimentos administrativos, salvo autorização expressa por parte da entidade pública responsável pelo procedimento. A sua incorporação em documentos publicados implica sempre a indicação dos diplomas legais e regulamentares que lhe estão associados. A presente informação geográfica é disponibilizada em regime de dados abertos, ao abrigo da licença Creative Commons Attribution 4.0 International (CC BY 4.0). Nos termos desta licença, a utilização da informação é permitida, incluindo a sua reprodução, adaptação e reutilização, para os fins entendidos, desde que seja assegurada a devida atribuição da fonte, com referência clara à entidade disponibilizadora dos dados e à licença aplicável. Contacte a DGT para obter mais informações (https://www.dgterritorio.gov.pt).",
+      "Sem restrições"
+    ],
+    "dates": {
+      "resourceDate": [
+        {
+          "type": "creation",
+          "date": "2022-01-25T00:00:00.000Z"
+        }
+      ],
+      "changeDate": "2026-03-06T00:00:00Z",
+      "creationDateForResource": [
+        "2022-01-25"
+      ],
+      "resourceTemporalDateRange": [
+        {
+          "gte": "2022-01-25T00:00:00.000Z",
+          "lte": "2022-01-25T00:00:00.000Z"
+        }
+      ],
+      "dateStamp": "2026-03-06T00:00:00.000Z"
+    },
+    "organisation": [
+      "Direção-Geral do Território"
+    ]
+  },
+  "ogc_srup_rede_viaria": {
+    "retrieved_at": "2026-12-08T20:30:42+00:00",
+    "name": "SRUP - Rede Rodoviária Nacional - DGT OGC API",
+    "url": "https://ogcapi.dgterritorio.gov.pt/collections/srup_rede_viaria/items?f=json&limit=1000&bbox=-7.145762%2C40.043743%2C-7.121039%2C40.062913",
+    "collection": "srup_rede_viaria",
+    "temporal_extent": {
+      "interval": [
+        [
+          null,
+          null
+        ]
+      ]
+    }
+  },
+  "ogc_srup_rede_eletrica": {
+    "retrieved_at": "2026-12-08T20:30:42+00:00",
+    "name": "SRUP - Rede Elétrica - DGT OGC API",
+    "url": "https://ogcapi.dgterritorio.gov.pt/collections/srup_rede_eletrica/items?f=json&limit=1000&bbox=-7.169194%2C40.025731%2C-7.097645%2C40.080923",
+    "collection": "srup_rede_eletrica",
+    "temporal_extent": {
+      "interval": [
+        [
+          null,
+          null
+        ]
+      ]
+    }
+  },
+  "ogc_srup_rede_ferroviaria": {
+    "retrieved_at": "2026-12-08T20:30:42+00:00",
+    "name": "SRUP - Rede Ferroviária - DGT OGC API",
+    "url": "https://ogcapi.dgterritorio.gov.pt/collections/srup_rede_ferroviaria/items?f=json&limit=1000&bbox=-7.192626%2C40.007720%2C-7.074252%2C40.098932",
+    "collection": "srup_rede_ferroviaria",
+    "temporal_extent": {
+      "interval": [
+        [
+          null,
+          null
+        ]
+      ]
+    }
+  },
+  "ogc_estradas": {
+    "retrieved_at": "2026-12-08T20:30:42+00:00",
+    "name": "Redes de Transporte de Portugal Continental - Estradas - DGT OGC API",
+    "url": "https://ogcapi.dgterritorio.gov.pt/collections/estradas/items?f=json&limit=1000&bbox=-7.157478%2C40.034736%2C-7.109342%2C40.071918",
+    "collection": "estradas",
+    "temporal_extent": {
+      "interval": [
+        [
+          "2026-07-02T00:00:00+00:00",
+          "2026-07-02T00:00:00+00:00"
+        ]
+      ]
+    },
+    "snig_uuid": "70ea24cf-ef0b-4fd0-810c-8d3ea95acb6d",
+    "snig_url": "https://snig.dgterritorio.gov.pt/rndg/srv/por/catalog.search#/metadata/70ea24cf-ef0b-4fd0-810c-8d3ea95acb6d",
+    "title": "Redes de Transporte de Portugal Continental 1:200 000",
+    "license_constraints": [
+      "Acesso público sem restrições",
+      "Licença de utilização - CC-BY-4.0 (https://creativecommons.org/licenses/by/4.0/). Em qualquer utilização ou divulgação da informação, deve ser atribuída a respetiva autoria à Direção-Geral do Território (DGT), através da menção «Fonte: Direção-Geral do Território (DGT)», acompanhada da referência à licença CC BY 4.0 e da indicação de eventuais alterações efetuadas à informação."
+    ],
+    "dates": {
+      "resourceDate": [
+        {
+          "type": "creation",
+          "date": "2012-07-18T23:00:00.000Z"
+        }
+      ],
+      "changeDate": "2026-12-03T00:00:00Z",
+      "creationDateForResource": [
+        "2012-07-19"
+      ],
+      "resourceTemporalDateRange": [
+        {
+          "gte": "2012-07-18T23:00:00.000Z",
+          "lte": "2012-07-18T23:00:00.000Z"
+        }
+      ],
+      "dateStamp": "2026-12-03T00:00:00.000Z"
+    },
+    "organisation": [
+      "Direção-Geral do Território"
+    ]
+  },
+  "ogc_linhas_agua": {
+    "retrieved_at": "2026-12-08T20:30:42+00:00",
+    "name": "Hidrografia de Portugal Continental - Linhas de água - DGT OGC API",
+    "url": "https://ogcapi.dgterritorio.gov.pt/collections/linhas_agua/items?f=json&limit=1000&bbox=-7.145762%2C40.043743%2C-7.121039%2C40.062913",
+    "collection": "linhas_agua",
+    "temporal_extent": {
+      "interval": [
+        [
+          "2026-07-02T00:00:00+00:00",
+          "2026-07-02T00:00:00+00:00"
+        ]
+      ]
+    },
+    "snig_uuid": "9e37d62b-c058-4744-9c5e-cf7de7f24f80",
+    "snig_url": "https://snig.dgterritorio.gov.pt/rndg/srv/por/catalog.search#/metadata/9e37d62b-c058-4744-9c5e-cf7de7f24f80",
+    "title": "Hidrografia de Portugal Continental 1:200 000",
+    "license_constraints": [
+      "Acesso público sem restrições",
+      "Licença de utilização - CC-BY-4.0 (https://creativecommons.org/licenses/by/4.0/)"
+    ],
+    "dates": {
+      "resourceDate": [
+        {
+          "type": "creation",
+          "date": "2012-07-18T23:00:00.000Z"
+        }
+      ],
+      "changeDate": "2026-11-04T00:00:00Z",
+      "creationDateForResource": [
+        "2012-07-19"
+      ],
+      "resourceTemporalDateRange": [
+        {
+          "gte": "2012-07-18T23:00:00.000Z",
+          "lte": "2012-07-18T23:00:00.000Z"
+        }
+      ],
+      "dateStamp": "2026-11-04T00:00:00.000Z"
+    },
+    "organisation": [
+      "Direção-Geral do Território"
+    ]
+  },
+  "ogc_altimetria_curvas_nivel": {
+    "retrieved_at": "2026-12-08T20:30:42+00:00",
+    "name": "Altimetria - Curva de nível - DGT OGC API",
+    "url": "https://ogcapi.dgterritorio.gov.pt/collections/altimetria_curvas_nivel/items?f=json&limit=1000&bbox=-7.135803%2C40.051396%2C-7.130981%2C40.055260",
+    "collection": "altimetria_curvas_nivel",
+    "temporal_extent": {
+      "interval": [
+        [
+          "2026-07-02T00:00:00+00:00",
+          "2026-07-02T00:00:00+00:00"
+        ]
+      ]
+    },
+    "snig_uuid": "ac54bbd2b3154d37953a6b4fd1ff7249",
+    "snig_url": "https://snig.dgterritorio.gov.pt/rndg/srv/por/catalog.search#/metadata/ac54bbd2b3154d37953a6b4fd1ff7249",
+    "title": "Altimetria de Portugal Continental 1:50 000",
+    "license_constraints": [
+      "Acesso público sem restrições",
+      "Licença de utilização - CC-BY-4.0 (https://creativecommons.org/licenses/by/4.0/). Em qualquer utilização ou divulgação da informação, deve ser atribuída a respetiva autoria à Direção-Geral do Território (DGT), através da menção «Fonte: Direção-Geral do Território (DGT)», acompanhada da referência à licença CC BY 4.0 e da indicação de eventuais alterações efetuadas à informação."
+    ],
+    "dates": {
+      "resourceDate": [
+        {
+          "type": "creation",
+          "date": "1990-01-01T00:00:00.000Z"
+        },
+        {
+          "type": "revision",
+          "date": "2010-01-01T00:00:00.000Z"
+        }
+      ],
+      "changeDate": "2026-12-03T00:00:00Z",
+      "revisionDateForResource": [
+        "2010-01-01"
+      ],
+      "creationDateForResource": [
+        "1990-01-01"
+      ],
+      "resourceTemporalDateRange": [
+        {
+          "gte": "1990-01-01T00:00:00.000Z",
+          "lte": "1990-01-01T00:00:00.000Z"
+        },
+        {
+          "gte": "2010-01-01T00:00:00.000Z",
+          "lte": "2010-01-01T00:00:00.000Z"
+        }
+      ],
+      "dateStamp": "2026-12-03T00:00:00.000Z"
+    },
+    "organisation": [
+      "Direção-Geral do Território"
+    ]
+  },
+  "ogc_altimetria_pontos": {
+    "retrieved_at": "2026-12-08T20:30:42+00:00",
+    "name": "Altimetria - Cota altimétrica - DGT OGC API",
+    "url": "https://ogcapi.dgterritorio.gov.pt/collections/altimetria_pontos/items?f=json&limit=1000&bbox=-7.145762%2C40.043743%2C-7.121039%2C40.062913",
+    "collection": "altimetria_pontos",
+    "temporal_extent": {
+      "interval": [
+        [
+          "2026-07-02T00:00:00+00:00",
+          "2026-07-02T00:00:00+00:00"
+        ]
+      ]
+    },
+    "snig_uuid": "ac54bbd2b3154d37953a6b4fd1ff7249",
+    "snig_url": "https://snig.dgterritorio.gov.pt/rndg/srv/por/catalog.search#/metadata/ac54bbd2b3154d37953a6b4fd1ff7249",
+    "title": "Altimetria de Portugal Continental 1:50 000",
+    "license_constraints": [
+      "Acesso público sem restrições",
+      "Licença de utilização - CC-BY-4.0 (https://creativecommons.org/licenses/by/4.0/). Em qualquer utilização ou divulgação da informação, deve ser atribuída a respetiva autoria à Direção-Geral do Território (DGT), através da menção «Fonte: Direção-Geral do Território (DGT)», acompanhada da referência à licença CC BY 4.0 e da indicação de eventuais alterações efetuadas à informação."
+    ],
+    "dates": {
+      "resourceDate": [
+        {
+          "type": "creation",
+          "date": "1990-01-01T00:00:00.000Z"
+        },
+        {
+          "type": "revision",
+          "date": "2010-01-01T00:00:00.000Z"
+        }
+      ],
+      "changeDate": "2026-12-03T00:00:00Z",
+      "revisionDateForResource": [
+        "2010-01-01"
+      ],
+      "creationDateForResource": [
+        "1990-01-01"
+      ],
+      "resourceTemporalDateRange": [
+        {
+          "gte": "1990-01-01T00:00:00.000Z",
+          "lte": "1990-01-01T00:00:00.000Z"
+        },
+        {
+          "gte": "2010-01-01T00:00:00.000Z",
+          "lte": "2010-01-01T00:00:00.000Z"
+        }
+      ],
+      "dateStamp": "2026-12-03T00:00:00.000Z"
+    },
+    "organisation": [
+      "Direção-Geral do Território"
+    ]
+  },
+  "patrimonio_zep": {
+    "retrieved_at": "2026-12-08T20:30:42+00:00",
+    "name": "Denkmalschutz ZEP - Património Cultural I.P.",
+    "url": "https://geo.patrimoniocultural.gov.pt/arcgis/services/PatrimonioClassificadoEmViasClassificacao/Atlas_Patrimonio_Servicos/MapServer/WFSServer?service=WFS&version=2.0.0&request=GetFeature&typeNames=PatrimonioClassificadoEmViasClassificacao_Atlas_Patrimonio_Servicos%3AZEP&bbox=40.00772024266181%2C-7.192625721119212%2C40.098932422318455%2C-7.0742518395192935%2Curn%3Aogc%3Adef%3Acrs%3AEPSG%3A%3A4326&outputFormat=GEOJSON&count=5000",
+    "typename": "PatrimonioClassificadoEmViasClassificacao_Atlas_Patrimonio_Servicos:ZEP",
+    "snig_uuid": "e161388f-dca4-4d8c-bfcf-1725e144f7bb",
+    "snig_url": "https://snig.dgterritorio.gov.pt/rndg/srv/por/catalog.search#/metadata/e161388f-dca4-4d8c-bfcf-1725e144f7bb",
+    "title": "Património classificado e em vias de classificação",
+    "license_constraints": [
+      "Acesso público sem restrições",
+      "Licença de utilização - CC-BY-4.0 (https://creativecommons.org/licenses/by/4.0/)"
+    ],
+    "dates": {
+      "resourceDate": [
+        {
+          "type": "publication",
+          "date": "2025-11-04T00:00:00.000Z"
+        },
+        {
+          "type": "creation",
+          "date": "2017-02-01T00:00:00.000Z"
+        },
+        {
+          "type": "revision",
+          "date": "2026-10-29T00:00:00.000Z"
+        }
+      ],
+      "publicationDateForResource": [
+        "2025-11-04"
+      ],
+      "changeDate": "2026-10-29T00:00:00Z",
+      "revisionDateForResource": [
+        "2026-10-29"
+      ],
+      "creationDateForResource": [
+        "2017-02-01"
+      ],
+      "resourceTemporalDateRange": [
+        {
+          "gte": "2025-11-04T00:00:00.000Z",
+          "lte": "2025-11-04T00:00:00.000Z"
+        },
+        {
+          "gte": "2017-02-01T00:00:00.000Z",
+          "lte": "2017-02-01T00:00:00.000Z"
+        },
+        {
+          "gte": "2026-10-29T00:00:00.000Z",
+          "lte": "2026-10-29T00:00:00.000Z"
+        }
+      ],
+      "dateStamp": "2026-10-29T00:00:00.000Z"
+    },
+    "organisation": [
+      "Património Cultural, I.P."
+    ]
+  },
+  "patrimonio_zgp": {
+    "retrieved_at": "2026-12-08T20:30:42+00:00",
+    "name": "Denkmalschutz ZGP - Património Cultural I.P.",
+    "url": "https://geo.patrimoniocultural.gov.pt/arcgis/services/PatrimonioClassificadoEmViasClassificacao/Atlas_Patrimonio_Servicos/MapServer/WFSServer?service=WFS&version=2.0.0&request=GetFeature&typeNames=PatrimonioClassificadoEmViasClassificacao_Atlas_Patrimonio_Servicos%3AZGP&bbox=40.00772024266181%2C-7.192625721119212%2C40.098932422318455%2C-7.0742518395192935%2Curn%3Aogc%3Adef%3Acrs%3AEPSG%3A%3A4326&outputFormat=GEOJSON&count=5000",
+    "typename": "PatrimonioClassificadoEmViasClassificacao_Atlas_Patrimonio_Servicos:ZGP",
+    "snig_uuid": "e161388f-dca4-4d8c-bfcf-1725e144f7bb",
+    "snig_url": "https://snig.dgterritorio.gov.pt/rndg/srv/por/catalog.search#/metadata/e161388f-dca4-4d8c-bfcf-1725e144f7bb",
+    "title": "Património classificado e em vias de classificação",
+    "license_constraints": [
+      "Acesso público sem restrições",
+      "Licença de utilização - CC-BY-4.0 (https://creativecommons.org/licenses/by/4.0/)"
+    ],
+    "dates": {
+      "resourceDate": [
+        {
+          "type": "publication",
+          "date": "2025-11-04T00:00:00.000Z"
+        },
+        {
+          "type": "creation",
+          "date": "2017-02-01T00:00:00.000Z"
+        },
+        {
+          "type": "revision",
+          "date": "2026-10-29T00:00:00.000Z"
+        }
+      ],
+      "publicationDateForResource": [
+        "2025-11-04"
+      ],
+      "changeDate": "2026-10-29T00:00:00Z",
+      "revisionDateForResource": [
+        "2026-10-29"
+      ],
+      "creationDateForResource": [
+        "2017-02-01"
+      ],
+      "resourceTemporalDateRange": [
+        {
+          "gte": "2025-11-04T00:00:00.000Z",
+          "lte": "2025-11-04T00:00:00.000Z"
+        },
+        {
+          "gte": "2017-02-01T00:00:00.000Z",
+          "lte": "2017-02-01T00:00:00.000Z"
+        },
+        {
+          "gte": "2026-10-29T00:00:00.000Z",
+          "lte": "2026-10-29T00:00:00.000Z"
+        }
+      ],
+      "dateStamp": "2026-10-29T00:00:00.000Z"
+    },
+    "organisation": [
+      "Património Cultural, I.P."
+    ]
+  },
+  "patrimonio_restricoes": {
+    "retrieved_at": "2026-12-08T20:30:42+00:00",
+    "name": "Denkmalschutz Restriktionen - Património Cultural I.P.",
+    "url": "https://geo.patrimoniocultural.gov.pt/arcgis/services/PatrimonioClassificadoEmViasClassificacao/Atlas_Patrimonio_Servicos/MapServer/WFSServer?service=WFS&version=2.0.0&request=GetFeature&typeNames=PatrimonioClassificadoEmViasClassificacao_Atlas_Patrimonio_Servicos%3ARestricoes&bbox=40.00772024266181%2C-7.192625721119212%2C40.098932422318455%2C-7.0742518395192935%2Curn%3Aogc%3Adef%3Acrs%3AEPSG%3A%3A4326&outputFormat=GEOJSON&count=5000",
+    "typename": "PatrimonioClassificadoEmViasClassificacao_Atlas_Patrimonio_Servicos:Restricoes",
+    "snig_uuid": "e161388f-dca4-4d8c-bfcf-1725e144f7bb",
+    "snig_url": "https://snig.dgterritorio.gov.pt/rndg/srv/por/catalog.search#/metadata/e161388f-dca4-4d8c-bfcf-1725e144f7bb",
+    "title": "Património classificado e em vias de classificação",
+    "license_constraints": [
+      "Acesso público sem restrições",
+      "Licença de utilização - CC-BY-4.0 (https://creativecommons.org/licenses/by/4.0/)"
+    ],
+    "dates": {
+      "resourceDate": [
+        {
+          "type": "publication",
+          "date": "2025-11-04T00:00:00.000Z"
+        },
+        {
+          "type": "creation",
+          "date": "2017-02-01T00:00:00.000Z"
+        },
+        {
+          "type": "revision",
+          "date": "2026-10-29T00:00:00.000Z"
+        }
+      ],
+      "publicationDateForResource": [
+        "2025-11-04"
+      ],
+      "changeDate": "2026-10-29T00:00:00Z",
+      "revisionDateForResource": [
+        "2026-10-29"
+      ],
+      "creationDateForResource": [
+        "2017-02-01"
+      ],
+      "resourceTemporalDateRange": [
+        {
+          "gte": "2025-11-04T00:00:00.000Z",
+          "lte": "2025-11-04T00:00:00.000Z"
+        },
+        {
+          "gte": "2017-02-01T00:00:00.000Z",
+          "lte": "2017-02-01T00:00:00.000Z"
+        },
+        {
+          "gte": "2026-10-29T00:00:00.000Z",
+          "lte": "2026-10-29T00:00:00.000Z"
+        }
+      ],
+      "dateStamp": "2026-10-29T00:00:00.000Z"
+    },
+    "organisation": [
+      "Património Cultural, I.P."
+    ]
+  },
+  "patrimonio_imovel": {
+    "retrieved_at": "2026-12-08T20:30:42+00:00",
+    "name": "Denkmäler - Património Cultural I.P.",
+    "url": "https://geo.patrimoniocultural.gov.pt/arcgis/services/PatrimonioClassificadoEmViasClassificacao/Atlas_Patrimonio_Servicos/MapServer/WFSServer?service=WFS&version=2.0.0&request=GetFeature&typeNames=PatrimonioClassificadoEmViasClassificacao_Atlas_Patrimonio_Servicos%3APatrimonioImovel&bbox=40.00772024266181%2C-7.192625721119212%2C40.098932422318455%2C-7.0742518395192935%2Curn%3Aogc%3Adef%3Acrs%3AEPSG%3A%3A4326&outputFormat=GEOJSON&count=5000",
+    "typename": "PatrimonioClassificadoEmViasClassificacao_Atlas_Patrimonio_Servicos:PatrimonioImovel",
+    "snig_uuid": "e161388f-dca4-4d8c-bfcf-1725e144f7bb",
+    "snig_url": "https://snig.dgterritorio.gov.pt/rndg/srv/por/catalog.search#/metadata/e161388f-dca4-4d8c-bfcf-1725e144f7bb",
+    "title": "Património classificado e em vias de classificação",
+    "license_constraints": [
+      "Acesso público sem restrições",
+      "Licença de utilização - CC-BY-4.0 (https://creativecommons.org/licenses/by/4.0/)"
+    ],
+    "dates": {
+      "resourceDate": [
+        {
+          "type": "publication",
+          "date": "2025-11-04T00:00:00.000Z"
+        },
+        {
+          "type": "creation",
+          "date": "2017-02-01T00:00:00.000Z"
+        },
+        {
+          "type": "revision",
+          "date": "2026-10-29T00:00:00.000Z"
+        }
+      ],
+      "publicationDateForResource": [
+        "2025-11-04"
+      ],
+      "changeDate": "2026-10-29T00:00:00Z",
+      "revisionDateForResource": [
+        "2026-10-29"
+      ],
+      "creationDateForResource": [
+        "2017-02-01"
+      ],
+      "resourceTemporalDateRange": [
+        {
+          "gte": "2025-11-04T00:00:00.000Z",
+          "lte": "2025-11-04T00:00:00.000Z"
+        },
+        {
+          "gte": "2017-02-01T00:00:00.000Z",
+          "lte": "2017-02-01T00:00:00.000Z"
+        },
+        {
+          "gte": "2026-10-29T00:00:00.000Z",
+          "lte": "2026-10-29T00:00:00.000Z"
+        }
+      ],
+      "dateStamp": "2026-10-29T00:00:00.000Z"
+    },
+    "organisation": [
+      "Património Cultural, I.P."
+    ]
+  },
+  "arqueologia": {
+    "retrieved_at": "2026-12-08T20:30:42+00:00",
+    "name": "Archäologische Fundstellen - Património Cultural I.P.",
+    "url": "https://geo.patrimoniocultural.gov.pt/arcgis/services/PatrimonioArqueologico/Sitios_Arqueologicos/MapServer/WFSServer?service=WFS&version=2.0.0&request=GetFeature&typeNames=PatrimonioArqueologico_Sitios_Arqueologicos%3ASitios_Arqueologicos&bbox=40.034736093778385%2C-7.15747787835457%2C40.07191845092546%2C-7.109341694623229%2Curn%3Aogc%3Adef%3Acrs%3AEPSG%3A%3A4326&outputFormat=GEOJSON&count=5000",
+    "typename": "PatrimonioArqueologico_Sitios_Arqueologicos:Sitios_Arqueologicos",
+    "snig_uuid": "f02c3572-3209-4d19-9693-c194f2541319",
+    "snig_url": "https://snig.dgterritorio.gov.pt/rndg/srv/por/catalog.search#/metadata/f02c3572-3209-4d19-9693-c194f2541319",
+    "title": "Património arqueológico",
+    "license_constraints": [
+      "Acesso público sem restrições",
+      "Licença de utilização - CC-BY-4.0 (https://creativecommons.org/licenses/by/4.0/)"
+    ],
+    "dates": {
+      "resourceDate": [
+        {
+          "type": "publication",
+          "date": "2025-11-04T00:00:00.000Z"
+        },
+        {
+          "type": "creation",
+          "date": "2017-02-01T00:00:00.000Z"
+        },
+        {
+          "type": "revision",
+          "date": "2026-10-29T00:00:00.000Z"
+        }
+      ],
+      "publicationDateForResource": [
+        "2025-11-04"
+      ],
+      "changeDate": "2026-10-29T00:00:00Z",
+      "revisionDateForResource": [
+        "2026-10-29"
+      ],
+      "creationDateForResource": [
+        "2017-02-01"
+      ],
+      "resourceTemporalDateRange": [
+        {
+          "gte": "2025-11-04T00:00:00.000Z",
+          "lte": "2025-11-04T00:00:00.000Z"
+        },
+        {
+          "gte": "2017-02-01T00:00:00.000Z",
+          "lte": "2017-02-01T00:00:00.000Z"
+        },
+        {
+          "gte": "2026-10-29T00:00:00.000Z",
+          "lte": "2026-10-29T00:00:00.000Z"
+        }
+      ],
+      "dateStamp": "2026-10-29T00:00:00.000Z"
+    },
+    "organisation": [
+      "Património Cultural, I.P."
+    ]
+  },
+  "icnf_zec": {
+    "retrieved_at": "2026-12-08T20:30:42+00:00",
+    "name": "Natura 2000 ZEC (ICNF) - ICNF",
+    "url": "https://si.icnf.pt/wfs/zec?service=WFS&version=2.0.0&request=GetFeature&typeNames=BDG%3Azec&bbox=80196.0%2C38114.7%2C90410.6%2C48356.2%2CEPSG%3A3763&outputFormat=application%2Fjson&count=5000",
+    "typename": "BDG:zec",
+    "snig_uuid": "81d14922-a193-45ee-b209-75b47615c133",
+    "snig_url": "https://snig.dgterritorio.gov.pt/rndg/srv/por/catalog.search#/metadata/81d14922-a193-45ee-b209-75b47615c133",
+    "title": "Zonas Especiais de Conservação / Sítios da Diretiva Habitats (ZEC/SIC) - RN2000 WFS",
+    "license_constraints": [
+      "Acesso público sem restrições",
+      "Licença de utilização - CC-BY-4.0 (https://creativecommons.org/licenses/by/4.0/)",
+      "Sem restrições"
+    ],
+    "dates": {
+      "resourceDate": [
+        {
+          "type": "revision",
+          "date": "2021-07-04T23:00:00.000Z"
+        }
+      ],
+      "changeDate": "2026-04-12T23:00:00Z",
+      "revisionDateForResource": [
+        "2021-07-05"
+      ],
+      "resourceTemporalDateRange": [
+        {
+          "gte": "2021-07-04T23:00:00.000Z",
+          "lte": "2021-07-04T23:00:00.000Z"
+        }
+      ],
+      "dateStamp": "2026-04-12T23:00:00.000Z"
+    },
+    "organisation": [
+      "Instituto da Conservação da Natureza e das Florestas, I.P."
+    ]
+  },
+  "icnf_zpe": {
+    "retrieved_at": "2026-12-08T20:30:42+00:00",
+    "name": "Natura 2000 ZPE (ICNF) - ICNF",
+    "url": "https://si.icnf.pt/wfs/zpe?service=WFS&version=2.0.0&request=GetFeature&typeNames=BDG%3Azpe&bbox=80196.0%2C38114.7%2C90410.6%2C48356.2%2CEPSG%3A3763&outputFormat=application%2Fjson&count=5000",
+    "typename": "BDG:zpe",
+    "snig_uuid": "54ec0a53-0fa2-47ab-8a7e-f1ce52cea936",
+    "snig_url": "https://snig.dgterritorio.gov.pt/rndg/srv/por/catalog.search#/metadata/54ec0a53-0fa2-47ab-8a7e-f1ce52cea936",
+    "title": "Zonas de Proteção Especial da Diretiva Aves (ZPE) - RN2000 WFS",
+    "license_constraints": [
+      "Acesso público sem restrições",
+      "Licença de utilização - CC-BY-4.0 (https://creativecommons.org/licenses/by/4.0/)",
+      "Sem restrições"
+    ],
+    "dates": {
+      "resourceDate": [
+        {
+          "type": "revision",
+          "date": "2021-07-04T23:00:00.000Z"
+        }
+      ],
+      "changeDate": "2026-04-12T23:00:00Z",
+      "revisionDateForResource": [
+        "2021-07-05"
+      ],
+      "resourceTemporalDateRange": [
+        {
+          "gte": "2021-07-04T23:00:00.000Z",
+          "lte": "2021-07-04T23:00:00.000Z"
+        }
+      ],
+      "dateStamp": "2026-04-12T23:00:00.000Z"
+    },
+    "organisation": [
+      "Instituto da Conservação da Natureza e das Florestas, I.P."
+    ]
+  },
+  "flood_area": {
+    "retrieved_at": "2026-12-08T20:30:42+00:00",
+    "name": "Überschwemmungsgebiete (RL 2007/60/EG) - APA",
+    "url": "https://inspire.apambiente.pt/getogc/services/INSPIRE/NZ_Diretiva200760CE_ptcont_20/MapServer/WFSServer?service=WFS&version=2.0.0&request=GetFeature&typeNames=INSPIRE_NZ_Diretiva200760CE_ptcont_20%3ANZ.FloodedArea&bbox=40.02573082406987%2C-7.169193735123402%2C40.0809231224788%2C-7.097644864240478%2Curn%3Aogc%3Adef%3Acrs%3AEPSG%3A%3A4326&outputFormat=GEOJSON&count=5000",
+    "typename": "INSPIRE_NZ_Diretiva200760CE_ptcont_20:NZ.FloodedArea",
+    "snig_uuid": "bfe53aa5-5593-45be-9acb-df7c4063d4db",
+    "snig_url": "https://snig.dgterritorio.gov.pt/rndg/srv/por/catalog.search#/metadata/bfe53aa5-5593-45be-9acb-df7c4063d4db",
+    "title": "Carta de zonas inundáveis - Portugal continental - Limite da área de inundação",
+    "license_constraints": [
+      "Acesso público sem restrições",
+      "Sem restrições"
+    ],
+    "dates": {
+      "resourceDate": [
+        {
+          "type": "publication",
+          "date": "2023-08-16T23:00:00.000Z"
+        }
+      ],
+      "publicationDateForResource": [
+        "2023-08-17"
+      ],
+      "changeDate": "2026-04-12T23:00:00Z",
+      "resourceTemporalDateRange": [
+        {
+          "gte": "2023-08-16T23:00:00.000Z",
+          "lte": "2023-08-16T23:00:00.000Z"
+        }
+      ],
+      "dateStamp": "2026-04-12T23:00:00.000Z"
+    },
+    "organisation": [
+      "Agência Portuguesa do Ambiente, I.P."
+    ]
+  },
+  "flood_risk": {
+    "retrieved_at": "2026-12-08T20:30:42+00:00",
+    "name": "Hochwasser-Risikozonen - APA",
+    "url": "https://inspire.apambiente.pt/getogc/services/INSPIRE/NZ_Diretiva200760CE_ptcont_20/MapServer/WFSServer?service=WFS&version=2.0.0&request=GetFeature&typeNames=INSPIRE_NZ_Diretiva200760CE_ptcont_20%3ANZ.FloodRiskZone&bbox=40.02573082406987%2C-7.169193735123402%2C40.0809231224788%2C-7.097644864240478%2Curn%3Aogc%3Adef%3Acrs%3AEPSG%3A%3A4326&outputFormat=GEOJSON&count=5000",
+    "typename": "INSPIRE_NZ_Diretiva200760CE_ptcont_20:NZ.FloodRiskZone",
+    "snig_uuid": "bfe53aa5-5593-45be-9acb-df7c4063d4db",
+    "snig_url": "https://snig.dgterritorio.gov.pt/rndg/srv/por/catalog.search#/metadata/bfe53aa5-5593-45be-9acb-df7c4063d4db",
+    "title": "Carta de zonas inundáveis - Portugal continental - Limite da área de inundação",
+    "license_constraints": [
+      "Acesso público sem restrições",
+      "Sem restrições"
+    ],
+    "dates": {
+      "resourceDate": [
+        {
+          "type": "publication",
+          "date": "2023-08-16T23:00:00.000Z"
+        }
+      ],
+      "publicationDateForResource": [
+        "2023-08-17"
+      ],
+      "changeDate": "2026-04-12T23:00:00Z",
+      "resourceTemporalDateRange": [
+        {
+          "gte": "2023-08-16T23:00:00.000Z",
+          "lte": "2023-08-16T23:00:00.000Z"
+        }
+      ],
+      "dateStamp": "2026-04-12T23:00:00.000Z"
+    },
+    "organisation": [
+      "Agência Portuguesa do Ambiente, I.P."
+    ]
+  },
+  "wms_pdm_idanha": {
+    "retrieved_at": "2026-12-08T20:30:42+00:00",
+    "name": "PDM Idanha-a-Nova (Ordenamento/Condicionantes) - DGT SNIT",
+    "url": "https://servicos.dgterritorio.pt/sdisnitWMSPDM1_0505_073_1/wmservice.aspx",
+    "snig_uuid": "4b0f1f25-a95e-45b4-acb1-9e727b1caf1b",
+    "snig_url": "https://snig.dgterritorio.gov.pt/rndg/srv/por/catalog.search#/metadata/4b0f1f25-a95e-45b4-acb1-9e727b1caf1b",
+    "title": "Plano Diretor Municipal de Idanha-a-Nova",
+    "license_constraints": [
+      "A informação disponibilizada no SNIT destina-se à consulta e visualização, sendo interdita a sua comercialização. A informação obtida através do SNIT, nomeadamente utilizando a funcionalidade de impressão, não se destina a ser utilizada para a instrução de procedimentos administrativos, salvo autorização expressa por parte da entidade pública responsável pelo procedimento. A sua incorporação em documentos publicados implica sempre a indicação dos diplomas legais e regulamentares que lhe estão associados. A presente informação geográfica é disponibilizada em regime de dados abertos, ao abrigo da licença Creative Commons Attribution 4.0 International (CC BY 4.0). Nos termos desta licença, a utilização da informação é permitida, incluindo a sua reprodução, adaptação e reutilização, para os fins entendidos, desde que seja assegurada a devida atribuição da fonte, com referência clara à entidade disponibilizadora dos dados e à licença aplicável. Contacte a DGT para obter mais informações (https://www.dgterritorio.gov.pt).",
+      "Sem restrições"
+    ],
+    "dates": {
+      "resourceDate": [
+        {
+          "type": "publication",
+          "date": "1994-06-19T22:00:00.000Z"
+        }
+      ],
+      "publicationDateForResource": [
+        "1994-06-20"
+      ],
+      "changeDate": "2026-03-06T00:00:00Z",
+      "resourceTemporalDateRange": [
+        {
+          "gte": "1994-06-19T22:00:00.000Z",
+          "lte": "1994-06-19T22:00:00.000Z"
+        }
+      ],
+      "dateStamp": "2026-03-06T00:00:00.000Z"
+    },
+    "organisation": [
+      "Câmara Municipal de Idanha-a-Nova"
+    ]
+  },
+  "wms_ren_idanha": {
+    "retrieved_at": "2026-12-08T20:30:42+00:00",
+    "name": "Carta da REN Idanha-a-Nova - DGT SNIT",
+    "url": "https://servicos.dgterritorio.pt/SDISNITWMSREN_0505_1/WMService.aspx",
+    "snig_uuid": "0BA0AB77-35D7-4C89-BE88-7276F05185C8",
+    "snig_url": "https://snig.dgterritorio.gov.pt/rndg/srv/por/catalog.search#/metadata/0BA0AB77-35D7-4C89-BE88-7276F05185C8",
+    "title": "Carta da Reserva Ecológica Nacional - Idanha-a-Nova",
+    "license_constraints": [
+      "A informação disponibilizada no SNIT destina-se à consulta e visualização, sendo interdita a sua comercialização. A informação obtida através do SNIT, nomeadamente utilizando a funcionalidade de impressão, não se destina a ser utilizada para a instrução de procedimentos administrativos, salvo autorização expressa por parte da entidade pública responsável pelo procedimento. A sua incorporação em documentos publicados implica sempre a indicação dos diplomas legais e regulamentares que lhe estão associados. A presente informação geográfica é disponibilizada em regime de dados abertos, ao abrigo da licença Creative Commons Attribution 4.0 International (CC BY 4.0). Nos termos desta licença, a utilização da informação é permitida, incluindo a sua reprodução, adaptação e reutilização, para os fins entendidos, desde que seja assegurada a devida atribuição da fonte, com referência clara à entidade disponibilizadora dos dados e à licença aplicável. Contacte a DGT para obter mais informações (https://www.dgterritorio.gov.pt).",
+      "Sem restrições"
+    ],
+    "dates": {
+      "resourceDate": [
+        {
+          "type": "publication",
+          "date": "1995-11-06T23:00:00.000Z"
+        }
+      ],
+      "publicationDateForResource": [
+        "1995-11-07"
+      ],
+      "changeDate": "2026-03-06T00:00:00Z",
+      "resourceTemporalDateRange": [
+        {
+          "gte": "1995-11-06T23:00:00.000Z",
+          "lte": "1995-11-06T23:00:00.000Z"
+        }
+      ],
+      "dateStamp": "2026-03-06T00:00:00.000Z"
+    },
+    "organisation": [
+      "Câmara Municipal de Idanha-a-Nova"
+    ]
+  },
+  "ortho_ortos-rgb": {
+    "retrieved_at": "2026-12-08T20:30:42+00:00",
+    "name": "OrtoSat 30 cm - Portugal Continental - 2023 (Cor Verdadeira)",
+    "url": "https://ogcapi.dgterritorio.gov.pt/collections/ortos-rgb/map?f=png&bbox=-7.134749%2C40.052206%2C-7.132034%2C40.054449&width=1000&height=1079",
+    "snig_uuid": "b2a1ca02-779b-4189-b895-85d10fff610f",
+    "snig_url": "https://snig.dgterritorio.gov.pt/rndg/srv/por/catalog.search#/metadata/b2a1ca02-779b-4189-b895-85d10fff610f",
+    "title": "OrtoSat 30 cm - Portugal Continental – 2023",
+    "license_constraints": [
+      "Acesso público sem restrições",
+      "Licença de utilização - CC-BY-4.0 (https://creativecommons.org/licenses/by/4.0/). Em qualquer utilização ou divulgação da informação, deve ser atribuída a respetiva autoria à Direção-Geral do Território (DGT), através da menção «Fonte: Direção-Geral do Território (DGT)», acompanhada da referência à licença CC BY 4.0 e da indicação de eventuais alterações efetuadas à informação."
+    ],
+    "dates": {
+      "resourceDate": [
+        {
+          "type": "publication",
+          "date": "2024-06-05T23:00:00.000Z"
+        },
+        {
+          "type": "creation",
+          "date": "2023-10-31T00:00:00.000Z"
+        }
+      ],
+      "publicationDateForResource": [
+        "2024-06-06"
+      ],
+      "changeDate": "2026-12-02T00:00:00Z",
+      "creationDateForResource": [
+        "2023-10-31"
+      ],
+      "resourceTemporalDateRange": [
+        {
+          "gte": "2024-06-05T23:00:00.000Z",
+          "lte": "2024-06-05T23:00:00.000Z"
+        },
+        {
+          "gte": "2023-10-31T00:00:00.000Z",
+          "lte": "2023-10-31T00:00:00.000Z"
+        },
+        {
+          "gte": "2023-03-31T23:00:00.000Z",
+          "lte": "2023-10-31T00:00:00.000Z"
+        }
+      ],
+      "dateStamp": "2026-12-02T00:00:00.000Z"
+    },
+    "organisation": [
+      "AIRBUS Defense and Space SAS",
+      "INFORGEO – Sistemas Informação Geográfica",
+      "Direção-Geral do Território"
+    ]
+  },
+  "dem": {
+    "retrieved_at": "2026-12-08T20:30:42+00:00",
+    "name": "Copernicus DEM GLO-30 (DSM)",
+    "url": "https://copernicus-dem-30m.s3.amazonaws.com/Copernicus_DSM_COG_10_N40_00_W008_00_DEM/Copernicus_DSM_COG_10_N40_00_W008_00_DEM.tif",
+    "license": "Copernicus DEM - Lizenz für GLO-30 frei (ESA/Airbus, © DLR e.V. 2010-2014 and © Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA)",
+    "note": "Oberflächenmodell (DSM, inkl. Vegetation/Gebäude), ~30 m; für Feinplanung DGT-LiDAR/Vermessung nötig"
+  },
+  "cm_pdm": {
+    "retrieved_at": "2026-12-08T20:30:42+00:00",
+    "name": "Câmara Municipal de Idanha-a-Nova - PDM-Dokumente",
+    "url": "https://www.cm-idanhanova.pt/areas/urbanismo-e-planeamento/pdm.aspx",
+    "note": "Regulamento/Alterações als PDF; Plantas über SNIT"
+  }
+}

@@ -1,0 +1,674 @@
+{
+  "docType": "metadata",
+  "document": "",
+  "metadataIdentifier": "e161388f-dca4-4d8c-bfcf-1725e144f7bb",
+  "cartografia": "Cartografia Oficial",
+  "geographicCoverage": "PT1",
+  "geographicCoverageDesc": "Portugal Continental",
+  "geographicCoverageOrd": "02PT1",
+  "openServiceType": [
+    "view",
+    "download",
+    "viewAndDowload"
+  ],
+  "legalConstraints": "Acesso público sem restrições",
+  "dataPolicy": "Dados abertos",
+  "denominatorRange": "undefined",
+  "denominatorRangeDesc": "Não definida",
+  "denominatorRangeOrd": "04_undefined",
+  "resolutionRange": "undefined",
+  "resolutionRangeDesc": "Não definida",
+  "resolutionRangeOrd": "04_undefined",
+  "referenceDateOrd": "0001-01-01",
+  "dataFormat": "Outros",
+  "dataFormatOrd": "ZZ01_other",
+  "dataType": "vector",
+  "dataTypeOrd": "01vector",
+  "standardNameObject": {
+    "default": "ISO 19115 Sistema de Metadados dos Açores",
+    "langpor": "ISO 19115 Sistema de Metadados dos Açores"
+  },
+  "resourceTypeNameObject": {
+    "default": "Conjunto de dados geográficos",
+    "langpor": "Conjunto de dados geográficos"
+  },
+  "indexingDate": 1796649188402,
+  "dateStamp": "2026-10-29T00:00:00.000Z",
+  "mainLanguage": "por",
+  "resourceType": [
+    "dataset"
+  ],
+  "OrgObject": {
+    "default": "Património Cultural, I.P.",
+    "langpor": "Património Cultural, I.P."
+  },
+  "pointOfContactOrgObject": {
+    "default": "Património Cultural, I.P.",
+    "langpor": "Património Cultural, I.P."
+  },
+  "contact": [
+    {
+      "organisationObject": {
+        "default": "Património Cultural, I.P.",
+        "langpor": "Património Cultural, I.P."
+      },
+      "role": "pointOfContact",
+      "email": "geral@patrimoniocultural.gov.pt",
+      "website": "",
+      "logo": "",
+      "individual": "Património Cultural, I.P.",
+      "position": "",
+      "phone": "+351 213614200",
+      "address": "Palácio Nacional da Ajuda, Lisboa, 1349-021, Portugal"
+    }
+  ],
+  "cl_hierarchyLevel": [
+    {
+      "key": "dataset",
+      "default": "Conjunto de dados",
+      "langpor": "Conjunto de dados",
+      "link": "http://standards.iso.org/ittf/PubliclyAvailableStandards/ISO_19139_Schemas/resources/codelist/ML_gmxCodelists.xml#MD_ScopeCode",
+      "text": "dataset"
+    }
+  ],
+  "cl_maintenanceAndUpdateFrequency": [
+    {
+      "key": "biannually",
+      "default": "Semestral",
+      "langpor": "Semestral",
+      "link": "#MD_MaintenanceFrequencyCode",
+      "text": "biannually"
+    }
+  ],
+  "cl_type": [
+    {
+      "key": "theme",
+      "default": "Tema",
+      "langpor": "Tema",
+      "link": "http://www.isotc211.org/2005/resources/Codelist/gmxCodelists.xml#MD_KeywordTypeCode",
+      "text": "theme"
+    }
+  ],
+  "cl_accessConstraints": [
+    {
+      "key": "otherRestrictions",
+      "default": "Outras restrições",
+      "langpor": "Outras restrições",
+      "link": "http://standards.iso.org/ittf/PubliclyAvailableStandards/ISO_19139_Schemas/resources/codelist/gmxCodelists.xml#MD_RestrictionCode",
+      "text": "otherRestrictions"
+    }
+  ],
+  "cl_spatialRepresentationType": [
+    {
+      "key": "vector",
+      "default": "Vetorial",
+      "langpor": "Vetorial",
+      "link": "http://standards.iso.org/ittf/PubliclyAvailableStandards/ISO_19139_Schemas/resources/codelist/gmxCodelists.xml#MD_SpatialRepresentationTypeCode",
+      "text": "vector"
+    }
+  ],
+  "resourceTitleObject": {
+    "default": "Património classificado e em vias de classificação",
+    "langpor": "Património classificado e em vias de classificação"
+  },
+  "resourceAltTitleObject": [
+    {
+      "default": "Atlas do património classificado e em vias de classificação",
+      "langpor": "Atlas do património classificado e em vias de classificação"
+    }
+  ],
+  "publicationDateForResource": [
+    "2025-11-04"
+  ],
+  "publicationYearForResource": "2025",
+  "publicationMonthForResource": "2025-11",
+  "creationDateForResource": [
+    "2017-02-01"
+  ],
+  "creationYearForResource": "2017",
+  "creationMonthForResource": "2017-02",
+  "revisionDateForResource": [
+    "2026-10-29"
+  ],
+  "revisionYearForResource": "2026",
+  "revisionMonthForResource": "2026-10",
+  "resourceDate": [
+    {
+      "type": "publication",
+      "date": "2025-11-04T00:00:00.000Z"
+    },
+    {
+      "type": "creation",
+      "date": "2017-02-01T00:00:00.000Z"
+    },
+    {
+      "type": "revision",
+      "date": "2026-10-29T00:00:00.000Z"
+    }
+  ],
+  "resourceTemporalDateRange": [
+    {
+      "gte": "2025-11-04T00:00:00.000Z",
+      "lte": "2025-11-04T00:00:00.000Z"
+    },
+    {
+      "gte": "2017-02-01T00:00:00.000Z",
+      "lte": "2017-02-01T00:00:00.000Z"
+    },
+    {
+      "gte": "2026-10-29T00:00:00.000Z",
+      "lte": "2026-10-29T00:00:00.000Z"
+    }
+  ],
+  "resourceIdentifier": [
+    {
+      "code": "http://id.igeo.pt/cdg/e161388f-dca4-4d8c-bfcf-1725e144f7bb",
+      "codeSpace": "",
+      "link": ""
+    }
+  ],
+  "resourceAbstractObject": {
+    "default": "Conjunto de dados geográficos relativos ao património classificado e em vias de classificação de Portugal Continental, respetivas áreas de servidão (zonas gerais e especiais de proteção) e de restrição (áreas de sensibilidade arqueológica, restrições arquitectónicas e urbanas, zonas non aedificandi).",
+    "langpor": "Conjunto de dados geográficos relativos ao património classificado e em vias de classificação de Portugal Continental, respetivas áreas de servidão (zonas gerais e especiais de proteção) e de restrição (áreas de sensibilidade arqueológica, restrições arquitectónicas e urbanas, zonas non aedificandi)."
+  },
+  "OrgForResourceObject": {
+    "default": "Património Cultural, I.P.",
+    "langpor": "Património Cultural, I.P."
+  },
+  "pointOfContactOrgForResourceObject": {
+    "default": "Património Cultural, I.P.",
+    "langpor": "Património Cultural, I.P."
+  },
+  "contactForResource": [
+    {
+      "organisationObject": {
+        "default": "Património Cultural, I.P.",
+        "langpor": "Património Cultural, I.P."
+      },
+      "role": "pointOfContact",
+      "email": "geral@patrimoniocultural.gov.pt",
+      "website": "",
+      "logo": "",
+      "individual": "",
+      "position": "",
+      "phone": "+351 213614200",
+      "address": "Palácio Nacional da Ajuda, Lisboa, 1349-021, Portugal"
+    }
+  ],
+  "resourceCreditObject": [
+    {
+      "default": "Património Cultural, I.P.",
+      "langpor": "Património Cultural, I.P."
+    }
+  ],
+  "purposeObject": {
+    "default": "O Atlas do património classificado e em vias de classificação permite a pesquisa georreferenciada dos imóveis, conjuntos ou sítios classificados e em vias de classificação, de âmbito nacional e municipal, respetivas zonas gerais e especiais de proteção (ZGP e ZEP), e eventuais áreas com restrições. Este processo, em constante atualização e decorrente da evolução juridica dos bens imóveis (classificados e em vias de classificação), é executado com a colaboração dos Municípios e das Comissões de Coordenação de Desenvolvimento Regional (CCDR) . A informação geográfica do Atlas do Património Cultural, I.P., está estruturada em quatro camadas (imóveis classificados e em vias de classificação, zonas gerais de proteção (ZGP), zonas especiais de proteção (ZEP) e áreas com restrições), que decorrem dos instrumentos legais de classificação e de proteção do património classificado e em vias de classificação, ao abrigo da Lei n.0 107/2001, de 8 de setembro, que estabelece as bases da política e do regime de proteção e valorização do Património Cultural.",
+    "langpor": "O Atlas do património classificado e em vias de classificação permite a pesquisa georreferenciada dos imóveis, conjuntos ou sítios classificados e em vias de classificação, de âmbito nacional e municipal, respetivas zonas gerais e especiais de proteção (ZGP e ZEP), e eventuais áreas com restrições. Este processo, em constante atualização e decorrente da evolução juridica dos bens imóveis (classificados e em vias de classificação), é executado com a colaboração dos Municípios e das Comissões de Coordenação de Desenvolvimento Regional (CCDR) . A informação geográfica do Atlas do Património Cultural, I.P., está estruturada em quatro camadas (imóveis classificados e em vias de classificação, zonas gerais de proteção (ZGP), zonas especiais de proteção (ZEP) e áreas com restrições), que decorrem dos instrumentos legais de classificação e de proteção do património classificado e em vias de classificação, ao abrigo da Lei n.0 107/2001, de 8 de setembro, que estabelece as bases da política e do regime de proteção e valorização do Património Cultural."
+  },
+  "hasOverview": "false",
+  "resourceLanguage": [
+    "por"
+  ],
+  "inspireThemeNumber": "0",
+  "hasInspireTheme": "false",
+  "tag": [
+    {
+      "default": "InfoFeatureAccessService",
+      "langpor": "InfoFeatureAccessService"
+    },
+    {
+      "default": "infoMapAccessService",
+      "langpor": "infoMapAccessService"
+    },
+    {
+      "default": "Cartografia Oficial",
+      "langpor": "Cartografia Oficial"
+    },
+    {
+      "default": "Nacional",
+      "langpor": "Nacional"
+    },
+    {
+      "default": "Património Cultural",
+      "langpor": "Património Cultural"
+    },
+    {
+      "default": "Património classificado",
+      "langpor": "Património classificado"
+    },
+    {
+      "default": "Património em vias de classificação",
+      "langpor": "Património em vias de classificação"
+    },
+    {
+      "default": "Zona geral de Proteção",
+      "langpor": "Zona geral de Proteção"
+    },
+    {
+      "default": "Zona especial de proteção",
+      "langpor": "Zona especial de proteção"
+    },
+    {
+      "default": "PT1",
+      "langpor": "PT1"
+    },
+    {
+      "default": "Cartografia ofícial",
+      "langpor": "Cartografia ofícial"
+    },
+    {
+      "default": "ZEP",
+      "langpor": "ZEP"
+    },
+    {
+      "default": "ZGP",
+      "langpor": "ZGP"
+    },
+    {
+      "default": "PT1",
+      "langpor": "PT1"
+    },
+    {
+      "default": "PT1",
+      "langpor": "PT1"
+    }
+  ],
+  "tagNumber": "15",
+  "isOpenData": "false",
+  "keywordType-theme": [
+    {
+      "default": "Nacional",
+      "langpor": "Nacional"
+    },
+    {
+      "default": "Património Cultural",
+      "langpor": "Património Cultural"
+    },
+    {
+      "default": "Património classificado",
+      "langpor": "Património classificado"
+    },
+    {
+      "default": "Património em vias de classificação",
+      "langpor": "Património em vias de classificação"
+    },
+    {
+      "default": "Zona geral de Proteção",
+      "langpor": "Zona geral de Proteção"
+    },
+    {
+      "default": "Zona especial de proteção",
+      "langpor": "Zona especial de proteção"
+    },
+    {
+      "default": "PT1",
+      "langpor": "PT1"
+    },
+    {
+      "default": "Cartografia ofícial",
+      "langpor": "Cartografia ofícial"
+    },
+    {
+      "default": "ZEP",
+      "langpor": "ZEP"
+    },
+    {
+      "default": "ZGP",
+      "langpor": "ZGP"
+    }
+  ],
+  "keywordType-place": [
+    {
+      "default": "PT1",
+      "langpor": "PT1"
+    },
+    {
+      "default": "PT1",
+      "langpor": "PT1"
+    }
+  ],
+  "th_ISO19119servicetaxonomyNumber": "2",
+  "th_ISO19119servicetaxonomy": [
+    {
+      "default": "InfoFeatureAccessService",
+      "langpor": "InfoFeatureAccessService"
+    },
+    {
+      "default": "infoMapAccessService",
+      "langpor": "infoMapAccessService"
+    }
+  ],
+  "th_OptionsNumber": "1",
+  "th_Options": [
+    {
+      "default": "Cartografia Oficial",
+      "langpor": "Cartografia Oficial"
+    }
+  ],
+  "th_SpatialscopeNumber": "10",
+  "th_Spatialscope": [
+    {
+      "default": "Nacional",
+      "langpor": "Nacional"
+    },
+    {
+      "default": "Património Cultural",
+      "langpor": "Património Cultural"
+    },
+    {
+      "default": "Património classificado",
+      "langpor": "Património classificado"
+    },
+    {
+      "default": "Património em vias de classificação",
+      "langpor": "Património em vias de classificação"
+    },
+    {
+      "default": "Zona geral de Proteção",
+      "langpor": "Zona geral de Proteção"
+    },
+    {
+      "default": "Zona especial de proteção",
+      "langpor": "Zona especial de proteção"
+    },
+    {
+      "default": "PT1",
+      "langpor": "PT1"
+    },
+    {
+      "default": "Cartografia ofícial",
+      "langpor": "Cartografia ofícial"
+    },
+    {
+      "default": "ZEP",
+      "langpor": "ZEP"
+    },
+    {
+      "default": "ZGP",
+      "langpor": "ZGP"
+    }
+  ],
+  "allKeywords": {
+    "th_ISO19119servicetaxonomy": {
+      "multilingualTitle": {
+        "default": "ISO 19119 service taxonomy",
+        "langpor": "ISO 19119 service taxonomy"
+      },
+      "theme": "",
+      "keywords": [
+        {
+          "default": "InfoFeatureAccessService",
+          "langpor": "InfoFeatureAccessService"
+        },
+        {
+          "default": "infoMapAccessService",
+          "langpor": "infoMapAccessService"
+        }
+      ]
+    },
+    "th_Options": {
+      "multilingualTitle": {
+        "default": "Options",
+        "langpor": "Options"
+      },
+      "theme": "",
+      "keywords": [
+        {
+          "default": "Cartografia Oficial",
+          "langpor": "Cartografia Oficial"
+        }
+      ]
+    },
+    "th_Spatialscope": {
+      "multilingualTitle": {
+        "default": "Spatial scope",
+        "langpor": "Spatial scope"
+      },
+      "theme": "theme",
+      "keywords": [
+        {
+          "default": "Nacional",
+          "langpor": "Nacional"
+        },
+        {
+          "default": "Património Cultural",
+          "langpor": "Património Cultural"
+        },
+        {
+          "default": "Património classificado",
+          "langpor": "Património classificado"
+        },
+        {
+          "default": "Património em vias de classificação",
+          "langpor": "Património em vias de classificação"
+        },
+        {
+          "default": "Zona geral de Proteção",
+          "langpor": "Zona geral de Proteção"
+        },
+        {
+          "default": "Zona especial de proteção",
+          "langpor": "Zona especial de proteção"
+        },
+        {
+          "default": "PT1",
+          "langpor": "PT1"
+        },
+        {
+          "default": "Cartografia ofícial",
+          "langpor": "Cartografia ofícial"
+        },
+        {
+          "default": "ZEP",
+          "langpor": "ZEP"
+        },
+        {
+          "default": "ZGP",
+          "langpor": "ZGP"
+        }
+      ]
+    }
+  },
+  "cl_topic": [
+    {
+      "key": "structure",
+      "default": "Património Edificado",
+      "langpor": "Património Edificado"
+    }
+  ],
+  "resolutionScaleDenominator": [
+    "0"
+  ],
+  "maintenance": [
+    {
+      "frequency": "biannually"
+    }
+  ],
+  "MD_LegalConstraintsOtherConstraintsObject": [
+    {
+      "default": "Acesso público sem restrições",
+      "langpor": "Acesso público sem restrições",
+      "link": "http://inspire.ec.europa.eu/metadata-codelist/LimitationsOnPublicAccess/noLimitations"
+    },
+    {
+      "default": "Licença de utilização - CC-BY-4.0 (https://creativecommons.org/licenses/by/4.0/)",
+      "langpor": "Licença de utilização - CC-BY-4.0 (https://creativecommons.org/licenses/by/4.0/)"
+    }
+  ],
+  "licenseObject": [
+    {
+      "default": "Acesso público sem restrições",
+      "langpor": "Acesso público sem restrições",
+      "link": "http://inspire.ec.europa.eu/metadata-codelist/LimitationsOnPublicAccess/noLimitations"
+    },
+    {
+      "default": "Licença de utilização - CC-BY-4.0 (https://creativecommons.org/licenses/by/4.0/)",
+      "langpor": "Licença de utilização - CC-BY-4.0 (https://creativecommons.org/licenses/by/4.0/)"
+    }
+  ],
+  "extentIdentifierObject": [
+    {
+      "default": "PT1",
+      "langpor": "PT1"
+    }
+  ],
+  "geom": [
+    {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -9.52,
+            36.96
+          ],
+          [
+            -6.19,
+            36.96
+          ],
+          [
+            -6.19,
+            42.15
+          ],
+          [
+            -9.52,
+            42.15
+          ],
+          [
+            -9.52,
+            36.96
+          ]
+        ]
+      ]
+    }
+  ],
+  "location": "39.555,-7.855",
+  "coordinateSystem": [
+    "3763"
+  ],
+  "crsDetails": [
+    {
+      "code": "3763",
+      "codeSpace": "EPSG",
+      "name": "3763",
+      "url": ""
+    }
+  ],
+  "lineageObject": {
+    "default": "Conjunto de dados geográficos sobre o Património classificado e em vias de classificação de Portugal Continental",
+    "langpor": "Conjunto de dados geográficos sobre o Património classificado e em vias de classificação de Portugal Continental"
+  },
+  "processSteps": [
+    {
+      "descriptionObject": {
+        "default": "Atualização",
+        "langpor": "Atualização"
+      },
+      "date": "2025-11-04T00:00:00+00:00",
+      "source": []
+    }
+  ],
+  "format": [
+    "WFS",
+    "WMS"
+  ],
+  "OrgForDistributionObject": {
+    "default": "Património Cultural, I.P.",
+    "langpor": "Património Cultural, I.P."
+  },
+  "originatorOrgForDistributionObject": {
+    "default": "Património Cultural, I.P.",
+    "langpor": "Património Cultural, I.P."
+  },
+  "contactForDistribution": [
+    {
+      "organisationObject": {
+        "default": "Património Cultural, I.P.",
+        "langpor": "Património Cultural, I.P."
+      },
+      "role": "originator",
+      "email": "geral@patrimoniocultural.gov.pt",
+      "website": "",
+      "logo": "",
+      "individual": "Património Cultural, I.P.",
+      "position": "",
+      "phone": "+351 213614200",
+      "address": "Palácio Nacional da Ajuda, Lisboa, 1349-021, Portugal"
+    }
+  ],
+  "linkUrl": [
+    "https://geo.patrimoniocultural.gov.pt/arcgis/services/PatrimonioClassificadoEmViasClassificacao/Atlas_Patrimonio_Servicos/MapServer/WFSServer?",
+    "https://geo.patrimoniocultural.gov.pt/arcgis/services/PatrimonioClassificadoEmViasClassificacao/Atlas_Patrimonio_Servicos/MapServer/WMSServer?"
+  ],
+  "linkProtocol": [
+    "OGC:WFS-2.0.0-http-get-capabilities",
+    "OGC:WMS-1.3.0-http-get-capabilities"
+  ],
+  "linkUrlProtocolOGCWFS200httpgetcapabilities": "https://geo.patrimoniocultural.gov.pt/arcgis/services/PatrimonioClassificadoEmViasClassificacao/Atlas_Patrimonio_Servicos/MapServer/WFSServer?",
+  "link": [
+    {
+      "hash": "7de2e3955521dd08699ee4673202b33b",
+      "idx": 1,
+      "protocol": "OGC:WFS-2.0.0-http-get-capabilities",
+      "mimeType": "",
+      "urlObject": {
+        "default": "https://geo.patrimoniocultural.gov.pt/arcgis/services/PatrimonioClassificadoEmViasClassificacao/Atlas_Patrimonio_Servicos/MapServer/WFSServer?",
+        "langpor": "https://geo.patrimoniocultural.gov.pt/arcgis/services/PatrimonioClassificadoEmViasClassificacao/Atlas_Patrimonio_Servicos/MapServer/WFSServer?"
+      },
+      "descriptionObject": {
+        "default": "Serviço de descarregamento WFS",
+        "langpor": "Serviço de descarregamento WFS"
+      },
+      "function": "",
+      "applicationProfile": "",
+      "group": 0
+    },
+    {
+      "hash": "b1a0aef71714b9ed1262688c9b95fd4c",
+      "idx": 2,
+      "protocol": "OGC:WMS-1.3.0-http-get-capabilities",
+      "mimeType": "",
+      "urlObject": {
+        "default": "https://geo.patrimoniocultural.gov.pt/arcgis/services/PatrimonioClassificadoEmViasClassificacao/Atlas_Patrimonio_Servicos/MapServer/WMSServer?",
+        "langpor": "https://geo.patrimoniocultural.gov.pt/arcgis/services/PatrimonioClassificadoEmViasClassificacao/Atlas_Patrimonio_Servicos/MapServer/WMSServer?"
+      },
+      "descriptionObject": {
+        "default": "Serviço de visualização WMS",
+        "langpor": "Serviço de visualização WMS"
+      },
+      "function": "",
+      "applicationProfile": "",
+      "group": 0
+    }
+  ],
+  "linkUrlProtocolOGCWMS130httpgetcapabilities": "https://geo.patrimoniocultural.gov.pt/arcgis/services/PatrimonioClassificadoEmViasClassificacao/Atlas_Patrimonio_Servicos/MapServer/WMSServer?",
+  "recordGroup": "e161388f-dca4-4d8c-bfcf-1725e144f7bb",
+  "recordOwner": "admin admin",
+  "uuid": "e161388f-dca4-4d8c-bfcf-1725e144f7bb",
+  "harvesterUuid": "0e20518b-3811-438b-852a-03c80b428316",
+  "displayOrder": "0",
+  "groupPublishedId": "1",
+  "popularity": 55,
+  "userinfo": "admin|admin|admin|Administrator",
+  "groupPublished": "all",
+  "isPublishedToAll": "true",
+  "record": "record",
+  "draft": "n",
+  "changeDate": "2026-10-29T00:00:00Z",
+  "id": "16609",
+  "createDate": "2025-11-17T00:00:00Z",
+  "isPublishedToIntranet": "false",
+  "owner": "1",
+  "groupOwner": "2",
+  "logo": "/images/logos/0e20518b-3811-438b-852a-03c80b428316.png",
+  "hasxlinks": "false",
+  "featureOfRecord": "record",
+  "isPublishedToGuest": "false",
+  "extra": "null",
+  "documentStandard": "iso19139",
+  "valid": "-1",
+  "isTemplate": "n",
+  "rating": "0",
+  "isHarvested": "true",
+  "userSavedCount": "0",
+  "sourceCatalogue": "0e20518b-3811-438b-852a-03c80b428316"
+}

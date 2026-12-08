@@ -1,0 +1,612 @@
+
+  <!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+  <html xmlns="http://www.w3.org/1999/xhtml" lang="pt">
+  <head><meta http-equiv="Content-Type" content="text/html; charset=utf-8" /><meta http-equiv="Content-Style-Type" content="text/css" /><meta http-equiv="Content-Script-Type" content="type" /><title>
+	Plano Diretor Municipal
+</title>
+  <meta name="title" content="Plano Diretor Municipal" />
+  <meta name="description" content="Plano Diretor Municipal" />
+  <meta name="keywords" content="PDM, Plano Diretor Municipal" />
+    
+  <!--MetaTags OG Facebook-->
+  <meta property="og:title" content="Plano Diretor Municipal" /><meta property="og:url" content="http://www.cm-idanhanova.pt/areas/urbanismo-e-planeamento/pdm.aspx" /><meta property="og:description" content="Áreas de Intervenção" /><meta property="og:image" content="http://www.cm-idanhanova.pt/css/site/img/logo.png" />
+    
+  <!-- FIM FONTE GOOGLE -->  
+  <link rel="ICON" href="/favicon.ico" />
+    
+  <!-- CSS-->
+  <link rel="stylesheet" href="/css/estilos_editor.css" type="text/css" media="screen" /><link rel="stylesheet" href="/css/site/css/site.css?v=1.1" type="text/css" media="screen" /><link rel="stylesheet" href="/css/site/css/menus.css" type="text/css" media="screen" /><link rel="stylesheet" href="/css/site/css/forms.css" type="text/css" media="screen" /><link rel="stylesheet" href="/css/site/css/galeria.css" type="text/css" media="screen" /><link rel="stylesheet" href="/css/site/css/colorbox.css" type="text/css" media="screen" /><link rel="stylesheet" href="/css/site/css/formee-structure.css" type="text/css" media="screen" /><link rel="stylesheet" href="/css/site/css/formee-style.css" type="text/css" media="screen" />  
+  
+  
+  <!--SCRIPTS-->
+  <script type="text/javascript" src="https://ajax.googleapis.com/ajax/libs/jquery/1.6.1/jquery.min.js"></script>
+  <script type="text/javascript" src="/scripts/site/jquery.clearfield.packed.js"></script>
+  <script type="text/javascript" src="/scripts/site/jquery.accordion.source.js"></script>
+  <!--<script type="text/javascript" src="/scripts/site/jquery.infieldlabel.min.js"></script>-->
+  <script type="text/javascript" src="/scripts/site/equalheight.js"></script>       
+  <script type="text/javascript" src="/scripts/site/jquery.colorbox.js"></script>     
+  <script type="text/javascript">
+    function GetClickPT (event){
+      document.location.href = '/resultados-da-pesquisa.aspx?search=' + document.getElementById('Search').value;   
+    }
+  </script>
+  <script type="text/javascript" src="/scripts/site/jquery.cookie-1.3.1.js"></script>		
+  <script type="text/javascript" src="/scripts/site/netsigma.js"></script>
+    
+  <!-- GOOGLE ANALYTICS -->
+     <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-FKM276RR2X"></script>
+    <script> window.dataLayer = window.dataLayer || []; function gtag(){dataLayer.push(arguments);} gtag('js', new Date()); gtag('config', 'G-FKM276RR2X'); </script>
+  <!-- FIM GOOGLE ANALYTICS -->
+  
+  <!-- Go to www.addthis.com/dashboard to customize your tools -->
+  <script type="text/javascript" src="//s7.addthis.com/js/300/addthis_widget.js#pubid=ra-562a40a19a17502b" async="async"></script>
+  
+</head>
+<body style="background: #EFEFEF url(/media/133767/sam.jpg) no-repeat center top;">
+<div class="wgt-cookies jq_cookies_msg" style="display: none;">
+    <div class="content-wgt-cookies">
+      <div class="msg_cookies">
+		<p><span>Este website utiliza cookies que facilitam a navegação, o registo e a recolha de dados estatísticos.<br /></span><span>A informação armazenada nos cookies é utilizada exclusivamente pelo nosso website</span><span>. </span><span>Ao navegar com os cookies ativos consente a sua utilização.</span></p>
+      </div>
+      <div class="opt_cookies">
+        <a href="/politica-de-cookies.aspx">Saber mais</a>
+        <a href="#" class="jq_cookies_close">Aceitar Cookies</a>
+      </div>      
+    </div>
+  </div>
+<form method="post" action="/areas/urbanismo-e-planeamento/pdm.aspx" id="Form_AspNet">
+<div class="aspNetHidden">
+<input type="hidden" name="__VIEWSTATE" id="__VIEWSTATE" value="/wEPDwUENTM4MWRkp92YCR5XRYS00PPm0N4IONTjPollwybqxRzBN6t0KW0=" />
+</div>
+
+
+<script type="text/javascript">
+//<![CDATA[
+var __cultureInfo = {"name":"pt-PT","numberFormat":{"CurrencyDecimalDigits":2,"CurrencyDecimalSeparator":",","IsReadOnly":false,"CurrencyGroupSizes":[3],"NumberGroupSizes":[3],"PercentGroupSizes":[3],"CurrencyGroupSeparator":" ","CurrencySymbol":"€","NaNSymbol":"NaN","CurrencyNegativePattern":8,"NumberNegativePattern":1,"PercentPositivePattern":1,"PercentNegativePattern":1,"NegativeInfinitySymbol":"-∞","NegativeSign":"-","NumberDecimalDigits":2,"NumberDecimalSeparator":",","NumberGroupSeparator":" ","CurrencyPositivePattern":3,"PositiveInfinitySymbol":"∞","PositiveSign":"+","PercentDecimalDigits":2,"PercentDecimalSeparator":",","PercentGroupSeparator":" ","PercentSymbol":"%","PerMilleSymbol":"‰","NativeDigits":["0","1","2","3","4","5","6","7","8","9"],"DigitSubstitution":1},"dateTimeFormat":{"AMDesignator":"","Calendar":{"MinSupportedDateTime":"\/Date(-62135596800000)\/","MaxSupportedDateTime":"\/Date(253402300799999)\/","AlgorithmType":1,"CalendarType":1,"Eras":[1],"TwoDigitYearMax":2029,"IsReadOnly":false},"DateSeparator":"/","FirstDayOfWeek":0,"CalendarWeekRule":2,"FullDateTimePattern":"d\u0027 de \u0027MMMM\u0027 de \u0027yyyy HH:mm:ss","LongDatePattern":"d\u0027 de \u0027MMMM\u0027 de \u0027yyyy","LongTimePattern":"HH:mm:ss","MonthDayPattern":"d \u0027de\u0027 MMMM","PMDesignator":"","RFC1123Pattern":"ddd, dd MMM yyyy HH\u0027:\u0027mm\u0027:\u0027ss \u0027GMT\u0027","ShortDatePattern":"dd/MM/yyyy","ShortTimePattern":"HH:mm","SortableDateTimePattern":"yyyy\u0027-\u0027MM\u0027-\u0027dd\u0027T\u0027HH\u0027:\u0027mm\u0027:\u0027ss","TimeSeparator":":","UniversalSortableDateTimePattern":"yyyy\u0027-\u0027MM\u0027-\u0027dd HH\u0027:\u0027mm\u0027:\u0027ss\u0027Z\u0027","YearMonthPattern":"MMMM\u0027 de \u0027yyyy","AbbreviatedDayNames":["dom","seg","ter","qua","qui","sex","sáb"],"ShortestDayNames":["D","S","T","Q","Q","S","S"],"DayNames":["domingo","segunda-feira","terça-feira","quarta-feira","quinta-feira","sexta-feira","sábado"],"AbbreviatedMonthNames":["jan","fev","mar","abr","mai","jun","jul","ago","set","out","nov","dez",""],"MonthNames":["janeiro","fevereiro","março","abril","maio","junho","julho","agosto","setembro","outubro","novembro","dezembro",""],"IsReadOnly":false,"NativeCalendarName":"Calendário gregoriano","AbbreviatedMonthGenitiveNames":["jan","fev","mar","abr","mai","jun","jul","ago","set","out","nov","dez",""],"MonthGenitiveNames":["janeiro","fevereiro","março","abril","maio","junho","julho","agosto","setembro","outubro","novembro","dezembro",""]},"eras":[1,"d.C.",null,0]};//]]>
+</script>
+
+<script src="/ScriptResource.axd?d=W3xjtxodWWv7aXeeAPUQ3GjMdP6mJqYs0rWnz55EREzinQcpYUK1A-47JUiTOunFonST4KVqA7QlQwjUdj6aNrqekpyHBYmF_rJ_TWmAZdCOtysk03_A7ACy33lZTAbnoft7LeyyT1aWwZc7PDpQRF99II3NE_VBdexIdWw2mwQ1&amp;t=ffffffffc820c398" type="text/javascript"></script>
+
+  <div id="container_wrapper">
+    <!-- WRAPPER -->
+    <div id="wrapper">
+      <div id="bg_container_topin">
+        <div id="container_top">
+          <div id="logo">                               
+            <a href="/" title="Logo Município de Idanha a Nova">
+              <img src="/css/site/img/logo.png" width="125" height="100" alt="Logo Município de Idanha a Nova" />
+            </a>    
+            <h1>Logo Município de Idanha a Nova</h1>
+          </div>
+          <div id="topContent">
+            <div id="redes_sociais">
+              <!--<a target="_blank" href="/" title="Canal Youtube Município de Idanha a Nova">
+                <img src="/css/site/img/youtube.png" width="31" height="31" alt="Logo Município de Idanha a Nova" />
+              </a>-->
+              <a target="_blank" href="https://www.facebook.com/pages/Idanha-a-Nova/109945719028308" title="Facebook do Município de Idanha a Nova">
+                <img src="/css/site/img/facebook.png" width="31" height="31" alt="Logo Município de Idanha a Nova" />
+              </a>
+              <!--<a target="_blank" href="/" title="Twitter do Município de Idanha a Nova">
+                <img src="/css/site/img/twitter.png" width="31" height="31" alt="Logo Município de Idanha a Nova" />
+              </a>-->
+            </div>            
+            <div class="search">
+              <label for="Search">Pesquisar...</label>
+              <input name="Search" id="Search" type="text" value="Pesquisar..." class="clearField" />
+              <input name="pesquisar" type="button" onclick="GetClickPT (event);" />
+              <input name="pesquisar" type="submit" class="esconde"/>
+            </div>       
+            <div id="menu_topo">
+              
+         | 
+        <a title="Newsletter" href="http://mkt.cm-idanhanova.pt/w/1eie3QV3ecinKCjXw9lSe17758169e!uid?egu=tv51twokfyk6oju9" target="_blank">Newsletter</a>
+         | 
+        <a title="Contactos" href="/contactos.aspx" target="_self">Contactos</a>
+         | 
+        <a title="Projetos Cofinanciados" href="/projetos-cofinanciados.aspx" target="_self">Projetos Cofinanciados</a>
+      |
+     
+            </div>
+          </div>
+          <div id="menu">
+            <div id="menu_list"><ul id="navmenu"><li><a title="Menu Principal -  - Institucional - 1" href="/institucional.aspx" target="_self" style="" onclick="" onkeypress="">Institucional</a><ul class="leftList"><li><a title="Menu Principal - Institucional - Assembleia Municipal - 1" href="/institucional/assembleia-municipal.aspx" target="_self" style="" onclick="" onkeypress="">Assembleia Municipal</a></li><li><a title="Menu Principal - Institucional - Câmara Municipal - 2" href="/institucional/camara-municipal.aspx" target="_self" style="" onclick="" onkeypress="">Câmara Municipal</a></li><li><a title="Menu Principal - Institucional - Freguesias - 3" href="/institucional/freguesias.aspx" target="_self" style="" onclick="" onkeypress="">Freguesias</a><ul><li><a title="Menu Principal - Freguesias - Juntas de Freguesia - 1" href="/institucional/freguesias/juntas_de_freguesia.aspx" target="_self" style="" onclick="" onkeypress="">Juntas de Freguesia</a></li><li><a title="Menu Principal - Freguesias - Contratos Interadministrativos - 2" href="/institucional/freguesias/contratos_interadministrativos.aspx" target="_self" style="" onclick="" onkeypress="">Contratos Interadministrativos</a></li></ul></li><li><a title="Menu Principal - Institucional - Heráldica - 4" href="/institucional/heraldica.aspx" target="_self" style="" onclick="" onkeypress="">Heráldica</a></li><li><a title="Menu Principal - Institucional - Cooperação - 5" href="/institucional/cooperacao.aspx" target="_self" style="" onclick="" onkeypress="">Cooperação</a><ul><li><a title="Menu Principal - Cooperação - CIMBB - 1" href="https://www.cimbb.pt/" target="_blank" style="" onclick="" onkeypress="">CIMBB</a></li><li><a title="Menu Principal - Cooperação - Geopark Naturtejo - 2" href="http://naturtejo.com/" target="_blank" style="" onclick="" onkeypress="">Geopark Naturtejo</a><ul><li><a title="Menu Principal - Geopark Naturtejo - Website Oficial - 1" href="http://naturtejo.com/" target="_blank" style="" onclick="" onkeypress="">Website Oficial</a></li><li><a title="Menu Principal - Geopark Naturtejo - Geonaturescola - 2" href="http://geonaturescola.com/" target="_blank" style="" onclick="" onkeypress="">Geonaturescola</a></li></ul></li><li><a title="Menu Principal - Cooperação - Aldeias Históricas de Portugal - 3" href="http://www.aldeiashistoricasdeportugal.com/" target="_blank" style="" onclick="" onkeypress="">Aldeias Históricas de Portugal</a></li><li><a title="Menu Principal - Cooperação - Projeto Oralidades - 4" href="http://dnn.cm-evora.pt/oralities/Projecto/tabid/40/language/pt-PT/Default.aspx" target="_blank" style="" onclick="" onkeypress="">Projeto Oralidades</a></li><li><a title="Menu Principal - Cooperação - Por Terras Raianas - 5" href="http://www.porterrasraianas.com/" target="_blank" style="" onclick="" onkeypress="">Por Terras Raianas</a></li><li><a title="Menu Principal - Cooperação - PROVERE AHP - VALORIZAÇÃO O PATRIMÓNIO JUDAICO - 6" href="http://provere.aldeiashistoricasdeportugal.com/" target="_blank" style="" onclick="" onkeypress="">PROVERE AHP - VALORIZAÇÃO O PATRIMÓNIO JUDAICO</a></li><li><a title="Menu Principal - Cooperação - Associação La Raya - A Raia - 7" href="http://www.laraya-araia.org/index.php" target="_blank" style="" onclick="" onkeypress="">Associação La Raya - A Raia</a></li><li><a title="Menu Principal - Cooperação - Rede Avec - 8" href="http://www.avecnet.net/" target="_blank" style="" onclick="" onkeypress="">Rede Avec</a></li><li><a title="Menu Principal - Cooperação - Centro Municipal de Cultura e Desenvolvimento - 9" href="http://www.cmcd.pt/" target="_blank" style="" onclick="" onkeypress="">Centro Municipal de Cultura e Desenvolvimento</a></li></ul></li><li><a title="Menu Principal - Institucional - Finanças Locais - 6" href="/institucional/financas-locais.aspx" target="_self" style="" onclick="" onkeypress="">Finanças Locais</a><ul><li><a title="Menu Principal - Finanças Locais - Documentos Previsonais - 1" href="/institucional/financas-locais/documentos-previsionais.aspx" target="_self" style="" onclick="" onkeypress="">Documentos Previsonais</a><ul><li><a title="Menu Principal - Documentos Previsonais - Orçamento e Grandes Opções do Plano 2026 - 1" href="/institucional/financas-locais/documentos-previsionais/26ogop_cmin.aspx" target="_self" style="" onclick="" onkeypress="">Orçamento e Grandes Opções do Plano 2026</a></li><li><a title="Menu Principal - Documentos Previsonais - Orçamento e Grandes Opções do Plano 2025 - 2" href="/institucional/financas-locais/documentos-previsionais/25ogop_cmin.aspx" target="_self" style="" onclick="" onkeypress="">Orçamento e Grandes Opções do Plano 2025</a></li><li><a title="Menu Principal - Documentos Previsonais - Orçamento e Grandes Opções do Plano 2024 - 3" href="/institucional/financas-locais/documentos-previsionais/ogop24_cmin.aspx" target="_self" style="" onclick="" onkeypress="">Orçamento e Grandes Opções do Plano 2024</a></li><li><a title="Menu Principal - Documentos Previsonais - Orçamento e Grandes Opções do Plano 2023 - 4" href="/institucional/financas-locais/documentos-previsionais/ogop_cmin_23.aspx" target="_self" style="" onclick="" onkeypress="">Orçamento e Grandes Opções do Plano 2023</a></li><li><a title="Menu Principal - Documentos Previsonais - Orçamento e Grandes Opções do Plano 2022 - 5" href="/institucional/financas-locais/documentos-previsionais/o_g_o_p_22.aspx" target="_self" style="" onclick="" onkeypress="">Orçamento e Grandes Opções do Plano 2022</a></li><li><a title="Menu Principal - Documentos Previsonais - Orçamento e Grandes Opções do Plano 2021 - 6" href="/institucional/financas-locais/documentos-previsionais/ogop_2021_cmin.aspx" target="_self" style="" onclick="" onkeypress="">Orçamento e Grandes Opções do Plano 2021</a></li><li><a title="Menu Principal - Documentos Previsonais - OGOP 2020 - Proposta - 7" href="/institucional/financas-locais/documentos-previsionais/ogop_2020.aspx" target="_self" style="" onclick="" onkeypress="">OGOP 2020 - Proposta</a></li><li><a title="Menu Principal - Documentos Previsonais - Orçamento e Grandes Opções do Plano 2019 - 8" href="/institucional/financas-locais/documentos-previsionais/o2g0o1p9.aspx" target="_self" style="" onclick="" onkeypress="">Orçamento e Grandes Opções do Plano 2019</a></li><li><a title="Menu Principal - Documentos Previsonais - Orçamento e Grandes Opções do Plano 2018 - 9" href="/institucional/financas-locais/documentos-previsionais/2018.aspx" target="_self" style="" onclick="" onkeypress="">Orçamento e Grandes Opções do Plano 2018</a></li><li><a title="Menu Principal - Documentos Previsonais - Orçamento e Grandes Opções do Plano 2017 - 10" href="/institucional/financas-locais/documentos-previsionais/2017.aspx" target="_self" style="" onclick="" onkeypress="">Orçamento e Grandes Opções do Plano 2017</a></li></ul></li><li><a title="Menu Principal - Finanças Locais - Prestação de Contas - 2" href="/institucional/financas-locais/prestacao-de-contas.aspx" target="_self" style="" onclick="" onkeypress="">Prestação de Contas</a><ul><li><a title="Menu Principal - Prestação de Contas - Relatório e Contas 2024 - 1" href="/institucional/financas-locais/prestacao-de-contas/2024_rc.aspx" target="_self" style="" onclick="" onkeypress="">Relatório e Contas 2024</a></li><li><a title="Menu Principal - Prestação de Contas - Relatório e Contas 2023 - 2" href="/institucional/financas-locais/prestacao-de-contas/rc2023.aspx" target="_self" style="" onclick="" onkeypress="">Relatório e Contas 2023</a></li><li><a title="Menu Principal - Prestação de Contas - Relatório e Contas 2022 - 3" href="/institucional/financas-locais/prestacao-de-contas/rc2022.aspx" target="_self" style="" onclick="" onkeypress="">Relatório e Contas 2022</a></li><li><a title="Menu Principal - Prestação de Contas - Relatório e Contas 2021 - 4" href="/institucional/financas-locais/prestacao-de-contas/rc2021cmin.aspx" target="_self" style="" onclick="" onkeypress="">Relatório e Contas 2021</a></li><li><a title="Menu Principal - Prestação de Contas - Relatório e Contas 2020 - 5" href="/institucional/financas-locais/prestacao-de-contas/2020rcidn.aspx" target="_self" style="" onclick="" onkeypress="">Relatório e Contas 2020</a></li><li><a title="Menu Principal - Prestação de Contas - Relatório e Contas 2019 - 6" href="/institucional/financas-locais/prestacao-de-contas/contas2019.aspx" target="_self" style="" onclick="" onkeypress="">Relatório e Contas 2019</a></li><li><a title="Menu Principal - Prestação de Contas - Relatório e Contas 2018 - 7" href="/institucional/financas-locais/prestacao-de-contas/rc2018idn.aspx" target="_self" style="" onclick="" onkeypress="">Relatório e Contas 2018</a></li><li><a title="Menu Principal - Prestação de Contas - Relatório e Contas 2017 - 8" href="/institucional/financas-locais/prestacao-de-contas/rc2017.aspx" target="_self" style="" onclick="" onkeypress="">Relatório e Contas 2017</a></li><li><a title="Menu Principal - Prestação de Contas - Relatório e Contas 2025 - 9" href="/institucional/financas-locais/prestacao-de-contas/2025_rc.aspx" target="_self" style="" onclick="" onkeypress="">Relatório e Contas 2025</a></li></ul></li><li><a title="Menu Principal - Finanças Locais - Património Municipal - 3" href="/institucional/financas-locais/patrimonio.aspx" target="_self" style="" onclick="" onkeypress="">Património Municipal</a></li><li><a title="Menu Principal - Finanças Locais - Protocolos - 4" href="/institucional/financas-locais/protocolos.aspx" target="_self" style="" onclick="" onkeypress="">Protocolos</a></li><li><a title="Menu Principal - Finanças Locais - Contratação Pública - 5" href="/institucional/financas-locais/contratacao-publica.aspx" target="_self" style="" onclick="" onkeypress="">Contratação Pública</a></li><li><a title="Menu Principal - Finanças Locais - Norma de Controlo Interno - 6" href="/institucional/financas-locais/norma-de-controlo-interno.aspx" target="_self" style="" onclick="" onkeypress="">Norma de Controlo Interno</a></li><li><a title="Menu Principal - Finanças Locais - Subvenções Públicas - 7" href="/institucional/financas-locais/subvencoes_publicas.aspx" target="_self" style="" onclick="" onkeypress="">Subvenções Públicas</a></li></ul></li><li><a title="Menu Principal - Institucional - Índice Transparência Municipal - 7" href="/institucional/itm.aspx" target="_self" style="" onclick="" onkeypress="">Índice Transparência Municipal</a></li><li><a title="Menu Principal - Institucional - Programa REVIVE - 8" href="/institucional/programa-revive.aspx" target="_self" style="" onclick="" onkeypress="">Programa REVIVE</a><ul><li><a title="Menu Principal - Programa REVIVE - Hotel do Templo - 1" href="http://www.idanha.pt/institucional/concursos_publicos/hotel_do_templo/" target="_blank" style="" onclick="" onkeypress="">Hotel do Templo</a></li></ul></li><li><a title="Menu Principal - Institucional - Gestão de Riscos de Corrupção e Infrações Conexas - 9" href="/institucional/gestao-de-riscos-de-corrupcao-e-infracoes-conexas.aspx" target="_self" style="" onclick="" onkeypress="">Gestão de Riscos de Corrupção e Infrações Conexas</a></li><li><a title="Menu Principal - Institucional - Código de Conduta - 10" href="/institucional/codigo_conduta.aspx" target="_self" style="" onclick="" onkeypress="">Código de Conduta</a></li><li><a title="Menu Principal - Institucional - Canal da Denúncia - 11" href="https://denuncias.cm-idanhanova.pt/" target="_blank" style="" onclick="" onkeypress="">Canal da Denúncia</a></li><li><a title="Menu Principal - Institucional - Relatório Estatuto do Direito de Oposição - 12" href="/institucional/relatorio-estatuto-do-direito-de-oposicao.aspx" target="_self" style="" onclick="" onkeypress="">Relatório Estatuto do Direito de Oposição</a></li></ul></li><li><a title="Menu Principal -  - Freguesias - 2" href="/freguesias.aspx" target="_self" style="" onclick="" onkeypress="">Freguesias</a><ul class="leftList"><li><a title="Menu Principal - Freguesias - Alcafozes - 1" href="/freguesias/alcafozes.aspx" target="_self" style="" onclick="" onkeypress="">Alcafozes</a></li><li><a title="Menu Principal - Freguesias - Aldeia de Santa Margarida - 2" href="/freguesias/aldeia-de-santa-margarida.aspx" target="_self" style="" onclick="" onkeypress="">Aldeia de Santa Margarida</a></li><li><a title="Menu Principal - Freguesias - Idanha-a-Nova - 3" href="/freguesias/idanha-a-nova.aspx" target="_self" style="" onclick="" onkeypress="">Idanha-a-Nova</a></li><li><a title="Menu Principal - Freguesias - Idanha-a-Velha - 4" href="/freguesias/idanha-a-velha.aspx" target="_self" style="" onclick="" onkeypress="">Idanha-a-Velha</a></li><li><a title="Menu Principal - Freguesias - Ladoeiro - 5" href="/freguesias/ladoeiro.aspx" target="_self" style="" onclick="" onkeypress="">Ladoeiro</a></li><li><a title="Menu Principal - Freguesias - Medelim - 6" href="/freguesias/medelim.aspx" target="_self" style="" onclick="" onkeypress="">Medelim</a></li><li><a title="Menu Principal - Freguesias - Monfortinho - 7" href="/freguesias/monfortinho.aspx" target="_self" style="" onclick="" onkeypress="">Monfortinho</a></li><li><a title="Menu Principal - Freguesias - Monsanto - 8" href="/freguesias/monsanto.aspx" target="_self" style="" onclick="" onkeypress="">Monsanto</a></li><li><a title="Menu Principal - Freguesias - Oledo - 9" href="/freguesias/oledo.aspx" target="_self" style="" onclick="" onkeypress="">Oledo</a></li><li><a title="Menu Principal - Freguesias - Penha Garcia - 10" href="/freguesias/penha-garcia.aspx" target="_self" style="" onclick="" onkeypress="">Penha Garcia</a></li><li><a title="Menu Principal - Freguesias - Proença-a-Velha - 11" href="/freguesias/proenca-a-velha.aspx" target="_self" style="" onclick="" onkeypress="">Proença-a-Velha</a></li><li><a title="Menu Principal - Freguesias - Rosmaninhal - 12" href="/freguesias/rosmaninhal.aspx" target="_self" style="" onclick="" onkeypress="">Rosmaninhal</a></li><li><a title="Menu Principal - Freguesias - Salvaterra do Extremo - 13" href="/freguesias/salvaterra-do-extremo.aspx" target="_self" style="" onclick="" onkeypress="">Salvaterra do Extremo</a></li><li><a title="Menu Principal - Freguesias - São Miguel D´Acha - 14" href="/freguesias/sao-miguel-d-acha.aspx" target="_self" style="" onclick="" onkeypress="">São Miguel D´Acha</a></li><li><a title="Menu Principal - Freguesias - Segura - 15" href="/freguesias/segura.aspx" target="_self" style="" onclick="" onkeypress="">Segura</a></li><li><a title="Menu Principal - Freguesias - Toulões - 16" href="/freguesias/touloes.aspx" target="_self" style="" onclick="" onkeypress="">Toulões</a></li><li><a title="Menu Principal - Freguesias - Zebreira - 17" href="/freguesias/zebreira.aspx" target="_self" style="" onclick="" onkeypress="">Zebreira</a></li></ul></li><li><a title="Menu Principal -  - Áreas de Intervenção - 3" class="hoverlink" href="/areas.aspx" target="_self" style="" onclick="" onkeypress="">Áreas de Intervenção</a><ul class="leftList"><li><a title="Menu Principal - Áreas de Intervenção - Ação Social e Saúde - 1" href="http://www.cm-idanhanova.pt/gass/index.html" target="_blank" style="" onclick="" onkeypress="">Ação Social e Saúde</a><ul><li><a title="Menu Principal - Ação Social e Saúde - Rede Social de Idanha-a-Nova - 1" href="/areas/acao-social-e-saude/rede_social.aspx" target="_self" style="" onclick="" onkeypress="">Rede Social de Idanha-a-Nova</a></li><li><a title="Menu Principal - Ação Social e Saúde - Radar Social - 2" href="/areas/acao-social-e-saude/radar-social.aspx" target="_self" style="" onclick="" onkeypress="">Radar Social</a></li></ul></li><li><a title="Menu Principal - Áreas de Intervenção - Comissão de Protecção de Criancas e Jovens - 2" href="/areas/comissao-de-proteccao-de-criancas-e-jovens.aspx" target="_self" style="" onclick="" onkeypress="">Comissão de Protecção de Criancas e Jovens</a><ul><li><a title="Menu Principal - Comissão de Protecção de Criancas e Jovens - Galeria de Imagens CPCJ - 1" href="/areas/comissao-de-proteccao-de-criancas-e-jovens/galeria-imagens-cpcj.aspx" target="_self" style="" onclick="" onkeypress="">Galeria de Imagens CPCJ</a></li></ul></li><li><a title="Menu Principal - Áreas de Intervenção - Educação - 3" href="/areas/educacao.aspx" target="_self" style="" onclick="" onkeypress="">Educação</a><ul><li><a title="Menu Principal - Educação - Cartão Escolar Municipal - 1" href="/areas/educacao/cartao_escolar.aspx" target="_self" style="" onclick="" onkeypress="">Cartão Escolar Municipal</a></li><li><a title="Menu Principal - Educação - Passe Jovem - 2" href="/areas/educacao/passe-jovem.aspx" target="_self" style="" onclick="" onkeypress="">Passe Jovem</a></li><li><a title="Menu Principal - Educação - Rede Educativa do Concelho de Idanha-a-Nova - 3" href="/areas/educacao/rede-educativa.aspx" target="_self" style="" onclick="" onkeypress="">Rede Educativa do Concelho de Idanha-a-Nova</a></li><li><a title="Menu Principal - Educação - Projeto Educativo das Creches Municipais - Idanha+Bebé - 4" href="http://www.cm-idanhanova.pt/media/333427/Projeto%20Educativo.pdf" target="_blank" style="" onclick="" onkeypress="">Projeto Educativo das Creches Municipais - Idanha+Bebé</a></li><li><a title="Menu Principal - Educação - Carta Educativa - 5" href="/areas/educacao/carta-educativa.aspx" target="_self" style="" onclick="" onkeypress="">Carta Educativa</a></li><li><a title="Menu Principal - Educação - Componente de Apoio à Família (CAF) e Atividades de Animação e Apoio à Família (AAAF) - 6" href="/areas/educacao/componente_apoio_familia.aspx" target="_self" style="" onclick="" onkeypress="">Componente de Apoio à Família (CAF) e Atividades de Animação e Apoio à Família (AAAF)</a></li><li><a title="Menu Principal - Educação - Atividades de Enriquecimento Curricular  - 7" href="/areas/educacao/atividades_enriquecimento_curricular.aspx" target="_self" style="" onclick="" onkeypress="">Atividades de Enriquecimento Curricular </a></li><li><a title="Menu Principal - Educação - Academia Explorar e Aprender - 8" href="https://explorareaprenderidn.blogspot.com/" target="_blank" style="" onclick="" onkeypress="">Academia Explorar e Aprender</a></li><li><a title="Menu Principal - Educação - Mediadores municipais e interculturais - 9" href="/areas/educacao/mediadores.aspx" target="_self" style="" onclick="" onkeypress="">Mediadores municipais e interculturais</a></li><li><a title="Menu Principal - Educação - Quinta de Ciência Viva para a Agricultura Biológica - 10" href="/areas/educacao/quinta_ciencia_viva.aspx" target="_self" style="" onclick="" onkeypress="">Quinta de Ciência Viva para a Agricultura Biológica</a></li></ul></li><li><a title="Menu Principal - Áreas de Intervenção - Cultura - 4" href="/areas/cultura.aspx" target="_self" style="" onclick="" onkeypress="">Cultura</a><ul><li><a title="Menu Principal - Cultura - Biblioteca Municipal - 1" href="http://www.cm-idanhanova.pt/biblioteca_municipal/default.asp" target="_blank" style="" onclick="" onkeypress="">Biblioteca Municipal</a></li><li><a title="Menu Principal - Cultura - Centro Cultural Raiano - 2" href="/areas/cultura/centro-cultural-raiano.aspx" target="_self" style="" onclick="" onkeypress="">Centro Cultural Raiano</a><ul><li><a title="Menu Principal - Centro Cultural Raiano - Exposições - 1" href="/areas/cultura/centro-cultural-raiano/exposicoes.aspx" target="_self" style="" onclick="" onkeypress="">Exposições</a></li><li><a title="Menu Principal - Centro Cultural Raiano - Auditório - 2" href="/areas/cultura/centro-cultural-raiano/auditorio.aspx" target="_self" style="" onclick="" onkeypress="">Auditório</a></li><li><a title="Menu Principal - Centro Cultural Raiano - Sala Polivalente - 3" href="/areas/cultura/centro-cultural-raiano/polivalente.aspx" target="_self" style="" onclick="" onkeypress="">Sala Polivalente</a></li><li><a title="Menu Principal - Centro Cultural Raiano - Auditório Exterior - 4" href="/areas/cultura/centro-cultural-raiano/auditorio-exterior.aspx" target="_self" style="" onclick="" onkeypress="">Auditório Exterior</a></li></ul></li><li><a title="Menu Principal - Cultura - Centro de Artes Tradicionais - 3" href="/areas/cultura/centro-de-artes-tradicionais.aspx" target="_self" style="" onclick="" onkeypress="">Centro de Artes Tradicionais</a></li><li><a title="Menu Principal - Cultura - Forum Cultural - 4" href="/areas/cultura/forum-cultural.aspx" target="_self" style="" onclick="" onkeypress="">Forum Cultural</a></li><li><a title="Menu Principal - Cultura - Residencias Artisticas - 5" href="/areas/cultura/residencias-artisticas.aspx" target="_self" style="" onclick="" onkeypress="">Residencias Artisticas</a></li></ul></li><li><a title="Menu Principal - Áreas de Intervenção - Desporto - 5" href="/areas/desporto.aspx" target="_self" style="" onclick="" onkeypress="">Desporto</a><ul><li><a title="Menu Principal - Desporto - Piscinas Municipais - Época Desportiva 2026/2027 - 1" href="/areas/desporto/piscinas-municipais-epoca-desportiva-20262027.aspx" target="_self" style="" onclick="" onkeypress="">Piscinas Municipais - Época Desportiva 2026/2027</a></li></ul></li><li><a title="Menu Principal - Áreas de Intervenção - Protecção Civil - 6" href="/areas/proteccao-civil.aspx" target="_self" style="" onclick="" onkeypress="">Protecção Civil</a></li><li><a title="Menu Principal - Áreas de Intervenção - Transportes e Mobilidade - 7" href="/areas/transportes_mobilidade.aspx" target="_self" style="" onclick="" onkeypress="">Transportes e Mobilidade</a><ul><li><a title="Menu Principal - Transportes e Mobilidade - Terminal Rodoviário - 1" href="/areas/transportes_mobilidade/terminal-rodoviário.aspx" target="_self" style="" onclick="" onkeypress="">Terminal Rodoviário</a></li><li><a title="Menu Principal - Transportes e Mobilidade - Transportes - 2" href="https://www.idanha.pt/institucional/transportes/" target="_blank" style="" onclick="" onkeypress="">Transportes</a></li></ul></li><li><a title="Menu Principal - Áreas de Intervenção - Ambiente e Gestão de Resíduos - 8" href="/areas/ambiente-e-gestao-de-residuos.aspx" target="_self" style="" onclick="" onkeypress="">Ambiente e Gestão de Resíduos</a><ul><li><a title="Menu Principal - Ambiente e Gestão de Resíduos - Águas e Saneamento Básico  - 1" href="/areas/ambiente-e-gestao-de-residuos/agua_saneamento.aspx" target="_self" style="" onclick="" onkeypress="">Águas e Saneamento Básico </a></li><li><a title="Menu Principal - Ambiente e Gestão de Resíduos - Qualidade da Água - 2" href="/areas/ambiente-e-gestao-de-residuos/qualidade-da-agua.aspx" target="_self" style="" onclick="" onkeypress="">Qualidade da Água</a></li><li><a title="Menu Principal - Ambiente e Gestão de Resíduos - Recolha de Biorresíduos - 3" href="/areas/ambiente-e-gestao-de-residuos/recolha_bio_residuos.aspx" target="_self" style="" onclick="" onkeypress="">Recolha de Biorresíduos</a></li><li><a title="Menu Principal - Ambiente e Gestão de Resíduos - Intervenções da Rede de Abastecimento de Água - 4" href="/areas/ambiente-e-gestao-de-residuos/intervenções-na-rede.aspx" target="_self" style="" onclick="" onkeypress="">Intervenções da Rede de Abastecimento de Água</a></li><li><a title="Menu Principal - Ambiente e Gestão de Resíduos - Sistema Municipal de Compostagem - 5" href="/areas/ambiente-e-gestao-de-residuos/compostagem-doméstica.aspx" target="_self" style="" onclick="" onkeypress="">Sistema Municipal de Compostagem</a></li><li><a title="Menu Principal - Ambiente e Gestão de Resíduos - Plano de manutenção dos reservatórios de água - 6" href="/areas/ambiente-e-gestao-de-residuos/reservatórios.aspx" target="_self" style="" onclick="" onkeypress="">Plano de manutenção dos reservatórios de água</a></li></ul></li><li><a title="Menu Principal - Áreas de Intervenção - Bem-Estar Animal - 9" href="/areas/bem-estar-animal.aspx" target="_self" style="" onclick="" onkeypress="">Bem-Estar Animal</a></li><li><a title="Menu Principal - Áreas de Intervenção - Veterinária - 10" href="/areas/veterinaria.aspx" target="_self" style="" onclick="" onkeypress="">Veterinária</a></li><li><a title="Menu Principal - Áreas de Intervenção - Sistema de Gestão da Qualidade - 11" href="/areas/qualidade.aspx" target="_self" style="" onclick="" onkeypress="">Sistema de Gestão da Qualidade</a></li><li><a title="Menu Principal - Áreas de Intervenção - Financiamentos - 12" href="/areas/financiamentos.aspx" target="_self" style="" onclick="" onkeypress="">Financiamentos</a><ul><li><a title="Menu Principal - Financiamentos - QREN - 1" href="/areas/financiamentos/qren.aspx" target="_self" style="" onclick="" onkeypress="">QREN</a></li><li><a title="Menu Principal - Financiamentos - Portugal 2020 - 2" href="/areas/financiamentos/portugal2020.aspx" target="_self" style="" onclick="" onkeypress="">Portugal 2020</a></li><li><a title="Menu Principal - Financiamentos - Interreg - 3" href="/areas/financiamentos/interreg.aspx" target="_self" style="" onclick="" onkeypress="">Interreg</a></li><li><a title="Menu Principal - Financiamentos - Fundo Ambiental - 4" href="/areas/financiamentos/fundo-ambiental.aspx" target="_self" style="" onclick="" onkeypress="">Fundo Ambiental</a></li><li><a title="Menu Principal - Financiamentos - Fundo Florestal Permanente - 5" href="/areas/financiamentos/fundo-florestal-permanente.aspx" target="_self" style="" onclick="" onkeypress="">Fundo Florestal Permanente</a></li><li><a title="Menu Principal - Financiamentos - Turismo de Portugal - 6" href="/areas/financiamentos/turismo_portugal.aspx" target="_self" style="" onclick="" onkeypress="">Turismo de Portugal</a></li><li><a title="Menu Principal - Financiamentos - Programa Operacional de Apoio às Pessoas Mais Carenciadas - 7" href="/areas/financiamentos/po_apmc.aspx" target="_self" style="" onclick="" onkeypress="">Programa Operacional de Apoio às Pessoas Mais Carenciadas</a></li><li><a title="Menu Principal - Financiamentos - ERASMUS+ - 8" href="/areas/financiamentos/erasmus_mais.aspx" target="_self" style="" onclick="" onkeypress="">ERASMUS+</a></li><li><a title="Menu Principal - Financiamentos - Compete 2020 - 9" href="/areas/financiamentos/compete_2020.aspx" target="_self" style="" onclick="" onkeypress="">Compete 2020</a></li><li><a title="Menu Principal - Financiamentos - PRR - Plano de Recuperação e Resiliência - 10" href="/areas/financiamentos/prr.aspx" target="_self" style="" onclick="" onkeypress="">PRR - Plano de Recuperação e Resiliência</a></li><li><a title="Menu Principal - Financiamentos - Portugal 2030 - 11" href="/areas/financiamentos/portugal2030.aspx" target="_self" style="" onclick="" onkeypress="">Portugal 2030</a></li><li><a title="Menu Principal - Financiamentos - República Portuguesa - 12" href="/areas/financiamentos/republica_portuguesa.aspx" target="_self" style="" onclick="" onkeypress="">República Portuguesa</a></li></ul></li><li><a title="Menu Principal - Áreas de Intervenção - Habitação - 13" href="/areas/habitação.aspx" target="_self" style="" onclick="" onkeypress="">Habitação</a></li><li><a title="Menu Principal - Áreas de Intervenção - Urbanismo e Planeamento - 14" href="/areas/urbanismo-e-planeamento.aspx" target="_self" style="" onclick="" onkeypress="">Urbanismo e Planeamento</a><ul><li><a title="Menu Principal - Urbanismo e Planeamento - PERU - Programas Estratégicos de Reabilitação Urbana - 1" href="/areas/urbanismo-e-planeamento/peru.aspx" target="_self" style="" onclick="" onkeypress="">PERU - Programas Estratégicos de Reabilitação Urbana</a></li><li><a title="Menu Principal - Urbanismo e Planeamento - ARU - Áreas de Reabilitação Urbana - 2" href="/areas/urbanismo-e-planeamento/aru.aspx" target="_self" style="" onclick="" onkeypress="">ARU - Áreas de Reabilitação Urbana</a><ul><li><a title="Menu Principal - ARU - Áreas de Reabilitação Urbana - Alcafozes - 1" href="/areas/urbanismo-e-planeamento/aru/alcafozes.aspx" target="_self" style="" onclick="" onkeypress="">Alcafozes</a></li><li><a title="Menu Principal - ARU - Áreas de Reabilitação Urbana - Aldeia de Santa Margarida - 2" href="/areas/urbanismo-e-planeamento/aru/aldeia_santa_margarida.aspx" target="_self" style="" onclick="" onkeypress="">Aldeia de Santa Margarida</a></li><li><a title="Menu Principal - ARU - Áreas de Reabilitação Urbana - Idanha-a-Nova - 3" href="/areas/urbanismo-e-planeamento/aru/idanha_a_nova.aspx" target="_self" style="" onclick="" onkeypress="">Idanha-a-Nova</a></li><li><a title="Menu Principal - ARU - Áreas de Reabilitação Urbana - Idanha-a-Velha - 4" href="/areas/urbanismo-e-planeamento/aru/idanha_a_velha.aspx" target="_self" style="" onclick="" onkeypress="">Idanha-a-Velha</a></li><li><a title="Menu Principal - ARU - Áreas de Reabilitação Urbana - Medelim - 5" href="/areas/urbanismo-e-planeamento/aru/medelim.aspx" target="_self" style="" onclick="" onkeypress="">Medelim</a></li><li><a title="Menu Principal - ARU - Áreas de Reabilitação Urbana - Monfortinho - 6" href="/areas/urbanismo-e-planeamento/aru/monfortinho.aspx" target="_self" style="" onclick="" onkeypress="">Monfortinho</a></li><li><a title="Menu Principal - ARU - Áreas de Reabilitação Urbana - Monsanto - 7" href="/areas/urbanismo-e-planeamento/aru/monsanto.aspx" target="_self" style="" onclick="" onkeypress="">Monsanto</a></li><li><a title="Menu Principal - ARU - Áreas de Reabilitação Urbana - Oledo - 8" href="/areas/urbanismo-e-planeamento/aru/oledo.aspx" target="_self" style="" onclick="" onkeypress="">Oledo</a></li><li><a title="Menu Principal - ARU - Áreas de Reabilitação Urbana - Penha Garcia - 9" href="/areas/urbanismo-e-planeamento/aru/penha-garcia.aspx" target="_self" style="" onclick="" onkeypress="">Penha Garcia</a></li><li><a title="Menu Principal - ARU - Áreas de Reabilitação Urbana - Proença-a-Velha - 10" href="/areas/urbanismo-e-planeamento/aru/proenca_a_velha.aspx" target="_self" style="" onclick="" onkeypress="">Proença-a-Velha</a></li><li><a title="Menu Principal - ARU - Áreas de Reabilitação Urbana - Rosmaninhal - 11" href="/areas/urbanismo-e-planeamento/aru/rosmaninhal.aspx" target="_self" style="" onclick="" onkeypress="">Rosmaninhal</a></li><li><a title="Menu Principal - ARU - Áreas de Reabilitação Urbana - Salvaterra do Extremo - 12" href="/areas/urbanismo-e-planeamento/aru/salvaterra_do_extremo.aspx" target="_self" style="" onclick="" onkeypress="">Salvaterra do Extremo</a></li><li><a title="Menu Principal - ARU - Áreas de Reabilitação Urbana - São Miguel de Acha - 13" href="/areas/urbanismo-e-planeamento/aru/sao_miguel_de_acha.aspx" target="_self" style="" onclick="" onkeypress="">São Miguel de Acha</a></li><li><a title="Menu Principal - ARU - Áreas de Reabilitação Urbana - Segura - 14" href="/areas/urbanismo-e-planeamento/aru/segura.aspx" target="_self" style="" onclick="" onkeypress="">Segura</a></li><li><a title="Menu Principal - ARU - Áreas de Reabilitação Urbana - Termas de Monfortinho - 15" href="/areas/urbanismo-e-planeamento/aru/termas-de-monfortinho.aspx" target="_self" style="" onclick="" onkeypress="">Termas de Monfortinho</a></li><li><a title="Menu Principal - ARU - Áreas de Reabilitação Urbana - Toulões    - 16" href="/areas/urbanismo-e-planeamento/aru/touloes.aspx" target="_self" style="" onclick="" onkeypress="">Toulões   </a></li><li><a title="Menu Principal - ARU - Áreas de Reabilitação Urbana - Zebreira - 17" href="/areas/urbanismo-e-planeamento/aru/zebreira.aspx" target="_self" style="" onclick="" onkeypress="">Zebreira</a></li></ul></li><li><a title="Menu Principal - Urbanismo e Planeamento - Obras em Curso - 3" href="/areas/urbanismo-e-planeamento/obras-em-curso.aspx" target="_self" style="" onclick="" onkeypress="">Obras em Curso</a></li><li><a title="Menu Principal - Urbanismo e Planeamento - Zona Industrial de Idanha-a-Nova - 4" href="/areas/urbanismo-e-planeamento/ziin.aspx" target="_self" style="" onclick="" onkeypress="">Zona Industrial de Idanha-a-Nova</a></li><li><a title="Menu Principal - Urbanismo e Planeamento - Projetos - 5" href="/areas/urbanismo-e-planeamento/projetos.aspx" target="_self" style="" onclick="" onkeypress="">Projetos</a></li><li><a title="Menu Principal - Urbanismo e Planeamento - Plano Diretor Municipal - 6" href="/areas/urbanismo-e-planeamento/pdm.aspx" target="_self" style="" onclick="" onkeypress="">Plano Diretor Municipal</a></li></ul></li></ul></li><li><a title="Menu Principal -  - Munícipe - 4" href="/municipe.aspx" target="_self" style="" onclick="" onkeypress="">Munícipe</a><ul class="leftList"><li><a title="Menu Principal - Munícipe - Serviço de Atendimento ao Munícipe - 1" href="/municipe/sam.aspx" target="_self" style="" onclick="" onkeypress="">Serviço de Atendimento ao Munícipe</a><ul><li><a title="Menu Principal - Serviço de Atendimento ao Munícipe - Horário e Contatos - 1" href="/municipe/sam/horario-e-contatos.aspx" target="_self" style="" onclick="" onkeypress="">Horário e Contatos</a></li><li><a title="Menu Principal - Serviço de Atendimento ao Munícipe - Licenciamento Zero - 2" href="/municipe/sam/licenciamento-zero.aspx" target="_self" style="" onclick="" onkeypress="">Licenciamento Zero</a></li><li><a title="Menu Principal - Serviço de Atendimento ao Munícipe - Águas e Saneamento Básico  - 3" href="/municipe/sam/agua_saneamento_basico.aspx" target="_self" style="" onclick="" onkeypress="">Águas e Saneamento Básico </a></li><li><a title="Menu Principal - Serviço de Atendimento ao Munícipe - Taxis - 4" href="/municipe/sam/taxi.aspx" target="_self" style="" onclick="" onkeypress="">Taxis</a></li><li><a title="Menu Principal - Serviço de Atendimento ao Munícipe - Mercados e Feiras - 5" href="/municipe/sam/mercados_feiras.aspx" target="_self" style="" onclick="" onkeypress="">Mercados e Feiras</a></li><li><a title="Menu Principal - Serviço de Atendimento ao Munícipe - Cemitérios - 6" href="/municipe/sam/cemitérios.aspx" target="_self" style="" onclick="" onkeypress="">Cemitérios</a></li><li><a title="Menu Principal - Serviço de Atendimento ao Munícipe - Carta de Caçador - 7" href="/municipe/sam/carta_cacador.aspx" target="_self" style="" onclick="" onkeypress="">Carta de Caçador</a></li></ul></li><li><a title="Menu Principal - Munícipe - Serviços Online - 2" href="http://servicosonline.cm-idanhanova.pt/" target="_blank" style="" onclick="" onkeypress="">Serviços Online</a></li><li><a title="Menu Principal - Munícipe - GAE - Gabinete de Apoio ao Emigrante de Idanha-a-Nova - 3" href="/municipe/gae.aspx" target="_self" style="" onclick="" onkeypress="">GAE - Gabinete de Apoio ao Emigrante de Idanha-a-Nova</a></li><li><a title="Menu Principal - Munícipe - CLAIM - Centro Local de Apoio à integração de Migrantes - 4" href="/municipe/claim.aspx" target="_self" style="" onclick="" onkeypress="">CLAIM - Centro Local de Apoio à integração de Migrantes</a></li><li><a title="Menu Principal - Munícipe - Centro de Informação Autárquica ao Consumidor - 5" href="/municipe/ciac.aspx" target="_self" style="" onclick="" onkeypress="">Centro de Informação Autárquica ao Consumidor</a></li><li><a title="Menu Principal - Munícipe - Gabinete de Orientação ao Endividamento do Consumidor - 6" href="/municipe/goec.aspx" target="_self" style="" onclick="" onkeypress="">Gabinete de Orientação ao Endividamento do Consumidor</a></li><li><a title="Menu Principal - Munícipe - Regulamentos - 7" href="/municipe/regulamentos.aspx" target="_self" style="" onclick="" onkeypress="">Regulamentos</a></li><li><a title="Menu Principal - Munícipe - Impostos 2024 - 8" href="/municipe/impostos.aspx" target="_self" style="" onclick="" onkeypress="">Impostos 2024</a></li><li><a title="Menu Principal - Munícipe - Recursos Humanos - 9" href="/municipe/recursos-humanos.aspx" target="_self" style="" onclick="" onkeypress="">Recursos Humanos</a><ul><li><a title="Menu Principal - Recursos Humanos - Código de Conduta - 1" href="/municipe/recursos-humanos/codigo_conduta.aspx" target="_self" style="" onclick="" onkeypress="">Código de Conduta</a></li><li><a title="Menu Principal - Recursos Humanos - Procedimentos Concursais - 2" href="/municipe/recursos-humanos/procedimentos-concursais.aspx" target="_self" style="" onclick="" onkeypress="">Procedimentos Concursais</a></li><li><a title="Menu Principal - Recursos Humanos - Contratos com Tempo Determinado - 3" href="/municipe/recursos-humanos/contratos_prestacao_serviços.aspx" target="_self" style="" onclick="" onkeypress="">Contratos com Tempo Determinado</a></li><li><a title="Menu Principal - Recursos Humanos - Balanço Social - 4" href="/municipe/recursos-humanos/balanco_social.aspx" target="_self" style="" onclick="" onkeypress="">Balanço Social</a></li></ul></li><li><a title="Menu Principal - Munícipe - Formação - 10" href="http://www.cmcd.pt/formacao.aspx" target="_blank" style="" onclick="" onkeypress="">Formação</a></li><li><a title="Menu Principal - Munícipe - Livro de Reclamações On-line | ERSAR - 11" href="/municipe/livro_de_reclamacoes.aspx" target="_self" style="" onclick="" onkeypress="">Livro de Reclamações On-line | ERSAR</a></li><li><a title="Menu Principal - Munícipe - Orçamento Participativo - 12" href="https://participa.idanha.pt/" target="_blank" style="" onclick="" onkeypress="">Orçamento Participativo</a></li></ul></li><li><a title="Menu Principal -  - Turismo - 5" href="/turismo.aspx" target="_self" style="" onclick="" onkeypress="">Turismo</a><ul class="leftList"><li><a title="Menu Principal - Turismo - Localização - 1" href="/turismo/localizacao.aspx" target="_self" style="" onclick="" onkeypress="">Localização</a></li><li><a title="Menu Principal - Turismo - Aldeias Históricas - 2" href="/turismo/aldeias-historicas.aspx" target="_self" style="" onclick="" onkeypress="">Aldeias Históricas</a></li><li><a title="Menu Principal - Turismo - Geomonumentos - 3" href="/turismo/geomonumentos.aspx" target="_self" style="" onclick="" onkeypress="">Geomonumentos</a></li><li><a title="Menu Principal - Turismo - Parque Natural do Tejo Internacional - 4" href="/turismo/parque-natural-do-tejo-internacional.aspx" target="_self" style="" onclick="" onkeypress="">Parque Natural do Tejo Internacional</a></li><li><a title="Menu Principal - Turismo - Restauração - 5" href="http://www.idanha.pt/idanhapt/onde-comer/" target="_blank" style="" onclick="" onkeypress="">Restauração</a></li><li><a title="Menu Principal - Turismo - Alojamento - 6" href="http://www.idanha.pt/idanhapt/onde-dormir/" target="_blank" style="" onclick="" onkeypress="">Alojamento</a></li><li><a title="Menu Principal - Turismo - Percursos Pedestres - 7" href="/turismo/percursos_pedestres.aspx" target="_self" style="" onclick="" onkeypress="">Percursos Pedestres</a></li><li><a title="Menu Principal - Turismo - Termalismo - 8" href="/turismo/termalismo.aspx" target="_self" style="" onclick="" onkeypress="">Termalismo</a></li><li><a title="Menu Principal - Turismo - Estação Náutica Idanha-a-Nova - 9" href="/turismo/estacao_nautica.aspx" target="_self" style="" onclick="" onkeypress="">Estação Náutica Idanha-a-Nova</a><ul><li><a title="Menu Principal - Estação Náutica Idanha-a-Nova - Atividades - 1" href="/turismo/estacao_nautica/atividades.aspx" target="_self" style="" onclick="" onkeypress="">Atividades</a></li><li><a title="Menu Principal - Estação Náutica Idanha-a-Nova - Recursos Aquáticos - 2" href="/turismo/estacao_nautica/recursos-aquaticos.aspx" target="_self" style="" onclick="" onkeypress="">Recursos Aquáticos</a></li><li><a title="Menu Principal - Estação Náutica Idanha-a-Nova - Agenda - 3" href="/turismo/estacao_nautica/agenda.aspx" target="_self" style="" onclick="" onkeypress="">Agenda</a></li><li><a title="Menu Principal - Estação Náutica Idanha-a-Nova - Entidade Coordenadora - 4" href="/turismo/estacao_nautica/entidade-coordenadora.aspx" target="_self" style="" onclick="" onkeypress="">Entidade Coordenadora</a></li><li><a title="Menu Principal - Estação Náutica Idanha-a-Nova - Objetivos específicos - 5" href="/turismo/estacao_nautica/objetivos-especificos.aspx" target="_self" style="" onclick="" onkeypress="">Objetivos específicos</a></li><li><a title="Menu Principal - Estação Náutica Idanha-a-Nova - Locais de Acolhimento - 6" href="/turismo/estacao_nautica/locais-de-acolhimento.aspx" target="_self" style="" onclick="" onkeypress="">Locais de Acolhimento</a></li></ul></li></ul></li><li><a title="Menu Principal -  - Investir - 6" href="/investimento.aspx" target="_self" style="" onclick="" onkeypress="">Investir</a><ul class="leftList"><li><a title="Menu Principal - Investir - RECOMEÇAR EM IDANHA - 1" href="/investimento/recomecar.aspx" target="_self" style="" onclick="" onkeypress="">RECOMEÇAR EM IDANHA</a><ul><li><a title="Menu Principal - RECOMEÇAR EM IDANHA - Recomeçar - 1" href="http://www.recomecar.pt/" target="_blank" style="" onclick="" onkeypress="">Recomeçar</a></li><li><a title="Menu Principal - RECOMEÇAR EM IDANHA - Teste de Perfil Territorial - 2" href="http://www.recomecar.pt/urbano-rural/" target="_blank" style="" onclick="" onkeypress="">Teste de Perfil Territorial</a></li><li><a title="Menu Principal - RECOMEÇAR EM IDANHA - Idanha Emprego - 3" href="/investimento/recomecar/idanhaemprego.aspx" target="_self" style="" onclick="" onkeypress="">Idanha Emprego</a></li><li><a title="Menu Principal - RECOMEÇAR EM IDANHA - Diretório de Empresas - 4" href="/investimento/recomecar/dir_empresas.aspx" target="_self" style="" onclick="" onkeypress="">Diretório de Empresas</a></li></ul></li><li><a title="Menu Principal - Investir - Migra para Idanha - 2" href="/investimento/migra-para-idanha.aspx" target="_self" style="" onclick="" onkeypress="">Migra para Idanha</a></li><li><a title="Menu Principal - Investir - Incubadora de Empresas - 3" href="http://incubadora.cmcd.pt/" target="_blank" style="" onclick="" onkeypress="">Incubadora de Empresas</a></li><li><a title="Menu Principal - Investir - Incubadora de Base Rural - 4" href="/investimento/incubadora-de-base-rural.aspx" target="_self" style="" onclick="" onkeypress="">Incubadora de Base Rural</a></li><li><a title="Menu Principal - Investir - Centro Logístico Agroalimentar do Ladoeiro - 5" href="/investimento/centro-logistico-agroalimentar.aspx" target="_self" style="" onclick="" onkeypress="">Centro Logístico Agroalimentar do Ladoeiro</a></li><li><a title="Menu Principal - Investir - Zonas Industriais - 6" href="/investimento/zonas-industriais.aspx" target="_self" style="" onclick="" onkeypress="">Zonas Industriais</a></li><li><a title="Menu Principal - Investir - Formação - 7" href="http://www.cmcd.pt/formacao1.aspx" target="_blank" style="" onclick="" onkeypress="">Formação</a></li></ul></li><li><a title="Menu Principal -  - Divulgação - 7" href="/divulgacao.aspx" target="_self" style="" onclick="" onkeypress="">Divulgação</a><ul class="rightList"><li><a title="Menu Principal - Divulgação - Notícias - 1" href="http://www.idanha.pt/media/noticias/" target="_blank" style="" onclick="" onkeypress="">Notícias</a></li><li><a title="Menu Principal - Divulgação - Agenda - 2" href="http://www.idanha.pt/agenda/" target="_blank" style="" onclick="" onkeypress="">Agenda</a></li><li><a title="Menu Principal - Divulgação - Editais - 3" href="/divulgacao/editais.aspx" target="_self" style="" onclick="" onkeypress="">Editais</a></li><li><a title="Menu Principal - Divulgação - Informações - 4" href="/divulgacao/informações.aspx" target="_self" style="" onclick="" onkeypress="">Informações</a></li><li><a title="Menu Principal - Divulgação - Consulta Pública - 5" href="/divulgacao/consulta-publica.aspx" target="_self" style="" onclick="" onkeypress="">Consulta Pública</a></li><li><a title="Menu Principal - Divulgação - Multimédia - 6" href="/divulgacao/multimedia.aspx" target="_self" style="" onclick="" onkeypress="">Multimédia</a></li><li><a title="Menu Principal - Divulgação - Publicações - 7" href="/divulgacao/publicacoes.aspx" target="_self" style="" onclick="" onkeypress="">Publicações</a><ul><li><a title="Menu Principal - Publicações - Boletim Municipal - 1" href="/divulgacao/publicacoes/boletim-municipal.aspx" target="_self" style="" onclick="" onkeypress="">Boletim Municipal</a></li><li><a title="Menu Principal - Publicações - Revista Adufe - 2" href="/divulgacao/publicacoes/revista-adufe.aspx" target="_self" style="" onclick="" onkeypress="">Revista Adufe</a></li><li><a title="Menu Principal - Publicações - Livros - 3" href="/divulgacao/publicacoes/livros.aspx" target="_self" style="" onclick="" onkeypress="">Livros</a></li><li><a title="Menu Principal - Publicações - Agenda Mistérios da Páscoa em Idanha - 4" href="/divulgacao/publicacoes/agenda-misterios-da-pascoa-em-idanha.aspx" target="_self" style="" onclick="" onkeypress="">Agenda Mistérios da Páscoa em Idanha</a></li><li><a title="Menu Principal - Publicações - Catálogos de Exposições - 5" href="/divulgacao/publicacoes/catalogos-de-exposicoes.aspx" target="_self" style="" onclick="" onkeypress="">Catálogos de Exposições</a></li><li><a title="Menu Principal - Publicações - Estudos e Relatórios - 6" href="/divulgacao/publicacoes/estudos-e-relatorios.aspx" target="_self" style="" onclick="" onkeypress="">Estudos e Relatórios</a></li></ul></li><li><a title="Menu Principal - Divulgação - Galeria Fotográfica - 8" href="/divulgacao/galeria-fotografica.aspx" target="_self" style="" onclick="" onkeypress="">Galeria Fotográfica</a></li><li><a title="Menu Principal - Divulgação - Arquivo de Notícias - 9" href="/divulgacao/arquivo_noticias.aspx" target="_self" style="" onclick="" onkeypress="">Arquivo de Notícias</a><ul><li><a title="Menu Principal - Arquivo de Notícias - Notícias 2018 - 1" href="/divulgacao/arquivo_noticias/noticias_2018.aspx" target="_self" style="" onclick="" onkeypress="">Notícias 2018</a></li><li><a title="Menu Principal - Arquivo de Notícias - 2017 - 2" href="/divulgacao/arquivo_noticias/noticias_2017.aspx" target="_self" style="" onclick="" onkeypress="">2017</a></li><li><a title="Menu Principal - Arquivo de Notícias - 2016 - 3" href="/divulgacao/arquivo_noticias/noticias_2016.aspx" target="_self" style="" onclick="" onkeypress="">2016</a></li><li><a title="Menu Principal - Arquivo de Notícias - 2015 - 4" href="/divulgacao/arquivo_noticias/noticias_2015.aspx" target="_self" style="" onclick="" onkeypress="">2015</a></li><li><a title="Menu Principal - Arquivo de Notícias - 2014 - 5" href="/divulgacao/arquivo_noticias/noticias_2014.aspx" target="_self" style="" onclick="" onkeypress="">2014</a></li><li><a title="Menu Principal - Arquivo de Notícias - 2013 - 6" href="/divulgacao/arquivo_noticias/noticias_2013.aspx" target="_self" style="" onclick="" onkeypress="">2013</a></li></ul></li></ul></li></ul></div>            
+          </div>
+        </div>
+      </div>            
+      <!--CONTAINER CONTENT-->
+      <div id="bg_container_content">
+        <div id="container_content_bg">
+          <div id="container_content">
+            <div id="left">
+              <!-- MENU ACCORDION -->
+              <div class="accordion_menu">
+                <div class="Menu_Titulo">Áreas de Intervenção</div>
+<ul class="accordion">
+  <li>
+    <a href="http://www.cm-idanhanova.pt/gass/index.html" target="_blank" title="Ação Social e Saúde">Ação Social e Saúde</a>
+    <ul>
+      <li>
+        <a href="/areas/acao-social-e-saude/rede_social.aspx" title="Rede Social de Idanha-a-Nova">Rede Social de Idanha-a-Nova</a>
+      </li>
+      <li>
+        <a href="/areas/acao-social-e-saude/radar-social.aspx" title="Radar Social">Radar Social</a>
+      </li>
+    </ul>
+  </li>
+  <li>
+    <a href="/areas/comissao-de-proteccao-de-criancas-e-jovens.aspx" title="Comissão de Protecção de Criancas e Jovens">Comissão de Protecção de Criancas e Jovens</a>
+    <ul>
+      <li>
+        <a href="/areas/comissao-de-proteccao-de-criancas-e-jovens/galeria-imagens-cpcj.aspx" title="Galeria de Imagens CPCJ">Galeria de Imagens CPCJ</a>
+      </li>
+    </ul>
+  </li>
+  <li>
+    <a href="/areas/educacao.aspx" title="Educação">Educação</a>
+    <ul>
+      <li>
+        <a href="/areas/educacao/cartao_escolar.aspx" title="Cartão Escolar Municipal">Cartão Escolar Municipal</a>
+      </li>
+      <li>
+        <a href="/areas/educacao/passe-jovem.aspx" title="Passe Jovem">Passe Jovem</a>
+      </li>
+      <li>
+        <a href="/areas/educacao/rede-educativa.aspx" title="Rede Educativa do Concelho de Idanha-a-Nova">Rede Educativa do Concelho de Idanha-a-Nova</a>
+      </li>
+      <li>
+        <a href="http://www.cm-idanhanova.pt/media/333427/Projeto%20Educativo.pdf" target="_blank" title="Projeto Educativo das Creches Municipais - Idanha+Bebé">Projeto Educativo das Creches Municipais - Idanha+Bebé</a>
+      </li>
+      <li>
+        <a href="/areas/educacao/carta-educativa.aspx" title="Carta Educativa">Carta Educativa</a>
+      </li>
+      <li>
+        <a href="/areas/educacao/componente_apoio_familia.aspx" title="Componente de Apoio à Família (CAF) e Atividades de Animação e Apoio à Família (AAAF)">Componente de Apoio à Família (CAF) e Atividades de Animação e Apoio à Família (AAAF)</a>
+      </li>
+      <li>
+        <a href="/areas/educacao/atividades_enriquecimento_curricular.aspx" title="Atividades de Enriquecimento Curricular ">Atividades de Enriquecimento Curricular </a>
+      </li>
+      <li>
+        <a href="https://explorareaprenderidn.blogspot.com/" target="_blank" title="Academia Explorar e Aprender">Academia Explorar e Aprender</a>
+      </li>
+      <li>
+        <a href="/areas/educacao/mediadores.aspx" title="Mediadores municipais e interculturais">Mediadores municipais e interculturais</a>
+      </li>
+      <li>
+        <a href="/areas/educacao/quinta_ciencia_viva.aspx" title="Quinta de Ciência Viva para a Agricultura Biológica">Quinta de Ciência Viva para a Agricultura Biológica</a>
+      </li>
+    </ul>
+  </li>
+  <li>
+    <a href="/areas/cultura.aspx" title="Cultura">Cultura</a>
+    <ul>
+      <li>
+        <a href="http://www.cm-idanhanova.pt/biblioteca_municipal/default.asp" target="_blank" title="Biblioteca Municipal">Biblioteca Municipal</a>
+      </li>
+      <li>
+        <a href="/areas/cultura/centro-cultural-raiano.aspx" title="Centro Cultural Raiano">Centro Cultural Raiano</a>
+        <ul>
+          <li>
+            <a href="/areas/cultura/centro-cultural-raiano/exposicoes.aspx" title="Exposições">Exposições</a>
+          </li>
+          <li>
+            <a href="/areas/cultura/centro-cultural-raiano/auditorio.aspx" title="Auditório">Auditório</a>
+          </li>
+          <li>
+            <a href="/areas/cultura/centro-cultural-raiano/polivalente.aspx" title="Sala Polivalente">Sala Polivalente</a>
+          </li>
+          <li>
+            <a href="/areas/cultura/centro-cultural-raiano/auditorio-exterior.aspx" title="Auditório Exterior">Auditório Exterior</a>
+          </li>
+        </ul>
+      </li>
+      <li>
+        <a href="/areas/cultura/centro-de-artes-tradicionais.aspx" title="Centro de Artes Tradicionais">Centro de Artes Tradicionais</a>
+      </li>
+      <li>
+        <a href="/areas/cultura/forum-cultural.aspx" title="Forum Cultural">Forum Cultural</a>
+      </li>
+      <li>
+        <a href="/areas/cultura/residencias-artisticas.aspx" title="Residencias Artisticas">Residencias Artisticas</a>
+      </li>
+    </ul>
+  </li>
+  <li>
+    <a href="/areas/desporto.aspx" title="Desporto">Desporto</a>
+    <ul>
+      <li>
+        <a href="/areas/desporto/piscinas-municipais-epoca-desportiva-20262027.aspx" title="Piscinas Municipais - Época Desportiva 2026/2027">Piscinas Municipais - Época Desportiva 2026/2027</a>
+      </li>
+    </ul>
+  </li>
+  <li>
+    <a href="/areas/proteccao-civil.aspx" title="Protecção Civil">Protecção Civil</a>
+  </li>
+  <li>
+    <a href="/areas/transportes_mobilidade.aspx" title="Transportes e Mobilidade">Transportes e Mobilidade</a>
+    <ul>
+      <li>
+        <a href="/areas/transportes_mobilidade/terminal-rodoviário.aspx" title="Terminal Rodoviário">Terminal Rodoviário</a>
+      </li>
+      <li>
+        <a href="https://www.idanha.pt/institucional/transportes/" target="_blank" title="Transportes">Transportes</a>
+      </li>
+    </ul>
+  </li>
+  <li>
+    <a href="/areas/ambiente-e-gestao-de-residuos.aspx" title="Ambiente e Gestão de Resíduos">Ambiente e Gestão de Resíduos</a>
+    <ul>
+      <li>
+        <a href="/areas/ambiente-e-gestao-de-residuos/agua_saneamento.aspx" title="Águas e Saneamento Básico ">Águas e Saneamento Básico </a>
+      </li>
+      <li>
+        <a href="/areas/ambiente-e-gestao-de-residuos/qualidade-da-agua.aspx" title="Qualidade da Água">Qualidade da Água</a>
+      </li>
+      <li>
+        <a href="/areas/ambiente-e-gestao-de-residuos/recolha_bio_residuos.aspx" title="Recolha de Biorresíduos">Recolha de Biorresíduos</a>
+      </li>
+      <li>
+        <a href="/areas/ambiente-e-gestao-de-residuos/intervenções-na-rede.aspx" title="Intervenções da Rede de Abastecimento de Água">Intervenções da Rede de Abastecimento de Água</a>
+      </li>
+      <li>
+        <a href="/areas/ambiente-e-gestao-de-residuos/compostagem-doméstica.aspx" title="Sistema Municipal de Compostagem">Sistema Municipal de Compostagem</a>
+      </li>
+      <li>
+        <a href="/areas/ambiente-e-gestao-de-residuos/reservatórios.aspx" title="Plano de manutenção dos reservatórios de água">Plano de manutenção dos reservatórios de água</a>
+      </li>
+    </ul>
+  </li>
+  <li>
+    <a href="/areas/bem-estar-animal.aspx" title="Bem-Estar Animal">Bem-Estar Animal</a>
+  </li>
+  <li>
+    <a href="/areas/veterinaria.aspx" title="Veterinária">Veterinária</a>
+  </li>
+  <li>
+    <a href="/areas/qualidade.aspx" title="Sistema de Gestão da Qualidade">Sistema de Gestão da Qualidade</a>
+  </li>
+  <li>
+    <a href="/areas/financiamentos.aspx" title="Financiamentos">Financiamentos</a>
+    <ul>
+      <li>
+        <a href="/areas/financiamentos/qren.aspx" title="QREN">QREN</a>
+      </li>
+      <li>
+        <a href="/areas/financiamentos/portugal2020.aspx" title="Portugal 2020">Portugal 2020</a>
+      </li>
+      <li>
+        <a href="/areas/financiamentos/interreg.aspx" title="Interreg">Interreg</a>
+      </li>
+      <li>
+        <a href="/areas/financiamentos/fundo-ambiental.aspx" title="Fundo Ambiental">Fundo Ambiental</a>
+      </li>
+      <li>
+        <a href="/areas/financiamentos/fundo-florestal-permanente.aspx" title="Fundo Florestal Permanente">Fundo Florestal Permanente</a>
+      </li>
+      <li>
+        <a href="/areas/financiamentos/turismo_portugal.aspx" title="Turismo de Portugal">Turismo de Portugal</a>
+      </li>
+      <li>
+        <a href="/areas/financiamentos/po_apmc.aspx" title="Programa Operacional de Apoio às Pessoas Mais Carenciadas">Programa Operacional de Apoio às Pessoas Mais Carenciadas</a>
+      </li>
+      <li>
+        <a href="/areas/financiamentos/erasmus_mais.aspx" title="ERASMUS+">ERASMUS+</a>
+      </li>
+      <li>
+        <a href="/areas/financiamentos/compete_2020.aspx" title="Compete 2020">Compete 2020</a>
+      </li>
+      <li>
+        <a href="/areas/financiamentos/prr.aspx" title="PRR - Plano de Recuperação e Resiliência">PRR - Plano de Recuperação e Resiliência</a>
+      </li>
+      <li>
+        <a href="/areas/financiamentos/portugal2030.aspx" title="Portugal 2030">Portugal 2030</a>
+      </li>
+      <li>
+        <a href="/areas/financiamentos/republica_portuguesa.aspx" title="República Portuguesa">República Portuguesa</a>
+      </li>
+    </ul>
+  </li>
+  <li>
+    <a href="/areas/habitação.aspx" title="Habitação">Habitação</a>
+  </li>
+  <li>
+    <a href="/areas/urbanismo-e-planeamento.aspx" title="Urbanismo e Planeamento">Urbanismo e Planeamento</a>
+    <ul>
+      <li>
+        <a href="/areas/urbanismo-e-planeamento/peru.aspx" title="PERU - Programas Estratégicos de Reabilitação Urbana">PERU - Programas Estratégicos de Reabilitação Urbana</a>
+      </li>
+      <li>
+        <a href="/areas/urbanismo-e-planeamento/aru.aspx" title="ARU - Áreas de Reabilitação Urbana">ARU - Áreas de Reabilitação Urbana</a>
+        <ul>
+          <li>
+            <a href="/areas/urbanismo-e-planeamento/aru/alcafozes.aspx" title="Alcafozes">Alcafozes</a>
+          </li>
+          <li>
+            <a href="/areas/urbanismo-e-planeamento/aru/aldeia_santa_margarida.aspx" title="Aldeia de Santa Margarida">Aldeia de Santa Margarida</a>
+          </li>
+          <li>
+            <a href="/areas/urbanismo-e-planeamento/aru/idanha_a_nova.aspx" title="Idanha-a-Nova">Idanha-a-Nova</a>
+          </li>
+          <li>
+            <a href="/areas/urbanismo-e-planeamento/aru/idanha_a_velha.aspx" title="Idanha-a-Velha">Idanha-a-Velha</a>
+          </li>
+          <li>
+            <a href="/areas/urbanismo-e-planeamento/aru/medelim.aspx" title="Medelim">Medelim</a>
+          </li>
+          <li>
+            <a href="/areas/urbanismo-e-planeamento/aru/monfortinho.aspx" title="Monfortinho">Monfortinho</a>
+          </li>
+          <li>
+            <a href="/areas/urbanismo-e-planeamento/aru/monsanto.aspx" title="Monsanto">Monsanto</a>
+          </li>
+          <li>
+            <a href="/areas/urbanismo-e-planeamento/aru/oledo.aspx" title="Oledo">Oledo</a>
+          </li>
+          <li>
+            <a href="/areas/urbanismo-e-planeamento/aru/penha-garcia.aspx" title="Penha Garcia">Penha Garcia</a>
+          </li>
+          <li>
+            <a href="/areas/urbanismo-e-planeamento/aru/proenca_a_velha.aspx" title="Proença-a-Velha">Proença-a-Velha</a>
+          </li>
+          <li>
+            <a href="/areas/urbanismo-e-planeamento/aru/rosmaninhal.aspx" title="Rosmaninhal">Rosmaninhal</a>
+          </li>
+          <li>
+            <a href="/areas/urbanismo-e-planeamento/aru/salvaterra_do_extremo.aspx" title="Salvaterra do Extremo">Salvaterra do Extremo</a>
+          </li>
+          <li>
+            <a href="/areas/urbanismo-e-planeamento/aru/sao_miguel_de_acha.aspx" title="São Miguel de Acha">São Miguel de Acha</a>
+          </li>
+          <li>
+            <a href="/areas/urbanismo-e-planeamento/aru/segura.aspx" title="Segura">Segura</a>
+          </li>
+          <li>
+            <a href="/areas/urbanismo-e-planeamento/aru/termas-de-monfortinho.aspx" title="Termas de Monfortinho">Termas de Monfortinho</a>
+          </li>
+          <li>
+            <a href="/areas/urbanismo-e-planeamento/aru/touloes.aspx" title="Toulões   ">Toulões   </a>
+          </li>
+          <li>
+            <a href="/areas/urbanismo-e-planeamento/aru/zebreira.aspx" title="Zebreira">Zebreira</a>
+          </li>
+        </ul>
+      </li>
+      <li>
+        <a href="/areas/urbanismo-e-planeamento/obras-em-curso.aspx" title="Obras em Curso">Obras em Curso</a>
+      </li>
+      <li>
+        <a href="/areas/urbanismo-e-planeamento/ziin.aspx" title="Zona Industrial de Idanha-a-Nova">Zona Industrial de Idanha-a-Nova</a>
+      </li>
+      <li>
+        <a href="/areas/urbanismo-e-planeamento/projetos.aspx" title="Projetos">Projetos</a>
+      </li>
+      <li class="current">
+        <a href="/areas/urbanismo-e-planeamento/pdm.aspx" title="Plano Diretor Municipal">Plano Diretor Municipal</a>
+      </li>
+    </ul>
+  </li>
+</ul>                
+              </div>
+              <!-- FIM MENU ACCORDION -->              
+              <!--MODULOS LATERAIS-->            
+              <div class="destaque_lateral">
+<p style="text-align: center;"><a href="/divulgacao/agenda.aspx"
+title="Agenda"><img src="/media/4324/modulo1.jpg" width="230" height="50" alt="modulo1.jpg"/></a></p>
+
+<p style="text-align: center;"><a href="/turismo.aspx"
+title="Turismo"><img src="/media/4329/modulo2.jpg" width="230" height="50" alt="modulo2.jpg"/></a></p>
+
+<p style="text-align: center;"><a href="#"
+title="Restauracao"><img src="/media/4334/modulo3.jpg" width="230" height="50" alt="modulo3.jpg"/></a></p>
+
+<p><a href="/turismo/alojamento.aspx" title="Alojamento"><img src="/media/4339/modulo4.jpg" width="230" height="50" alt="modulo4.jpg" style="display: block; margin-left: auto; margin-right: auto;"/></a></p>
+<hr class="separador2" /><h2 class="titulo">Notícias</h2><div class="news_detail"><a href="/areas/financiamentos/portugal2030/biblioteca-municipal.aspx" title="1 - Destaque Lateral - Promoção de medidas de eficiência energética na Biblioteca Municipal de Idanha-a-Nova">Promoção de medidas de eficiência energética na Biblioteca Municipal de Idanha-a-Nova</a></div><hr class="separador2" /><div class="news_detail"><a href="/areas/financiamentos/portugal2030/arquivo-municipal.aspx" title="2 - Destaque Lateral - Promoção de medidas de eficiência energética no Arquivo Municipal de Idanha-a-Nova">Promoção de medidas de eficiência energética no Arquivo Municipal de Idanha-a-Nova</a></div><hr class="separador2" /><div class="news_detail"><a href="/areas/financiamentos/portugal2030/água-e-saneamento-ladoeiro.aspx" title="3 - Destaque Lateral - Beneficiação e substituição de Rede de Abastecimento de Água e Saneamento - Ladoeiro">Beneficiação e substituição de Rede de Abastecimento de Água e Saneamento - Ladoeiro</a></div><hr class="separador2" /><div class="news_detail"><a href="/areas/financiamentos/portugal2030/água-e-saneamento-monfortinho.aspx" title="4 - Destaque Lateral - Beneficiação e substituição de Rede de Abastecimento de Água e Saneamento - Monfortinho">Beneficiação e substituição de Rede de Abastecimento de Água e Saneamento - Monfortinho</a></div><hr class="separador2" /><h2 class="titulo">Eventos</h2><hr class="separador2" /><h2 class="titulo">Revista ADUFE</h2><div class="news_detail"><div class="img"><a target="_blank" href="http://www.cm-idanhanova.pt/media/320404/adufe_27_WEB.pdf"><img src="/ImageGen.ashx?image=/media/320399/adufe_27_WEB.jpg&amp;width=220" alt="Revista Em Destaque" class="foto" /></a></div></div><hr class="separador2" /><h2 class="titulo">Pastores</h2><div class="news_detail"><div class="img"><a target="_blank" href="http://www.cm-idanhanova.pt/media/285849/Estudo%20Mundo%20Rural.pdf"><img src="/ImageGen.ashx?image=/media/285826/estudo mundo rural.png&amp;width=220" alt="Destaque Lateral" class="foto" /></a></div></div><hr class="separador2" /></div>
+              <!--FIM MODULOS LATERAIS-->              
+            </div>               
+            <div id="right">
+              <!-- CONTEÚDO CONTENTOR DA DIREITA -->                   
+              
+  <div id="Breadcrumb">
+    <div class="selected">Plano Diretor Municipal</div>
+<div class="breadcrumbNodes"><a href="/">Início</a>
+          » <a title="1175" href="/areas.aspx">Áreas de Intervenção</a>
+          » <a title="7027" href="/areas/urbanismo-e-planeamento.aspx">Urbanismo e Planeamento</a></div>
+  </div> 
+  <div class="content">
+    <table border="0" align="center" style="width: 100%;">
+<tbody>
+<tr>
+<td class="titulo_tabela">1.ª REVISÃO DO PLANO DIRETOR MUNICIPAL
+(PDM) DE IDANHA-A-NOVA</td>
+</tr>
+
+<tr>
+<td class="celula_cinza_borda"><a
+href="/media/348752/Deliberacao_Camara_REOT_30_05_2022.pdf"
+target="_blank"><span>Deliberação camarária</span></a></td>
+</tr>
+
+<tr>
+<td class="celula_cinza_borda"><a
+href="https://files.dre.pt/2s/2022/06/118000000/0036400364.pdf"
+target="_blank"><span>Abertura do período de discussão pública do
+Relatório sobre o Estado do Ordenamento do Território (REOT) de
+Idanha-a-Nova</span></a></td>
+</tr>
+
+<tr>
+<td class="celula_cinza_borda"><a
+href="https://files.dre.pt/2s/2022/06/120000000/0015100152.pdf"
+target="_blank"><span>Abertura do procedimento de revisão do Plano
+Diretor Municipal de Idanha-a-Nova</span></a></td>
+</tr>
+</tbody>
+</table>
+
+<p>&nbsp;&nbsp;</p>
+
+<table border="0" align="center" style="width: 100%;">
+<tbody>
+<tr>
+<td class="titulo_tabela">3.ª ALTERAÇÃO PLANO DIRETOR
+MUNICIPAL</td>
+</tr>
+
+<tr>
+<td class="celula_cinza_borda"><a
+href="https://www.idanha.pt/media/4922/deliberacao_camara.pdf"
+target="_blank"><span>Deliberação camarária</span></a></td>
+</tr>
+
+<tr>
+<td class="celula_cinza_borda"><span><span><a
+href="https://dre.pt/web/guest/home/-/dre/163863216/details/maximized?serie=II&amp;parte_filter=36&amp;dreId=163851409"
+ target="_blank"><span>Diário da República, Aviso n.º 9789/2021 de
+24 de maio</span></a><br />
+</span></span> </td>
+</tr>
+
+<tr>
+<td class="celula_cinza_borda"><span><span><a
+href="/media/348664/Aviso_DR.pdf" target="_blank"><span>Aviso
+Diário da República</span></a></span><br />
+</span> </td>
+</tr>
+
+<tr>
+<td class="celula_cinza_borda"><span><span><a
+href="/media/348672/Aviso_DR_Discusso_Publica.pdf"
+target="_blank"><span>Aviso Diário da República - Discussão
+Pública</span></a></span></span></td>
+</tr>
+
+<tr>
+<td class="celula_cinza_borda"><span><span><a
+href="/media/348656/Relatorio_Regulamento_CCDRC.pdf"
+target="_blank"><span>Relatório Regulamento CCDRC</span></a><br />
+</span></span> </td>
+</tr>
+
+<tr>
+<td class="celula_cinza_borda"><span><span><a
+href="/media/348648/Relatorio_Fundamentacao_CCDRC.pdf"
+target="_blank"><span>Relatório Fundamentação
+CCDRC</span></a><br />
+</span></span> </td>
+</tr>
+</tbody>
+</table>
+
+<p>&nbsp;</p>
+
+<table border="0" align="center" style="width: 100%;">
+<tbody>
+<tr>
+<td class="titulo_tabela">PLANO DIRETOR MUNICIPAL</td>
+</tr>
+
+<tr>
+<td class="celula_cinza_borda">Resolução de Conselho de Ministros
+43/94- <a href="/media/132223/PDM.pdf" target="_blank">Plano
+Diretor Municipal</a> (1994)</td>
+</tr>
+
+<tr>
+<td class="celula_cinza_borda">Declaração n.º 28/2001 (2.ª série) -
+<a href="/media/132217/PDM%201.pdf" target="_blank">Alteração ao
+PDM 2001</a></td>
+</tr>
+
+<tr>
+<td class="celula_cinza_borda">Declaração n.º 4/2004 (2.ª série) -
+<a href="/media/132220/PDM%202.pdf" target="_blank">Alteração ao
+PDM 2004</a></td>
+</tr>
+
+<tr>
+<td class="celula_cinza_borda">AVISO - <a
+href="/media/101800/2014_alteracao_PDM.pdf"
+target="_blank">Alteração do Plano Diretor Municipal de
+Idanha-a-Nova</a> (06/02/2014)</td>
+</tr>
+</tbody>
+</table>
+
+<p>&nbsp;</p>
+
+<p><strong>Para aceder às plantas do Plano Director Municipal de
+Idanha-a-Nova <a
+href="http://www.dgterritorio.pt/AcessoSimples/plantas.aspx?CONCNAME=IDANHA-A-NOVA&amp;TI=PDM&amp;IDIGT=73&amp;TP=TODOS"
+ target="_blank">clique aqui</a></strong><a
+href="http://www.dgterritorio.pt/AcessoSimples/plantas.aspx?CONCNAME=IDANHA-A-NOVA&amp;TI=PDM&amp;IDIGT=73&amp;TP=TODOS"
+ target="_blank">&nbsp;</a> (fonte: Sistema Nacional de Informação
+Territorial).</p>
+
+<p>&nbsp;</p>
+
+<p>Para aceder a mais informação georregerencia sobre ordenamento
+do território e PU e PP no ambito do SNIT (Sistema Nacional de
+Informação Territorial)&nbsp;<a
+href="http://www.dgterritorio.pt/sistemas_de_informacao/snit/igt_em_vigor__snit_/acesso_simples/"
+ target="_blank">clique aqui</a>.</p>
+
+<hr />
+<p>&nbsp;</p>
+  </div>
+  <!-- Go to www.addthis.com/dashboard to customize your tools -->
+  <div class="bg_addthis_sharing_toolbox">
+    <div class="addthis_sharing_toolbox"> </div>
+  </div>
+
+              <!-- FIM DO CONTEÚDO CONTENTOR DA DIREITA -->
+            </div>  
+          </div>         
+        </div>
+        <div id="container_shadow">&nbsp;</div>      
+      </div>
+    </div>
+    <!--FOOTER-->
+    <div id="bg_footer">
+      <div id="footer">
+        <div id="logo_footer"><img src="/css/site/img/adufes_footer.png" width="66" height="54" alt="Adufes Município de Idanha a Nova"/></div>
+        <div class="copyright">2026 &copy; MUNICÍPIO DE IDANHA A NOVA
+          <div class="navigation">
+            
+
+ | <a title="Contactos" href="/contactos.aspx" target="_self">Contactos</a>
+
+ | <a title="Mapa do Site" href="/mapa-do-site.aspx" target="_self">Mapa do Site</a>
+
+ | <a title="Política de Privacidade" href="/politica-de-privacidade.aspx" target="_self">Política de Privacidade</a>
+
+ | <a title="Política de Cookies" href="/politica-de-cookies.aspx" target="_self">Política de Cookies</a>
+  |
+
+          </div>
+        </div>
+        <div class="netsigma"><a title="Desenvolvido por Netsigma, Lda" href="http://www.netsigma.pt" target="_blank"><img alt="Logótipo - Netsigma, Lda" src="/css/site/img/netsigma.png" width="15" height="15" /></a></div>
+      </div>
+    </div>
+    <!-- FIM FOOTER -->
+  </div> 
+<script type="text/javascript">
+  $("a[href$=.pdf]:has(img)").addClass("document");
+  $("a[href$=.PDF]:has(img)").addClass("document");
+  $("a[href$=.doc]:has(img)").addClass("document");
+  $("a[href$=.docx]:has(img)").addClass("document");
+  $("a[href$=.DOC]:has(img)").addClass("document");
+  $("a[href$=.DOCX]:has(img)").addClass("document");
+  $("a[href$=.xls]:has(img)").addClass("document");  
+  $("a[href$=.xlsx]:has(img)").addClass("document");
+  $("a[href$=.XLS]:has(img)").addClass("document");  
+  $("a[href$=.XSLX]:has(img)").addClass("document");  
+  $("a[href$=.zip]:has(img)").addClass("document");  
+  $("a[href$=.ZIP]:has(img)").addClass("document");   
+</script>            
+
+<div class="aspNetHidden">
+
+	<input type="hidden" name="__VIEWSTATEGENERATOR" id="__VIEWSTATEGENERATOR" value="CA0B0334" />
+</div></form>     
+</body>
+</html>

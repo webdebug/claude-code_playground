@@ -1,0 +1,770 @@
+{
+  "docType": "metadata",
+  "document": "",
+  "metadataIdentifier": "ac54bbd2b3154d37953a6b4fd1ff7249",
+  "isHVD": "Sim",
+  "groupHVD": [
+    "Total",
+    "Observação da terra e do ambiente"
+  ],
+  "cartografia": "Cartografia Oficial",
+  "geographicCoverage": "PT1",
+  "geographicCoverageDesc": "Portugal Continental",
+  "geographicCoverageOrd": "02PT1",
+  "inspirecore": "Sim",
+  "openServiceType": [
+    "view",
+    "download",
+    "viewAndDowload"
+  ],
+  "legalConstraints": "Acesso público sem restrições",
+  "dataPolicy": "Dados abertos",
+  "denominatorRange": "10000_100000",
+  "denominatorRangeDesc": "De 1:10 000 a 1:100 000",
+  "denominatorRangeOrd": "02_10000_100000",
+  "resolutionRange": "undefined",
+  "resolutionRangeDesc": "Não definida",
+  "resolutionRangeOrd": "04_undefined",
+  "referenceDateOrd": "0001-01-01",
+  "dataFormat": [
+    "Microstation DGN",
+    "Autocad DWG/DXF",
+    "Autocad DWG/DXF",
+    "ESRI Shapefile",
+    "Outros"
+  ],
+  "dataFormatOrd": [
+    "Microstation DGN",
+    "Autocad DWG/DXF",
+    "Autocad DWG/DXF",
+    "ESRI Shapefile",
+    "ZZ01_other"
+  ],
+  "dataType": "vector",
+  "dataTypeOrd": "01vector",
+  "standardNameObject": {
+    "default": "ISO 19115 Sistema de Metadados dos Açores",
+    "langpor": "ISO 19115 Sistema de Metadados dos Açores"
+  },
+  "resourceTypeNameObject": {
+    "default": "Conjunto de dados geográficos",
+    "langpor": "Conjunto de dados geográficos"
+  },
+  "indexingDate": 1796755309265,
+  "dateStamp": "2026-12-03T00:00:00.000Z",
+  "mainLanguage": "por",
+  "resourceType": [
+    "dataset"
+  ],
+  "OrgObject": {
+    "default": "Direção-Geral do Território",
+    "langpor": "Direção-Geral do Território"
+  },
+  "pointOfContactOrgObject": {
+    "default": "Direção-Geral do Território",
+    "langpor": "Direção-Geral do Território"
+  },
+  "contact": [
+    {
+      "organisationObject": {
+        "default": "Direção-Geral do Território",
+        "langpor": "Direção-Geral do Território"
+      },
+      "role": "pointOfContact",
+      "email": "loja@dgterritorio.pt",
+      "website": "",
+      "logo": "",
+      "individual": "Direção-Geral do Território",
+      "position": "",
+      "phone": "(+351) 213819600",
+      "address": "Rua Artilharia Um, 107, Lisboa, 1099-052 LISBOA, Portugal"
+    }
+  ],
+  "cl_hierarchyLevel": [
+    {
+      "key": "dataset",
+      "default": "Conjunto de dados",
+      "langpor": "Conjunto de dados",
+      "link": "http://standards.iso.org/ittf/PubliclyAvailableStandards/ISO_19139_Schemas/resources/codelist/ML_gmxCodelists.xml#MD_ScopeCode",
+      "text": "dataset"
+    }
+  ],
+  "cl_maintenanceAndUpdateFrequency": [
+    {
+      "key": "notPlanned",
+      "default": "Não planeado",
+      "langpor": "Não planeado",
+      "link": "http://standards.iso.org/ittf/PubliclyAvailableStandards/ISO_19139_Schemas/resources/codelist/ML_gmxCodelists.xml#MD_MaintenanceFrequencyCode",
+      "text": "notPlanned"
+    }
+  ],
+  "cl_type": [
+    {
+      "key": "theme",
+      "default": "Tema",
+      "langpor": "Tema",
+      "link": "http://standards.iso.org/ittf/PubliclyAvailableStandards/ISO_19139_Schemas/resources/codelist/ML_gmxCodelists.xml#MD_KeywordTypeCode",
+      "text": "theme"
+    }
+  ],
+  "cl_accessConstraints": [
+    {
+      "key": "otherRestrictions",
+      "default": "Outras restrições",
+      "langpor": "Outras restrições",
+      "link": "http://standards.iso.org/ittf/PubliclyAvailableStandards/ISO_19139_Schemas/resources/codelist/gmxCodelists.xml#MD_RestrictionCode",
+      "text": "otherRestrictions"
+    }
+  ],
+  "cl_spatialRepresentationType": [
+    {
+      "key": "vector",
+      "default": "Vetorial",
+      "langpor": "Vetorial",
+      "link": "http://standards.iso.org/ittf/PubliclyAvailableStandards/ISO_19139_Schemas/resources/codelist/ML_gmxCodelists.xml#MD_SpatialRepresentationTypeCode",
+      "text": "vector"
+    }
+  ],
+  "resourceTitleObject": {
+    "default": "Altimetria de Portugal Continental 1:50 000",
+    "langpor": "Altimetria de Portugal Continental 1:50 000"
+  },
+  "creationDateForResource": [
+    "1990-01-01"
+  ],
+  "creationYearForResource": "1990",
+  "creationMonthForResource": "1990-01",
+  "revisionDateForResource": [
+    "2010-01-01"
+  ],
+  "revisionYearForResource": "2010",
+  "revisionMonthForResource": "2010-01",
+  "resourceDate": [
+    {
+      "type": "creation",
+      "date": "1990-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "revision",
+      "date": "2010-01-01T00:00:00.000Z"
+    }
+  ],
+  "resourceTemporalDateRange": [
+    {
+      "gte": "1990-01-01T00:00:00.000Z",
+      "lte": "1990-01-01T00:00:00.000Z"
+    },
+    {
+      "gte": "2010-01-01T00:00:00.000Z",
+      "lte": "2010-01-01T00:00:00.000Z"
+    }
+  ],
+  "resourceIdentifier": [
+    {
+      "code": "http://id.igeo.pt/cdg/ac54bbd2b3154d37953a6b4fd1ff7249",
+      "codeSpace": "",
+      "link": ""
+    }
+  ],
+  "resourceEdition": "",
+  "resourceAbstractObject": {
+    "default": "Este conjunto de dados integra os Conjuntos de Dados de Elevado Valor/HVD identificados de acordo com o Regulamento de Execução n.º 2023/138 da Diretiva (UE) 2019/1024, relativa aos dados abertos e à reutilização de informações do setor público.\n\nAltitude em formato vectorial à escala 1:50 000 de Portugal Continental. A informação encontra-se estruturada em 3D e 2D e inclui a rede geodésica e a altimetria. A rede geodésica nacional é composta por vértices geodésicos de 1ª ordem, de 2ª ordem e de 3ª ordem. A altimetria é composta por: curvas de nível, com equidistância de 25 metros, e por pontos de cota.\n\nOs guias de apoio à utilização de serviços WMS e WFS/ATOM podem ser acedidos na área de dados abertos do Portal da DGT (https://www.dgterritorio.gov.pt/dados-abertos).",
+    "langpor": "Este conjunto de dados integra os Conjuntos de Dados de Elevado Valor/HVD identificados de acordo com o Regulamento de Execução n.º 2023/138 da Diretiva (UE) 2019/1024, relativa aos dados abertos e à reutilização de informações do setor público.\n\nAltitude em formato vectorial à escala 1:50 000 de Portugal Continental. A informação encontra-se estruturada em 3D e 2D e inclui a rede geodésica e a altimetria. A rede geodésica nacional é composta por vértices geodésicos de 1ª ordem, de 2ª ordem e de 3ª ordem. A altimetria é composta por: curvas de nível, com equidistância de 25 metros, e por pontos de cota.\n\nOs guias de apoio à utilização de serviços WMS e WFS/ATOM podem ser acedidos na área de dados abertos do Portal da DGT (https://www.dgterritorio.gov.pt/dados-abertos)."
+  },
+  "OrgForResourceObject": {
+    "default": "Direção-Geral do Território",
+    "langpor": "Direção-Geral do Território"
+  },
+  "pointOfContactOrgForResourceObject": {
+    "default": "Direção-Geral do Território",
+    "langpor": "Direção-Geral do Território"
+  },
+  "contactForResource": [
+    {
+      "organisationObject": {
+        "default": "Direção-Geral do Território",
+        "langpor": "Direção-Geral do Território"
+      },
+      "role": "pointOfContact",
+      "email": "loja@dgterritorio.pt",
+      "website": "",
+      "logo": "",
+      "individual": "Direção-Geral do Território",
+      "position": "",
+      "phone": "(+351) 21 3819600",
+      "address": "Rua Artilharia Um, 107, Lisboa, 1099-052 LISBOA, Portugal"
+    }
+  ],
+  "resourceCreditObject": [
+    {
+      "default": "Direção-Geral do Território",
+      "langpor": "Direção-Geral do Território"
+    }
+  ],
+  "purposeObject": {
+    "default": "Produzir cartografia de base na escala 1:50 000 para Portugal Continental.",
+    "langpor": "Produzir cartografia de base na escala 1:50 000 para Portugal Continental."
+  },
+  "hasOverview": "true",
+  "resourceLanguage": [
+    "por"
+  ],
+  "inspireTheme_syn": [
+    "Altitude"
+  ],
+  "inspireTheme": [
+    "elevation"
+  ],
+  "inspireThemeFirst_syn": "Altitude",
+  "inspireThemeFirst": "elevation",
+  "inspireAnnexForFirstTheme": "ii",
+  "inspireAnnex": [
+    "ii"
+  ],
+  "inspireThemeUri": [
+    "http://inspire.ec.europa.eu/theme/el"
+  ],
+  "inspireThemeNumber": "1",
+  "hasInspireTheme": "true",
+  "tag": [
+    {
+      "default": "INSPIRECORE",
+      "langpor": "INSPIRECORE"
+    },
+    {
+      "default": "DGT",
+      "langpor": "DGT"
+    },
+    {
+      "default": "Cartografia Oficial",
+      "langpor": "Cartografia Oficial"
+    },
+    {
+      "default": "infoMapAccessService",
+      "langpor": "infoMapAccessService"
+    },
+    {
+      "default": "infoFeatureAccessService",
+      "langpor": "infoFeatureAccessService"
+    },
+    {
+      "default": "HVD",
+      "langpor": "HVD"
+    },
+    {
+      "default": "Observação da Terra e do ambiente",
+      "langpor": "Observação da Terra e do ambiente"
+    },
+    {
+      "default": "point",
+      "langpor": "point"
+    },
+    {
+      "default": "Altitude",
+      "langpor": "Altitude"
+    },
+    {
+      "default": "INSPIRE",
+      "langpor": "INSPIRE"
+    },
+    {
+      "default": "Altimetria",
+      "langpor": "Altimetria"
+    },
+    {
+      "default": "Curvas de Nível",
+      "langpor": "Curvas de Nível"
+    },
+    {
+      "default": "Pontos de Cota",
+      "langpor": "Pontos de Cota"
+    },
+    {
+      "default": "Vértices Geodésicos",
+      "langpor": "Vértices Geodésicos"
+    },
+    {
+      "default": "Altitude",
+      "langpor": "Altitude",
+      "link": "http://inspire.ec.europa.eu/theme/el",
+      "key": "http://inspire.ec.europa.eu/theme/el"
+    },
+    {
+      "default": "Nacional",
+      "langpor": "Nacional"
+    },
+    {
+      "default": "Portugal Continental",
+      "langpor": "Portugal Continental"
+    },
+    {
+      "default": "PT1",
+      "langpor": "PT1"
+    }
+  ],
+  "tagNumber": "18",
+  "isOpenData": "false",
+  "keywordType-theme": [
+    {
+      "default": "Altimetria",
+      "langpor": "Altimetria"
+    },
+    {
+      "default": "Curvas de Nível",
+      "langpor": "Curvas de Nível"
+    },
+    {
+      "default": "Pontos de Cota",
+      "langpor": "Pontos de Cota"
+    },
+    {
+      "default": "Vértices Geodésicos",
+      "langpor": "Vértices Geodésicos"
+    },
+    {
+      "default": "Altitude",
+      "langpor": "Altitude",
+      "link": "http://inspire.ec.europa.eu/theme/el"
+    }
+  ],
+  "keywordType-place": [
+    {
+      "default": "Portugal Continental",
+      "langpor": "Portugal Continental"
+    },
+    {
+      "default": "PT1",
+      "langpor": "PT1"
+    }
+  ],
+  "th_otherKeywords-Number": "10",
+  "th_otherKeywords-": [
+    {
+      "default": "INSPIRECORE",
+      "langpor": "INSPIRECORE"
+    },
+    {
+      "default": "DGT",
+      "langpor": "DGT"
+    },
+    {
+      "default": "Cartografia Oficial",
+      "langpor": "Cartografia Oficial"
+    },
+    {
+      "default": "infoMapAccessService",
+      "langpor": "infoMapAccessService"
+    },
+    {
+      "default": "infoFeatureAccessService",
+      "langpor": "infoFeatureAccessService"
+    },
+    {
+      "default": "HVD",
+      "langpor": "HVD"
+    },
+    {
+      "default": "Observação da Terra e do ambiente",
+      "langpor": "Observação da Terra e do ambiente"
+    },
+    {
+      "default": "point",
+      "langpor": "point"
+    },
+    {
+      "default": "Altitude",
+      "langpor": "Altitude"
+    },
+    {
+      "default": "INSPIRE",
+      "langpor": "INSPIRE"
+    }
+  ],
+  "th_otherKeywords-themeNumber": "4",
+  "th_otherKeywords-theme": [
+    {
+      "default": "Altimetria",
+      "langpor": "Altimetria"
+    },
+    {
+      "default": "Curvas de Nível",
+      "langpor": "Curvas de Nível"
+    },
+    {
+      "default": "Pontos de Cota",
+      "langpor": "Pontos de Cota"
+    },
+    {
+      "default": "Vértices Geodésicos",
+      "langpor": "Vértices Geodésicos"
+    }
+  ],
+  "th_httpinspireeceuropaeutheme-themeNumber": "1",
+  "th_httpinspireeceuropaeutheme-theme": [
+    {
+      "default": "Altitude",
+      "langpor": "Altitude",
+      "link": "http://inspire.ec.europa.eu/theme/el"
+    }
+  ],
+  "th_SpatialscopeNumber": "1",
+  "th_Spatialscope": [
+    {
+      "default": "Nacional",
+      "langpor": "Nacional"
+    }
+  ],
+  "allKeywords": {
+    "th_otherKeywords-": {
+      "title": "otherKeywords-",
+      "theme": "",
+      "keywords": [
+        {
+          "default": "INSPIRECORE",
+          "langpor": "INSPIRECORE"
+        },
+        {
+          "default": "DGT",
+          "langpor": "DGT"
+        },
+        {
+          "default": "Cartografia Oficial",
+          "langpor": "Cartografia Oficial"
+        },
+        {
+          "default": "infoMapAccessService",
+          "langpor": "infoMapAccessService"
+        },
+        {
+          "default": "infoFeatureAccessService",
+          "langpor": "infoFeatureAccessService"
+        },
+        {
+          "default": "HVD",
+          "langpor": "HVD"
+        },
+        {
+          "default": "Observação da Terra e do ambiente",
+          "langpor": "Observação da Terra e do ambiente"
+        },
+        {
+          "default": "point",
+          "langpor": "point"
+        },
+        {
+          "default": "Altitude",
+          "langpor": "Altitude"
+        },
+        {
+          "default": "INSPIRE",
+          "langpor": "INSPIRE"
+        }
+      ]
+    },
+    "th_otherKeywords-theme": {
+      "title": "otherKeywords-theme",
+      "theme": "theme",
+      "keywords": [
+        {
+          "default": "Altimetria",
+          "langpor": "Altimetria"
+        },
+        {
+          "default": "Curvas de Nível",
+          "langpor": "Curvas de Nível"
+        },
+        {
+          "default": "Pontos de Cota",
+          "langpor": "Pontos de Cota"
+        },
+        {
+          "default": "Vértices Geodésicos",
+          "langpor": "Vértices Geodésicos"
+        }
+      ]
+    },
+    "th_httpinspireeceuropaeutheme-theme": {
+      "id": "geonetwork.thesaurus.external.theme.httpinspireeceuropaeutheme-theme",
+      "multilingualTitle": {
+        "default": "GEMET - INSPIRE themes, version 1.0",
+        "langpor": "GEMET - INSPIRE themes, version 1.0",
+        "link": "http://www.eionet.europa.eu/gemet/inspire_themes"
+      },
+      "theme": "theme",
+      "keywords": [
+        {
+          "default": "Altitude",
+          "langpor": "Altitude",
+          "link": "http://inspire.ec.europa.eu/theme/el"
+        }
+      ]
+    },
+    "th_Spatialscope": {
+      "multilingualTitle": {
+        "default": "Spatial scope",
+        "langpor": "Spatial scope"
+      },
+      "theme": "",
+      "keywords": [
+        {
+          "default": "Nacional",
+          "langpor": "Nacional"
+        }
+      ]
+    }
+  },
+  "th_httpinspireeceuropaeutheme-theme_tree": {
+    "default": [
+      "Altitude"
+    ],
+    "key": [
+      "http://inspire.ec.europa.eu/theme/el"
+    ]
+  },
+  "cl_topic": [
+    {
+      "key": "imageryBaseMapsEarthCover",
+      "default": "Mapas de base, Coberturas Aéreas, imagens de Satélite",
+      "langpor": "Mapas de base, Coberturas Aéreas, imagens de Satélite"
+    },
+    {
+      "key": "elevation",
+      "default": "Altimetria, Batimetria",
+      "langpor": "Altimetria, Batimetria"
+    }
+  ],
+  "resolutionScaleDenominator": [
+    "50000"
+  ],
+  "maintenance": [
+    {
+      "frequency": "notPlanned"
+    }
+  ],
+  "MD_LegalConstraintsOtherConstraintsObject": [
+    {
+      "default": "Acesso público sem restrições",
+      "langpor": "Acesso público sem restrições",
+      "link": "http://inspire.ec.europa.eu/metadata-codelist/LimitationsOnPublicAccess/noLimitations"
+    },
+    {
+      "default": "Licença de utilização - CC-BY-4.0 (https://creativecommons.org/licenses/by/4.0/). Em qualquer utilização ou divulgação da informação, deve ser atribuída a respetiva autoria à Direção-Geral do Território (DGT), através da menção «Fonte: Direção-Geral do Território (DGT)», acompanhada da referência à licença CC BY 4.0 e da indicação de eventuais alterações efetuadas à informação.",
+      "langpor": "Licença de utilização - CC-BY-4.0 (https://creativecommons.org/licenses/by/4.0/). Em qualquer utilização ou divulgação da informação, deve ser atribuída a respetiva autoria à Direção-Geral do Território (DGT), através da menção «Fonte: Direção-Geral do Território (DGT)», acompanhada da referência à licença CC BY 4.0 e da indicação de eventuais alterações efetuadas à informação."
+    }
+  ],
+  "licenseObject": [
+    {
+      "default": "Acesso público sem restrições",
+      "langpor": "Acesso público sem restrições",
+      "link": "http://inspire.ec.europa.eu/metadata-codelist/LimitationsOnPublicAccess/noLimitations"
+    },
+    {
+      "default": "Licença de utilização - CC-BY-4.0 (https://creativecommons.org/licenses/by/4.0/). Em qualquer utilização ou divulgação da informação, deve ser atribuída a respetiva autoria à Direção-Geral do Território (DGT), através da menção «Fonte: Direção-Geral do Território (DGT)», acompanhada da referência à licença CC BY 4.0 e da indicação de eventuais alterações efetuadas à informação.",
+      "langpor": "Licença de utilização - CC-BY-4.0 (https://creativecommons.org/licenses/by/4.0/). Em qualquer utilização ou divulgação da informação, deve ser atribuída a respetiva autoria à Direção-Geral do Território (DGT), através da menção «Fonte: Direção-Geral do Território (DGT)», acompanhada da referência à licença CC BY 4.0 e da indicação de eventuais alterações efetuadas à informação."
+    }
+  ],
+  "extentIdentifierObject": [
+    {
+      "default": "Portugal Continental",
+      "langpor": "Portugal Continental"
+    },
+    {
+      "default": "PT1",
+      "langpor": "PT1"
+    }
+  ],
+  "geom": [
+    {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -9.68,
+            36.77
+          ],
+          [
+            -6.17,
+            36.77
+          ],
+          [
+            -6.17,
+            42.15
+          ],
+          [
+            -9.68,
+            42.15
+          ],
+          [
+            -9.68,
+            36.77
+          ]
+        ]
+      ]
+    }
+  ],
+  "location": "39.46,-7.925",
+  "coordinateSystem": [
+    "3763",
+    "27493",
+    "EPSG:4258"
+  ],
+  "crsDetails": [
+    {
+      "code": "3763",
+      "codeSpace": "EPSG",
+      "name": "3763",
+      "url": ""
+    },
+    {
+      "code": "27493",
+      "codeSpace": "EPSG",
+      "name": "27493",
+      "url": ""
+    },
+    {
+      "code": "EPSG:4258",
+      "codeSpace": "",
+      "name": "EPSG:4258",
+      "url": "http://www.opengis.net/def/crs/EPSG/0/4258"
+    }
+  ],
+  "specificationConformance": [
+    {
+      "title": "REGULAMENTO (UE) N. o 1089/2010 DA COMISSÃO de 23 de Novembro de 2010 que estabelece as disposições de execução da Directiva 2007/2/CE do Parlamento Europeu e do Conselho relativamente à interoperabilidade dos conjuntos e serviços de dados geográficos",
+      "date": "2010-12-08",
+      "link": "http://data.europa.eu/eli/reg/2010/1089",
+      "explanation": "Ver a especificação citada.",
+      "pass": "false"
+    }
+  ],
+  "conformTo_REGULAMENTOUENo10892010DACOMISSOde23deNovembrode2010queestabeleceasdisposiesdeexecuodaDirectiva20072CEdoParlamentoEuropeuedoConselhorelativamenteinteroperabilidadedosconjuntoseserviosdedadosgeogrficos": "false",
+  "lineageObject": {
+    "default": "A rede geodésica é obtida da base de dados da Rede Geodésica Nacional. A altimetria é obtida preferencialmente, por generalização cartográfica da informação da Série Cartográfica Nacional na escala 1:10 000. \nNos casos em que não verifique esta situação, os dados são obtidos por vectorização sobre os elementos de reprodução de edições anteriores. É parte integrante no processo de elaboração da altimetria, a verificação da sua consistência tridimensional.",
+    "langpor": "A rede geodésica é obtida da base de dados da Rede Geodésica Nacional. A altimetria é obtida preferencialmente, por generalização cartográfica da informação da Série Cartográfica Nacional na escala 1:10 000. \nNos casos em que não verifique esta situação, os dados são obtidos por vectorização sobre os elementos de reprodução de edições anteriores. É parte integrante no processo de elaboração da altimetria, a verificação da sua consistência tridimensional."
+  },
+  "format": [
+    "Microstation DGN",
+    "Autocad DWG",
+    "Autocad DXF",
+    "ESRI Shapefile",
+    "GIF",
+    "PNG",
+    "JPEG"
+  ],
+  "linkUrl": [
+    "https://geo2.dgterritorio.gov.pt/geoserver/altimetria/wms?request=getcapabilities&service=wms&version=1.3.0",
+    "https://geo2.dgterritorio.gov.pt/geoserver/altimetria/wfs?service=wfs&version=2.0.0&request=GetCapabilities",
+    "https://ogcapi.dgterritorio.gov.pt/collections/altimetria_curvas_nivel",
+    "https://ogcapi.dgterritorio.gov.pt/collections/altimetria_pontos"
+  ],
+  "linkProtocol": [
+    "OGC:WMS-1.3.0-http-get-capabilities",
+    "OGC:WFS-2.0.0-http-get-capabilities",
+    "OGC API – Features",
+    "OGC API – Features"
+  ],
+  "linkUrlProtocolOGCWMS130httpgetcapabilities": "https://geo2.dgterritorio.gov.pt/geoserver/altimetria/wms?request=getcapabilities&service=wms&version=1.3.0",
+  "link": [
+    {
+      "hash": "8978a92353a6568216b5a1edd07ed12c",
+      "idx": 1,
+      "protocol": "OGC:WMS-1.3.0-http-get-capabilities",
+      "mimeType": "",
+      "urlObject": {
+        "default": "https://geo2.dgterritorio.gov.pt/geoserver/altimetria/wms?request=getcapabilities&service=wms&version=1.3.0",
+        "langpor": "https://geo2.dgterritorio.gov.pt/geoserver/altimetria/wms?request=getcapabilities&service=wms&version=1.3.0"
+      },
+      "descriptionObject": {
+        "default": "Serviço de visualização WMS",
+        "langpor": "Serviço de visualização WMS"
+      },
+      "function": "",
+      "applicationProfile": "",
+      "group": 0
+    },
+    {
+      "hash": "b472754a821f7804e3356f8c9bd1575d",
+      "idx": 2,
+      "protocol": "OGC:WFS-2.0.0-http-get-capabilities",
+      "mimeType": "",
+      "urlObject": {
+        "default": "https://geo2.dgterritorio.gov.pt/geoserver/altimetria/wfs?service=wfs&version=2.0.0&request=GetCapabilities",
+        "langpor": "https://geo2.dgterritorio.gov.pt/geoserver/altimetria/wfs?service=wfs&version=2.0.0&request=GetCapabilities"
+      },
+      "descriptionObject": {
+        "default": "Serviço de descarregamento WFS",
+        "langpor": "Serviço de descarregamento WFS"
+      },
+      "function": "",
+      "applicationProfile": "",
+      "group": 0
+    },
+    {
+      "hash": "435cf6af3367dfabb8be7b5f96ed33d2",
+      "idx": 3,
+      "protocol": "OGC API – Features",
+      "mimeType": "",
+      "urlObject": {
+        "default": "https://ogcapi.dgterritorio.gov.pt/collections/altimetria_curvas_nivel",
+        "langpor": "https://ogcapi.dgterritorio.gov.pt/collections/altimetria_curvas_nivel"
+      },
+      "function": "",
+      "applicationProfile": "",
+      "group": 0
+    },
+    {
+      "hash": "c4a88bad983c4f046b8926aa3f8c426a",
+      "idx": 4,
+      "protocol": "OGC API – Features",
+      "mimeType": "",
+      "urlObject": {
+        "default": "https://ogcapi.dgterritorio.gov.pt/collections/altimetria_pontos",
+        "langpor": "https://ogcapi.dgterritorio.gov.pt/collections/altimetria_pontos"
+      },
+      "function": "",
+      "applicationProfile": "",
+      "group": 0
+    }
+  ],
+  "linkUrlProtocolOGCWFS200httpgetcapabilities": "https://geo2.dgterritorio.gov.pt/geoserver/altimetria/wfs?service=wfs&version=2.0.0&request=GetCapabilities",
+  "linkUrlProtocolOGCAPIFeatures": [
+    "https://ogcapi.dgterritorio.gov.pt/collections/altimetria_curvas_nivel",
+    "https://ogcapi.dgterritorio.gov.pt/collections/altimetria_pontos"
+  ],
+  "recordGroup": "ac54bbd2b3154d37953a6b4fd1ff7249",
+  "recordOwner": "admin admin",
+  "uuid": "ac54bbd2b3154d37953a6b4fd1ff7249",
+  "harvesterUuid": "0e20518b-3811-438b-852a-03c80b428316",
+  "displayOrder": "0",
+  "groupPublishedId": "1",
+  "popularity": 132,
+  "userinfo": "admin|admin|admin|Administrator",
+  "groupPublished": "all",
+  "isPublishedToAll": "true",
+  "record": "record",
+  "draft": "n",
+  "changeDate": "2026-12-03T00:00:00Z",
+  "id": "18112",
+  "createDate": "2026-10-22T23:00:00Z",
+  "isPublishedToIntranet": "false",
+  "owner": "1",
+  "groupOwner": "2",
+  "logo": "/images/logos/0e20518b-3811-438b-852a-03c80b428316.png",
+  "hasxlinks": "false",
+  "featureOfRecord": "record",
+  "isPublishedToGuest": "false",
+  "extra": "null",
+  "documentStandard": "iso19139",
+  "valid": "-1",
+  "isTemplate": "n",
+  "rating": "0",
+  "isHarvested": "true",
+  "userSavedCount": "0",
+  "sourceCatalogue": "0e20518b-3811-438b-852a-03c80b428316",
+  "overview": [
+    {
+      "data": "data:image/png;base64, iVBORw0KGgoAAAANSUhEUgAAAHcAAABuCAYAAAAd4IzZAAAUqElEQVR4Xu1dC5wdVXk/+ALk0aL1hSS7eTTis9oWa6tWEbUFW+sr/qQKWqgIaqutID4oDQ8hiFK1/LBBEOUXUrh3ZjYhEIpIE4pUkCgWTEBCHpuQkN29d2bu7rLZTbKZfv/vzNzHN3N3586dO/fu7v3/ft8v2Z0zZ2fOf8453/nO931HqZmGnHe0ytnzVZ/zTmW6n1GGc40yCmuVWbyf/v9rZdpblWEPkuyj/x9UpjNKvy/Qz0+TPKLy9l1U9ib6/TL6+XSq540qN/IS5XnPkX+qi1ZjxZ4XKnP4rUTE10l+TuL4pHmpCT4Ew35KGe71yiydoXLuAvkYXaQBzztM5UZfTo39eWXZd+seGCJkkmSMru2hMuuJ7BXKci+nn79CP39OWaUz6foH1erSaarP/TD9/hPUy88h4i6i3/87iaF7ueOSTITqN+xDVOfjNCJcqfpKb1YbvefLx+yiEazzjiUCPkKN+l/UuOO1je0coKH0SR5OLfvjdP0Nyhp+MX0Jh8lqGkJu0wt4iLdKf0l/+wr62/9NdRciyKZe7Vyi1gy/SlbRxVQwx07we9OIaNRRauxblVE8S91JPTnnPVfe2hLctP0Ilaf53HC+Q6Rur30mmg4wmpjuu5v+sGYvqGGskVdTI91ADbi/qgHHSO4h+ZRa4x0j78ocy0jJyhf/jMj+Hk8BtaPJo3RtqfrelsPlbXMXxvCJ1BtN6gUVUg2HGs7+msoNvlwW7xjkvCOp136MnvcBPSf7z27ZTyjL+RB/CHMWa4aOIW30clWtwBhOP/37RZXbdaQs3rnAqGO/jXrzT+jZD1R6M83XlvMHc2u4xhcNzdV0dlQaAv93z1brvSNk8ZkDIhGaNLT1oCdjirForl5ZPFaWnn2w9r6UXnhd1cvjS/+WWktr19kCfLyG/df0XlsrI5K9nUh+hyw6e2A6J9Owu8t/2UP+F/4GWWzWYK33QnrHb6ryuhyaNU1D67xZpHCt2Ph8pU17ej4y7FEegrNayrQbmHcN57GqKegBtXpsniw285ArvchXNAKF6TGVK75GFpv1QG81CtdVmUn3Kqv4p7LYzIG5r4d66WZ/SJokYm9Ud3tHyWJzBjCjWu5S6sklfwTbRwrYJ2aeNm0UTizPr1jqWM7f8ct1QcO0/TpWsIJ52HS+JIt0LrDmM+2iPwwP07/vl0XmPNaMvoza5hd+D8bK4V86f4vRtN+q2AbMX+Ugr/u6iMbNe4/iTZEywfbyzh3doChVeuwuZRVeLYt0IaAVrbVlgi33ws6bg/ucXnrAp31iB9he3EU8wNRqunf6+gkpnvbnZZH2AcsdbGTrhxvpDsUJALOr6dznt+GE6nPfK4tkD2xu6y059NhxZQ3/lSzSRUzknnkJ9WDdSeAgYA0vkUWyhelc5j/MJC13zpSXu2gQbBsoDvid5bft23DIFd9TZVK8vvMUgWzged4SkovSktW7J66+7PGxyWWb93nf3zr+y/2ed5Isk1Tks0fDfPYVKu/s9b+wX8+qXZ0G0d/ff6c3QyCfPQwstoN5FqY0o/T7skhmyO0iZc75c1LoPkvzFWy3X5VFWo1tW7c9KRuxUyGfPQzYR/WiG+6kZ8jLLQH2SNc4b1LwpcL+rwGnNH/pVSP2nfLWVmP2kJuzf6eqUe/JzE/IdP7BN9MJMqV0yZ0K8tlrgV6j59nxTC1QhnMW/d1qr8g60iV3Kshnr4A3ncva8eXycstxu7tAmaX30d++mkiEy+uMINd13d+OjY1d5UVor1VyQ+WOMIaHhx/wwveUZXJy8mLbtq8bHR11q24LQT67BgzapnO7JtZ5ih212wnDvi1MbOeRe/DgwVX0z7TGCE+TVBd79uxZJe+JAhVdUiqVfiPvDyDLa8DXiXstjNvOJ+XlzGE6N4SJ7SxyqRfd48UgFvBSIhfwpqhLltUwCyv9xtumct4L5OXMYTo/DhPbWeQSYhoNpiYEaJDcJQcmJnKyDkCWVarPXaQC358+9zx5uS0w3VvCxHYOuRO6cWP1WsBLkVyAbllC8/SQrEeWg6Z6o994/R3RawHTyYWJ7QxyqVH3eg0QC3gpkwuMj48vl/XUlrjDPY7IfZYbznLPr73YRuTsvjCx7SH31pUrT92+ffsGyI4dO+4tFBpfInotIJduWzLwzMDNwbNBaksg9hWNZtjPKmvkpbUX24h88Y4wse0hNw14LSB3arArJqLUQa67Tl5uKwLfo5B0yY0HRJgHViEkAukk5Iv3hontkhsfmGN1o7kdF1JZcUnpkpsIwZBsOjfLS22H6f5vmNguufGAFAWmrYOirdLH5eXWg+Z7ZIyB49h673nyqjKLD4eJbTG5CFyD2bUFAWxepuRa7rv8BptQq4Z/T15OH0Tm6tHXK46qp2WOYW/xfYmGfI+PnYpzThWupKXZBzg1QYjYlMmFTzG8EA37WoVkZKb7DNU/pDilA40clnulyttvj0xbhHtzNr1P8SP0XEiH9C3WYerAy5hcpDOAIrWppXu2K6hh8pxX4v/i7ddOJymQi55p2n+rQplr6soOBU8Qq/QxIv7bdN8DRD6SlIn3sT8j/1QALzNysQQyqLHxQIb9fXk5NeSG/oheeGNEYzUhTZKLXFbB7ldtvQdJtpD8quw71rC4fy//XAAvM3LhbRGEGSLJVyuAnSV83aEGYBlRnFjMuVEhj6PFmwQP6wYOlRXSBLlrafoxnE0RddIU4bxJBYFaMMHqHJO1ic+mE+SyqgMvM3J5UxzxtJDia+XlprBs2XNoGL5QYetQvjwCkpFADAFSUUCvstwLVCU0NEISkgtFyXR+Fq4P6QLdhbI4wyx9lq5HvQfSFD5REUTzuV+Tt1fDy4zcPCkRuqHGVJ/zu/JyU7Dsc8NzkQMHgEfVfw4dL4tHgofOesN5QnLhoxWqC+JeIYuWwT3YriQ1qQhs8T2y+FTwMiM3eFH0kDRhlk5SwfKqWhA6gUCyRmDa/xGqhyUBuTpnB/JfyboO1u21AXRi0PBzIMNcA/AyI9dyrtWNXvypvJQYHMmGRJwRDWG558ri0yJNcs3iW8L1sOzmWKipgHk0fB86Rn/k+rwOvMzIxSYBP6CbnqaMsETZALoRdiVK3ZMquXWGZMP+pSwagk5CGr4XyiIScseElx25WKfxA35DXkoE7rU12eKq5TJZPBZSJddeHq7HAbnrZdEQEKgl79P3HlJrx14pi9eDlx25pNzoB/yKvJQIZuHdoZfXREwmDlNMRm60MYZdZWU9LPfJoiFA4Qzfh7Yb79Seu91/wM/JS4mgcyeHGwCRCw3MSzWISe7ixYsPX9Sz4KKF8+fvXNjTO7q4p2ftkvnza5Wkyu6XlN+wWXQqmAMLI+5D2xXrLuki4GVIrs4Mnla8bTASSIkz7NVDTHIX9fRcvain16uReT398+fPP65ciAPJZD38fI7KDR5dVV0YRum00H1a7pFFp4KXGbnl3SDnb+SlhsFrQaeOZal4kyweGzHIPeGEE45Ebw2Ry7LggnJd+hl3h+tyoPB9oFwuCvVGJaP4aVl0KniZkzvdi8VB377e0IsHglS1SRGD3EWLFs0Lk6plQW/viurq6EP7UrgutAFpzNjciAISfZu2TNWPezbx2rkBeNmR6wz5jd/8sJxz3hh6+UAsd7ksHhsxyO3t7T1icU9vURILWdjb+8Xq6vx1ePQeMbIGyG09ziFVzkBT9U6wybt/WFM2BrzsyLW36QctNa9Q5QpvDjVAWQrXyeKxEYNcgEg8j8g8WEPu/J4njj/++HAmALNIa1bs/Mg6HRD8CBH3j7yRki+er2AzDpcZJTlNVhsHXnbk+tt9ltv8Uig39KpQIwRiuTlZPDZikks4bPGCBe9d2NOTXzCvd/2i3t6raC5+kShTAdL2mYXblQ4sj6i/jmAobiJ3tJchuf7uiF3faB4XWOtF75ygQR5TSdPhxSe3cWCz3ip9O1x3hCDjjOF+utlIDC87coO5hBqwWWAdW3/fc2TapUY9tIpcbHGazoYq8vDs99Eo800Fa5rlXKLgCqTP/OuVtyeFlx25vnqfd++VlxIBp3SESPAFrilJ0Apy87T0Q2RFhdjHWCHMAF5m5FaM/E/LS4mgHcQiiEAD2skiGXAymKyrGXKRD7rW06M/y/AZLzNykTxMv+AYB4I1CxxZWtdFhn6/2n69vGVKYBcpcv81IbnwUpRnBeLgiQzhZUYuZ2CFtgjDvv06eblhsGtN1TkHUvJFqyHFCl6Eso5myI2K9bWclbJYK+FlRu664rE03/h5+N2PysuJgPPv6vfeSfZHigPOws7n+0XUk5TcyHxW8ML4Bukdp+jN/DqCDLVIP4yMegk1ZuJuyeTk5A8lodVwXXezpz+AJfL+xsDJTexf8UtyTseUgONnQo3oC5zx8sV/42NV60EfxBQ291ULQmAaRSWdcHLRWX72+uklTq43EoEckDQxMXHF4MDAj3bt3HnX8PDwYC2V9VFy3W27d+++bWRk5DueJjsB4Vrl9/jF08q9n8s9l0YEnRW8voxyA/HhxdRIfNhD8S8UH61a41gXvbzC0gU28Vv6j5vWRSZA3smH6mleNsizdUEC9cBHa+lqHgcOHLik+u9MD2vkHfohcRZdilojn1zp/CiiMeKLVfwp56OSv68RPtGTNF531bRJR+GTjP3XUB3Nim0rbCf6IBIul8SkgW3btj1Y/TrTA8aFYHcon8IGQjV0RMMXKo7vMUVrtJexBQmJp+sbR2rFct8jHyEEPuaVjzUP39+c7A5WHK0id+v2HY/I15keVhDgTNpkK4AAM2352VFf2XJAqqOH5cFKdlid9Izuc/YrnbPDVeUgLfq9hcgB+0HeM45zsifvCrGTeXUKwr0KByBHiQ4KQ2+Pk7KQHdI9PSxDMUoVe0fHvyBfZ3oYzj/xw+FsIBw62Cpg7xO+VOyFaC8nYpA958daWy0uZe09Cvg4Vg28jM9YgKMahnzeR41WZupidXGewr5tLSk5PsEa5tMowXzO235Dr2Dbct11N5O7MVCwPK0ZX4x5shm5dsvY45dueta75sl921CnfKXpwVtg/sHFfaTgzEYgyiFEDK0U4ipjAXKFV/pzbAS5tNSS+8HNgA8M8c9uSuznxnMjlBcH8+5P5OUZDzS45fyPIGI/r1+TwHSviiAWH0sx1tQQF0bxo7ped18j7rNhwLCvH3Cso8+PTwK2JwsiDPfnslhsYCNf1qfl6bquOo1C6xobuF7Lvltebgy3kKYXGA7S8mPuBMAkGhXe0sw79pVODdWn5X5ZNDGsERzyGKz3Uzgj0bRXcGV5UuvbnYo3LfDRdCESYOdeKovGBg58lvWxuF+WRRPDcK/XdSLBai6F3Bwcr+ur/PAjmg2oF8DVzKFXpmOE66O1vLU3HSMQNPMgYD2vl1fpAOtF/cD9HZeTKgmQwl8SoSXZWbaG+8cqyCJfQ26K+TIN57t+vYOc/SA1GCOvrTx88Wx5ecZBB05rF95qgZdjo8sg7ZqzM1QXbNZpJYtBMHcl9f+/ysvNQe8U6UypBo33DcTBdCzq7VIhBwei96cDcmggHYLcqdIKzw+SbgFGItB7dKB6utkOGPyFskEew83V8vKMAyxapvNQiFxNcMmfis5Q+cIpCod3sBWtdBINj5/kDQl9qnftfdp3+dx6W36JgL8dmGfTcDeuCyT50i+yPxUvjXYDvSDvrKlaXtQRuj51GUxZuakSiSXCui2HlyMh4Eab5mgQwpqhY1QlkHpDK1LlZQ7sV2tHgIfKPSS2wORY/CFvG7YCHOXgfzx97inycvownQ/yV6y/5E/JyzMWUH6guCAdkmXfRtPQo5o8fyoy7H2K0yQhNaBzjTKH39/SDRW9oeEP/fat8nJrwI3gO65j3lk98hpZZNYhTcN/HGgPz/v9j6rAa9zMwKc0B2fU25sTRw50EQFs2NjY5w7m8hTMjI2iz3knPYS/WU2aZZoa4lxG3j61PPcjY2zbUI4mgI+z21A0eRcRgFOd4ei0FWxQaac1ENpy2eGcv7Y2DCGzBNhSRXIyPRwPqb6BRbJI9tCeATqmF9Yaa/htskgX00Bnpn/Q77GjarX9dlmkfYBHQHn9S8uHRuN/5jLu9o4qj36cKbfUWSfBMHB2vU5d77F3YBOR5nMGnIHOD3EFsWnuIqUOzswKN1PuwXD9LDtldyGgj4i/r0ysaX+581ccem8z0PjGVRr5rGYbeBpzg3isQ6RI/XPDLrltg0508pT/8LQWds9JbW9zpkOnAPYjC+2Jmendon2Cg4MwDnHkQj0H87kAPhuxdGbZVQamW6RqmLHAvILUCMGZBjgPCPuTcw1QnPhADr8dkDx1Viicy9Y/j7TAC3n+1UPRGCcwazCF3owF1v3wXuF3d+Bhee+s8wHnucao9jWiRfts7sU572iFXM5l3zPMr/aFs2IPPBIcelk0qwzjBziiHlau2QIEivWVTq8oTUzs44nDVGYUoFjgjDzTqXj8w/iBoRrWmpkKHepxssKZg+X34vDSS9lfa04B0Qs6PYOOWNONMaDy7vmt8fBrEdBT80V8rD8rK4760K119BF3gPG/nUADmIVbFNxYyiTDCFK8lE2anWq1wVTCwWTuxjKp2iDxC/r5fR373G0BO147N2ijR3muOsjDnOWcla6XfULAEGMU/oSfs3rE0fIQTzddY80UwFk9yKLOqQmqGg/zF9L4wtqFTe0k5xE1DBgehl+s2DvSXkH/1uasYj9l11RWcfq8G11UAV4ISE6tIx0qCTd1j57ko07hHM5DY+kt7ETW7FCIVAmc/MQ+ner9rtKHb8geSqS6m6nMBRx10EWT0Jau84jQOxTvNkUlu8aWGSIFbJxn/wOFQxZN96sKiUpxpKvlfEjBU4QDyt2z2aZr2F+n/1/HgczaanSA501ZNwwwRvFhIvtiDv9s9iPqog4wHMMJHAYBHPGSt3GySIysMo0If0AP8oGLlrs09gmhXaQMpCTgfJVQdOxzFA5UNgprSdu+X3FuKXsr9bxBxU7lbC1yOZAc62w4oeXdu/jcQjaRuh+me0/MZj7PHv8PFIqPv0cmxUcAAAAASUVORK5CYII=",
+      "url": "https://geo2.dgterritorio.gov.pt/pedidos/images/DGT_Logo_iniciais.png"
+    }
+  ]
+}

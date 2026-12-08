@@ -1,0 +1,694 @@
+{
+  "docType": "metadata",
+  "document": "",
+  "metadataIdentifier": "528a3b46-555a-4472-85d3-d06c18c34be5",
+  "cartografia": "Cartografia Oficial",
+  "geographicCoverage": "PT1",
+  "geographicCoverageDesc": "Portugal Continental",
+  "geographicCoverageOrd": "02PT1",
+  "openServiceType": [
+    "view",
+    "download",
+    "viewAndDowload"
+  ],
+  "dataPolicy": "Dados abertos",
+  "denominatorRange": "10000_100000",
+  "denominatorRangeDesc": "De 1:10 000 a 1:100 000",
+  "denominatorRangeOrd": "02_10000_100000",
+  "resolutionRange": "undefined",
+  "resolutionRangeDesc": "Não definida",
+  "resolutionRangeOrd": "04_undefined",
+  "referenceDateOrd": "0001-01-01",
+  "dataFormat": [
+    "GML",
+    "TIFF",
+    "Outros"
+  ],
+  "dataFormatOrd": [
+    "GML",
+    "TIFF",
+    "ZZ01_other"
+  ],
+  "dataType": "vector",
+  "dataTypeOrd": "01vector",
+  "standardNameObject": {
+    "default": "ISO 19115:2003 - Geographic Information - Metadata e Norma de Metadados do Ordenamento do Território e Urbanismo (MOTU)",
+    "langpor": "ISO 19115:2003 - Geographic Information - Metadata e Norma de Metadados do Ordenamento do Território e Urbanismo (MOTU)"
+  },
+  "standardVersionObject": {
+    "default": "Perfil MOTU",
+    "langpor": "Perfil MOTU"
+  },
+  "indexingDate": 1796744749473,
+  "dateStamp": "2026-03-06T00:00:00.000Z",
+  "mainLanguage": "por",
+  "otherLanguage": [
+    "por"
+  ],
+  "otherLanguageId": "locale_por_POR",
+  "cl_characterSet": [
+    {
+      "key": "utf8",
+      "default": "UTF8",
+      "langpor": "UTF8",
+      "link": "http://www.isotc211.org/2005/resources/Codelist/gmxCodelists.xml#MD_CharacterSetCode",
+      "text": "utf8"
+    }
+  ],
+  "resourceType": [
+    "series"
+  ],
+  "OrgObject": {
+    "default": "Direção-Geral do Território",
+    "langpor": "Direção-Geral do Território"
+  },
+  "pointOfContactOrgObject": {
+    "default": "Direção-Geral do Território",
+    "langpor": "Direção-Geral do Território"
+  },
+  "contact": [
+    {
+      "organisationObject": {
+        "default": "Direção-Geral do Território",
+        "langpor": "Direção-Geral do Território"
+      },
+      "role": "pointOfContact",
+      "email": "dgterritorio@dgterritorio.pt",
+      "website": "https://www.dgterritorio.gov.pt",
+      "logo": "",
+      "individual": "Direção-Geral do Território",
+      "position": "",
+      "phone": "(+351) 213 819 600",
+      "address": "Rua Artilharia Um, 107, Lisboa, 1099-052, Portugal"
+    }
+  ],
+  "cl_hierarchyLevel": [
+    {
+      "key": "series",
+      "default": "Série",
+      "langpor": "Série",
+      "link": "http://standards.iso.org/ittf/PubliclyAvailableStandards/ISO_19139_Schemas/resources/Codelist/ML_gmxCodelists.xml#MD_ScopeCode",
+      "text": "series"
+    }
+  ],
+  "cl_function": [
+    {
+      "key": "information",
+      "default": "Informação",
+      "langpor": "Informação",
+      "link": "http://www.isotc211.org/2005/resources/Codelist/gmxCodelists.xml#CI_OnLineFunctionCode",
+      "text": "Informação"
+    },
+    {
+      "key": "download",
+      "default": "Download",
+      "langpor": "Download",
+      "link": "http://standards.iso.org/ittf/PubliclyAvailableStandards/ISO_19139_Schemas/resources/Codelist/ML_gmx Codelists.xml#CI_OnLineFunctionCode",
+      "text": "Importação/ Download"
+    }
+  ],
+  "cl_country": [
+    {
+      "key": "POR",
+      "default": "POR",
+      "langpor": "POR",
+      "link": "http://www.isotc211.org/2005/resources/Codelist/gmxCodelists.xml",
+      "text": "POR"
+    }
+  ],
+  "cl_type": [
+    {
+      "key": "theme",
+      "default": "Tema",
+      "langpor": "Tema",
+      "link": "http://standards.iso.org/ittf/PubliclyAvailableStandards/ISO_19139_Schemas/resources/Codelist/gmxCodelists.xml#MD_KeywordTypeCode",
+      "text": "Temática"
+    },
+    {
+      "key": "place",
+      "default": "Lugar",
+      "langpor": "Lugar",
+      "link": "http://standards.iso.org/ittf/PubliclyAvailableStandards/ISO_19139_Schemas/resources/Codelist/gmxCodelists.xml#MD_KeywordTypeCode",
+      "text": "Toponímica"
+    }
+  ],
+  "cl_accessConstraints": [
+    {
+      "key": "otherRestrictions",
+      "default": "Outras restrições",
+      "langpor": "Outras restrições",
+      "link": "http://standards.iso.org/ittf/PubliclyAvailableStandards/ISO_19139_Schemas/resources/Codelist/ML_gmxCodelists.xml#MD_RestrictionCode",
+      "text": "OutrasRestrições"
+    }
+  ],
+  "cl_classification": [
+    {
+      "key": "unclassified",
+      "default": "Não classificado",
+      "langpor": "Não classificado",
+      "link": "http://standards.iso.org/ittf/PubliclyAvailableStandards/ISO_19139_Schemas/resources/Codelist/ML_gmxCodelists.xml#MD_ClassificationCode",
+      "text": "NãoClassificado"
+    }
+  ],
+  "cl_spatialRepresentationType": [
+    {
+      "key": "vector",
+      "default": "Vetorial",
+      "langpor": "Vetorial",
+      "link": "http://standards.iso.org/ittf/PubliclyAvailableStandards/ISO_19139_Schemas/resources/Codelist/gmxCodelists.xml#MD_SpatialRepresentationTypeCode",
+      "text": "Vectorial"
+    }
+  ],
+  "resourceTitleObject": {
+    "default": "SRUP - Reserva Agrícola Nacional",
+    "langpor": "SRUP - Reserva Agrícola Nacional"
+  },
+  "resourceAltTitleObject": [
+    {
+      "default": "SRUP - RAN",
+      "langpor": "SRUP - RAN"
+    }
+  ],
+  "creationDateForResource": [
+    "2021-01-04"
+  ],
+  "creationYearForResource": "2021",
+  "creationMonthForResource": "2021-01",
+  "resourceDate": [
+    {
+      "type": "creation",
+      "date": "2021-01-04T00:00:00.000Z"
+    }
+  ],
+  "resourceTemporalDateRange": [
+    {
+      "gte": "2021-01-04T00:00:00.000Z",
+      "lte": "2021-01-04T00:00:00.000Z"
+    }
+  ],
+  "resourceIdentifier": [
+    {
+      "code": "SRUP",
+      "codeSpace": "",
+      "link": ""
+    }
+  ],
+  "resourceAbstractObject": {
+    "default": "Servidão e Restrição de Utilidade Pública (SRUP) - Reserva Agrícola Nacional (RAN), em vigor em Portugal Continental.\nA RAN é o conjunto das áreas que em termos agroclimáticos, geomorfológicos e pedológicos apresentam maior aptidão para a atividade agrícola. As áreas da RAN devem ser afetas à atividade agrícola e por isso, numa ótica de uso sustentado e de gestão eficaz do espaço rústico, são áreas non aedificandi nas quais são interditas todas as ações que diminuam ou destruam as potencialidades para o exercício da atividade agrícola.\nA cartografia da RAN é elaborada ao nível municipal, sendo publicada na respetiva Planta de Condicionantes do Plano Diretor Municipal (PDM).\nA informação geográfica fornecida através dos respetivos serviços Web foi produzida pela DGT e por outras entidades oficiais, a partir de informação legalmente depositada no Sistema Nacional de Informação Territorial (SNIT) relativa à delimitação da RAN.\nA informação disponibilizada está em constante atualização, sendo os novos dados geográficos atualizados, em alguns casos, diariamente em face de alterações que ocorram na Base de Dados Geográfica do SNIT.\nA presente ficha de metadados foi atualizada em 06 de março de 2026.",
+    "langpor": "Servidão e Restrição de Utilidade Pública (SRUP) - Reserva Agrícola Nacional (RAN), em vigor em Portugal Continental.\nA RAN é o conjunto das áreas que em termos agroclimáticos, geomorfológicos e pedológicos apresentam maior aptidão para a atividade agrícola. As áreas da RAN devem ser afetas à atividade agrícola e por isso, numa ótica de uso sustentado e de gestão eficaz do espaço rústico, são áreas non aedificandi nas quais são interditas todas as ações que diminuam ou destruam as potencialidades para o exercício da atividade agrícola.\nA cartografia da RAN é elaborada ao nível municipal, sendo publicada na respetiva Planta de Condicionantes do Plano Diretor Municipal (PDM).\nA informação geográfica fornecida através dos respetivos serviços Web foi produzida pela DGT e por outras entidades oficiais, a partir de informação legalmente depositada no Sistema Nacional de Informação Territorial (SNIT) relativa à delimitação da RAN.\nA informação disponibilizada está em constante atualização, sendo os novos dados geográficos atualizados, em alguns casos, diariamente em face de alterações que ocorram na Base de Dados Geográfica do SNIT.\nA presente ficha de metadados foi atualizada em 06 de março de 2026."
+  },
+  "cl_resourceCharacterSet": [
+    {
+      "key": "utf8",
+      "default": "UTF8",
+      "langpor": "UTF8",
+      "link": "http://www.isotc211.org/2005/resources/Codelist/gmxCodelists.xml#MD_CharacterSetCode",
+      "text": "utf8"
+    }
+  ],
+  "OrgForResourceObject": {
+    "default": "Direção-Geral do Território",
+    "langpor": "Direção-Geral do Território"
+  },
+  "custodianOrgForResourceObject": {
+    "default": "Direção-Geral do Território",
+    "langpor": "Direção-Geral do Território"
+  },
+  "contactForResource": [
+    {
+      "organisationObject": {
+        "default": "Direção-Geral do Território",
+        "langpor": "Direção-Geral do Território"
+      },
+      "role": "custodian",
+      "email": "dgterritorio@dgterritorio.pt",
+      "website": "https://www.dgterritorio.gov.pt",
+      "logo": "",
+      "individual": "Direção-Geral do Território",
+      "position": "",
+      "phone": "(+351) 213 819 600",
+      "address": "Rua Artilharia Um, 107, Lisboa, 1099-052, Portugal"
+    }
+  ],
+  "hasOverview": "false",
+  "resourceLanguage": [
+    "por"
+  ],
+  "inspireTheme_syn": [
+    "Area management/restriction/regulation zones and reporting units"
+  ],
+  "inspireTheme": [
+    "area management/restriction/regulation zones and reporting units"
+  ],
+  "inspireThemeFirst_syn": "Area management/restriction/regulation zones and reporting units",
+  "inspireThemeFirst": "area management/restriction/regulation zones and reporting units",
+  "inspireAnnexForFirstTheme": "iii",
+  "inspireAnnex": [
+    "iii"
+  ],
+  "inspireThemeUri": [
+    "http://inspire.ec.europa.eu/theme/am"
+  ],
+  "inspireThemeNumber": "1",
+  "hasInspireTheme": "true",
+  "tag": [
+    {
+      "default": "Area management/restriction/regulation zones and reporting units",
+      "langpor": "Area management/restriction/regulation zones and reporting units"
+    },
+    {
+      "default": "SRUP",
+      "langpor": "SRUP"
+    },
+    {
+      "default": "RAN",
+      "langpor": "RAN"
+    },
+    {
+      "default": "RESERVA AGRÍCOLA NACIONAL",
+      "langpor": "RESERVA AGRÍCOLA NACIONAL"
+    },
+    {
+      "default": "DGT",
+      "langpor": "DGT"
+    },
+    {
+      "default": "Em vigor",
+      "langpor": "Em vigor"
+    },
+    {
+      "default": "infoMapAccessService",
+      "langpor": "infoMapAccessService"
+    },
+    {
+      "default": "infoFeatureAccessService",
+      "langpor": "infoFeatureAccessService"
+    },
+    {
+      "default": "Cartografia Oficial",
+      "langpor": "Cartografia Oficial"
+    },
+    {
+      "default": "point",
+      "langpor": "point"
+    },
+    {
+      "default": "Nacional",
+      "langpor": "Nacional"
+    },
+    {
+      "default": "Limite de Portugal Continental",
+      "langpor": "Limite de Portugal Continental"
+    },
+    {
+      "default": "PT1",
+      "langpor": "PT1"
+    }
+  ],
+  "tagNumber": "13",
+  "isOpenData": "false",
+  "keywordType-theme": [
+    {
+      "default": "Area management/restriction/regulation zones and reporting units",
+      "langpor": "Area management/restriction/regulation zones and reporting units"
+    },
+    {
+      "default": "SRUP",
+      "langpor": "SRUP"
+    },
+    {
+      "default": "RAN",
+      "langpor": "RAN"
+    },
+    {
+      "default": "RESERVA AGRÍCOLA NACIONAL",
+      "langpor": "RESERVA AGRÍCOLA NACIONAL"
+    },
+    {
+      "default": "DGT",
+      "langpor": "DGT"
+    },
+    {
+      "default": "Em vigor",
+      "langpor": "Em vigor"
+    },
+    {
+      "default": "infoMapAccessService",
+      "langpor": "infoMapAccessService"
+    },
+    {
+      "default": "infoFeatureAccessService",
+      "langpor": "infoFeatureAccessService"
+    },
+    {
+      "default": "Cartografia Oficial",
+      "langpor": "Cartografia Oficial"
+    },
+    {
+      "default": "point",
+      "langpor": "point"
+    }
+  ],
+  "keywordType-place": [
+    {
+      "default": "Nacional",
+      "langpor": "Nacional"
+    },
+    {
+      "default": "Limite de Portugal Continental",
+      "langpor": "Limite de Portugal Continental"
+    },
+    {
+      "default": "PT1",
+      "langpor": "PT1"
+    }
+  ],
+  "th_httpinspireeceuropaeutheme-themeNumber": "1",
+  "th_httpinspireeceuropaeutheme-theme": [
+    {
+      "default": "Area management/restriction/regulation zones and reporting units",
+      "langpor": "Area management/restriction/regulation zones and reporting units"
+    }
+  ],
+  "th_MOTUNumber": "9",
+  "th_MOTU": [
+    {
+      "default": "SRUP",
+      "langpor": "SRUP"
+    },
+    {
+      "default": "RAN",
+      "langpor": "RAN"
+    },
+    {
+      "default": "RESERVA AGRÍCOLA NACIONAL",
+      "langpor": "RESERVA AGRÍCOLA NACIONAL"
+    },
+    {
+      "default": "DGT",
+      "langpor": "DGT"
+    },
+    {
+      "default": "Em vigor",
+      "langpor": "Em vigor"
+    },
+    {
+      "default": "infoMapAccessService",
+      "langpor": "infoMapAccessService"
+    },
+    {
+      "default": "infoFeatureAccessService",
+      "langpor": "infoFeatureAccessService"
+    },
+    {
+      "default": "Cartografia Oficial",
+      "langpor": "Cartografia Oficial"
+    },
+    {
+      "default": "point",
+      "langpor": "point"
+    }
+  ],
+  "th_SNITNumber": "1",
+  "th_SNIT": [
+    {
+      "default": "Nacional",
+      "langpor": "Nacional"
+    }
+  ],
+  "allKeywords": {
+    "th_httpinspireeceuropaeutheme-theme": {
+      "id": "geonetwork.thesaurus.external.theme.httpinspireeceuropaeutheme-theme",
+      "multilingualTitle": {
+        "default": "GEMET - INSPIRE themes, version 1.0",
+        "langpor": "GEMET - INSPIRE themes, version 1.0"
+      },
+      "theme": "theme",
+      "keywords": [
+        {
+          "default": "Area management/restriction/regulation zones and reporting units",
+          "langpor": "Area management/restriction/regulation zones and reporting units"
+        }
+      ]
+    },
+    "th_MOTU": {
+      "multilingualTitle": {
+        "default": "MOTU",
+        "langpor": "MOTU"
+      },
+      "theme": "theme",
+      "keywords": [
+        {
+          "default": "SRUP",
+          "langpor": "SRUP"
+        },
+        {
+          "default": "RAN",
+          "langpor": "RAN"
+        },
+        {
+          "default": "RESERVA AGRÍCOLA NACIONAL",
+          "langpor": "RESERVA AGRÍCOLA NACIONAL"
+        },
+        {
+          "default": "DGT",
+          "langpor": "DGT"
+        },
+        {
+          "default": "Em vigor",
+          "langpor": "Em vigor"
+        },
+        {
+          "default": "infoMapAccessService",
+          "langpor": "infoMapAccessService"
+        },
+        {
+          "default": "infoFeatureAccessService",
+          "langpor": "infoFeatureAccessService"
+        },
+        {
+          "default": "Cartografia Oficial",
+          "langpor": "Cartografia Oficial"
+        },
+        {
+          "default": "point",
+          "langpor": "point"
+        }
+      ]
+    },
+    "th_SNIT": {
+      "multilingualTitle": {
+        "default": "SNIT",
+        "langpor": "SNIT"
+      },
+      "theme": "place",
+      "keywords": [
+        {
+          "default": "Nacional",
+          "langpor": "Nacional"
+        }
+      ]
+    }
+  },
+  "indexingErrorMsg": [
+    {
+      "string": "indexingErrorMsg-keywordNotFoundInThesaurus",
+      "type": "warning",
+      "values": {
+        "keyword": "Area management/restriction/regulation zones and reporting units",
+        "thesaurus": "geonetwork.thesaurus.external.theme.httpinspireeceuropaeutheme-theme"
+      }
+    }
+  ],
+  "cl_topic": [
+    {
+      "key": "planningCadastre",
+      "default": "Planeamento e Cadastro",
+      "langpor": "Planeamento e Cadastro"
+    }
+  ],
+  "resolutionScaleDenominator": [
+    "10000"
+  ],
+  "MD_LegalConstraintsOtherConstraintsObject": [
+    {
+      "default": "A informação disponibilizada no SNIT destina-se à consulta e visualização, sendo interdita a sua comercialização. A informação obtida através do SNIT, nomeadamente utilizando a funcionalidade de impressão, não se destina a ser utilizada para a instrução de procedimentos administrativos, salvo autorização expressa por parte da entidade pública responsável pelo procedimento. A sua incorporação em documentos publicados implica sempre a indicação dos diplomas legais e regulamentares que lhe estão associados. A presente informação geográfica é disponibilizada em regime de dados abertos, ao abrigo da licença Creative Commons Attribution 4.0 International (CC BY 4.0). Nos termos desta licença, a utilização da informação é permitida, incluindo a sua reprodução, adaptação e reutilização, para os fins entendidos, desde que seja assegurada a devida atribuição da fonte, com referência clara à entidade disponibilizadora dos dados e à licença aplicável. Contacte a DGT para obter mais informações (https://www.dgterritorio.gov.pt).",
+      "langpor": "A informação disponibilizada no SNIT destina-se à consulta e visualização, sendo interdita a sua comercialização. A informação obtida através do SNIT, nomeadamente utilizando a funcionalidade de impressão, não se destina a ser utilizada para a instrução de procedimentos administrativos, salvo autorização expressa por parte da entidade pública responsável pelo procedimento. A sua incorporação em documentos publicados implica sempre a indicação dos diplomas legais e regulamentares que lhe estão associados. A presente informação geográfica é disponibilizada em regime de dados abertos, ao abrigo da licença Creative Commons Attribution 4.0 International (CC BY 4.0). Nos termos desta licença, a utilização da informação é permitida, incluindo a sua reprodução, adaptação e reutilização, para os fins entendidos, desde que seja assegurada a devida atribuição da fonte, com referência clara à entidade disponibilizadora dos dados e à licença aplicável. Contacte a DGT para obter mais informações (https://www.dgterritorio.gov.pt)."
+    }
+  ],
+  "MD_LegalConstraintsUseLimitationObject": [
+    {
+      "default": "Sem restrições",
+      "langpor": "Sem restrições"
+    }
+  ],
+  "licenseObject": [
+    {
+      "default": "A informação disponibilizada no SNIT destina-se à consulta e visualização, sendo interdita a sua comercialização. A informação obtida através do SNIT, nomeadamente utilizando a funcionalidade de impressão, não se destina a ser utilizada para a instrução de procedimentos administrativos, salvo autorização expressa por parte da entidade pública responsável pelo procedimento. A sua incorporação em documentos publicados implica sempre a indicação dos diplomas legais e regulamentares que lhe estão associados. A presente informação geográfica é disponibilizada em regime de dados abertos, ao abrigo da licença Creative Commons Attribution 4.0 International (CC BY 4.0). Nos termos desta licença, a utilização da informação é permitida, incluindo a sua reprodução, adaptação e reutilização, para os fins entendidos, desde que seja assegurada a devida atribuição da fonte, com referência clara à entidade disponibilizadora dos dados e à licença aplicável. Contacte a DGT para obter mais informações (https://www.dgterritorio.gov.pt).",
+      "langpor": "A informação disponibilizada no SNIT destina-se à consulta e visualização, sendo interdita a sua comercialização. A informação obtida através do SNIT, nomeadamente utilizando a funcionalidade de impressão, não se destina a ser utilizada para a instrução de procedimentos administrativos, salvo autorização expressa por parte da entidade pública responsável pelo procedimento. A sua incorporação em documentos publicados implica sempre a indicação dos diplomas legais e regulamentares que lhe estão associados. A presente informação geográfica é disponibilizada em regime de dados abertos, ao abrigo da licença Creative Commons Attribution 4.0 International (CC BY 4.0). Nos termos desta licença, a utilização da informação é permitida, incluindo a sua reprodução, adaptação e reutilização, para os fins entendidos, desde que seja assegurada a devida atribuição da fonte, com referência clara à entidade disponibilizadora dos dados e à licença aplicável. Contacte a DGT para obter mais informações (https://www.dgterritorio.gov.pt)."
+    }
+  ],
+  "extentDescriptionObject": [
+    {
+      "default": "Limite de Portugal Continental",
+      "langpor": "Limite de Portugal Continental"
+    }
+  ],
+  "extentIdentifierObject": [
+    {
+      "default": "PT1",
+      "langpor": "PT1"
+    }
+  ],
+  "geom": [
+    {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -9.517029,
+            36.96171
+          ],
+          [
+            -6.189159,
+            36.96171
+          ],
+          [
+            -6.189159,
+            42.154311
+          ],
+          [
+            -9.517029,
+            42.154311
+          ],
+          [
+            -9.517029,
+            36.96171
+          ]
+        ]
+      ]
+    }
+  ],
+  "location": "39.558010499999995,-7.8530940000000005",
+  "coordinateSystem": [
+    "http://www.opengis.net/def/crs/EPSG/0/3763"
+  ],
+  "crsDetails": [
+    {
+      "code": "http://www.opengis.net/def/crs/EPSG/0/3763",
+      "codeSpace": "EPSG",
+      "name": "http://www.opengis.net/def/crs/EPSG/0/3763",
+      "url": ""
+    }
+  ],
+  "specificationConformance": [
+    {
+      "title": "Servidões e Restrições de Utilidade Pública",
+      "date": "2021-03-11",
+      "explanation": "A informação geográfica da RAN, uniformizada para todos os Municípios de Portugal Continental, tem origens diversas em função da data de publicação da Planta de Condicionantes dos PDM. A obtenção dessa informação geográfica ocorre através dos vetores geográficos provenientes das Câmaras Municipais, quando ocorre a publicação de novas versões da Planta de Condicionantes, resultantes de dinâmica dos PDM, ou através da sua aquisição, a partir de plantas em formato matricial, de PDM de primeira geração, por parte da DGT ou da Direção-Geral da Agricultura e Desenvolvimento Rural (DGADR).",
+      "pass": "true"
+    }
+  ],
+  "conformTo_ServideseRestriesdeUtilidadePblica": "true",
+  "lineageObject": {
+    "default": "Esta Série, consistindo no tipo de Servidão e Restrição de Utilidade Pública - RAN, foi produzida pela DGT a partir de informação legalmente depositada no SNIT. Informação no sistema de referência EPSG: 3763 (PT-TM06/ETRS89). Os parâmetros técnicos aplicáveis ao processamento podem ser consultados na DGT.",
+    "langpor": "Esta Série, consistindo no tipo de Servidão e Restrição de Utilidade Pública - RAN, foi produzida pela DGT a partir de informação legalmente depositada no SNIT. Informação no sistema de referência EPSG: 3763 (PT-TM06/ETRS89). Os parâmetros técnicos aplicáveis ao processamento podem ser consultados na DGT."
+  },
+  "format": [
+    "GML",
+    "JPEG",
+    "PNG",
+    "TIFF"
+  ],
+  "OrgForDistributionObject": {
+    "default": "Direção-Geral do Território",
+    "langpor": "Direção-Geral do Território"
+  },
+  "distributorOrgForDistributionObject": {
+    "default": "Direção-Geral do Território",
+    "langpor": "Direção-Geral do Território"
+  },
+  "contactForDistribution": [
+    {
+      "organisationObject": {
+        "default": "Direção-Geral do Território",
+        "langpor": "Direção-Geral do Território"
+      },
+      "role": "distributor",
+      "email": "dgterritorio@dgterritorio.pt",
+      "website": "https://www.dgterritorio.gov.pt",
+      "logo": "",
+      "individual": "",
+      "position": "",
+      "phone": "(+351) 213 819 600",
+      "address": "Rua Artilharia Um, 107, Lisboa, 1099-052, Portugal"
+    }
+  ],
+  "linkUrl": [
+    "https://servicos.dgterritorio.pt/SDISNITWMSSRUP_RAN_PT1/WMService.aspx?service=WMS&request=getcapabilities&VERSION=1.3.0",
+    "https://servicos.dgterritorio.pt/SDISNITWFSSRUP_RAN_PT1/WFService.aspx?service=WFS&request=getcapabilities&VERSION=2.0.0"
+  ],
+  "linkUrlProtocol": [
+    "https://servicos.dgterritorio.pt/SDISNITWMSSRUP_RAN_PT1/WMService.aspx?service=WMS&request=getcapabilities&VERSION=1.3.0",
+    "https://servicos.dgterritorio.pt/SDISNITWFSSRUP_RAN_PT1/WFService.aspx?service=WFS&request=getcapabilities&VERSION=2.0.0"
+  ],
+  "link": [
+    {
+      "hash": "d34dc7f31d404cfa2cfe140917f8dd5d",
+      "idx": 1,
+      "protocol": "",
+      "mimeType": "",
+      "urlObject": {
+        "default": "https://servicos.dgterritorio.pt/SDISNITWMSSRUP_RAN_PT1/WMService.aspx?service=WMS&request=getcapabilities&VERSION=1.3.0",
+        "langpor": "https://servicos.dgterritorio.pt/SDISNITWMSSRUP_RAN_PT1/WMService.aspx?service=WMS&request=getcapabilities&VERSION=1.3.0"
+      },
+      "function": "information",
+      "applicationProfile": "",
+      "group": 0
+    },
+    {
+      "hash": "082c2995c4c40b1f70a780e3687c0e1e",
+      "idx": 2,
+      "protocol": "",
+      "mimeType": "",
+      "urlObject": {
+        "default": "https://servicos.dgterritorio.pt/SDISNITWFSSRUP_RAN_PT1/WFService.aspx?service=WFS&request=getcapabilities&VERSION=2.0.0",
+        "langpor": "https://servicos.dgterritorio.pt/SDISNITWFSSRUP_RAN_PT1/WFService.aspx?service=WFS&request=getcapabilities&VERSION=2.0.0"
+      },
+      "function": "download",
+      "applicationProfile": "",
+      "group": 0
+    }
+  ],
+  "recordGroup": "528a3b46-555a-4472-85d3-d06c18c34be5",
+  "recordOwner": "admin admin",
+  "uuid": "528a3b46-555a-4472-85d3-d06c18c34be5",
+  "harvesterUuid": "0e20518b-3811-438b-852a-03c80b428316",
+  "displayOrder": "0",
+  "groupPublishedId": "1",
+  "popularity": 135,
+  "userinfo": "admin|admin|admin|Administrator",
+  "groupPublished": "all",
+  "isPublishedToAll": "true",
+  "record": "record",
+  "draft": "n",
+  "changeDate": "2026-03-06T00:00:00Z",
+  "id": "14168",
+  "createDate": "2026-03-06T00:00:00Z",
+  "isPublishedToIntranet": "false",
+  "owner": "1",
+  "groupOwner": "2",
+  "logo": "/images/logos/0e20518b-3811-438b-852a-03c80b428316.png",
+  "hasxlinks": "false",
+  "featureOfRecord": "record",
+  "isPublishedToGuest": "false",
+  "extra": "null",
+  "documentStandard": "iso19139",
+  "valid": "-1",
+  "isTemplate": "n",
+  "rating": "0",
+  "isHarvested": "true",
+  "userSavedCount": "0",
+  "sourceCatalogue": "0e20518b-3811-438b-852a-03c80b428316",
+  "indexingError": "true"
+}

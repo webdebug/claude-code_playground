@@ -1,0 +1,686 @@
+{
+  "docType": "metadata",
+  "document": "",
+  "metadataIdentifier": "4b0f1f25-a95e-45b4-acb1-9e727b1caf1b",
+  "cartografia": "Cartografia Oficial",
+  "geographicCoverage": "Local",
+  "geographicCoverageDesc": "Local",
+  "geographicCoverageOrd": "05Local",
+  "openServiceType": "view",
+  "dataPolicy": "Dados abertos",
+  "denominatorRange": "10000_100000",
+  "denominatorRangeDesc": "De 1:10 000 a 1:100 000",
+  "denominatorRangeOrd": "02_10000_100000",
+  "resolutionRange": "undefined",
+  "resolutionRangeDesc": "Não definida",
+  "resolutionRangeOrd": "04_undefined",
+  "referenceDateOrd": "0001-01-01",
+  "dataFormat": "TIFF",
+  "dataFormatOrd": "TIFF",
+  "dataType": "grid",
+  "dataTypeOrd": "02grid",
+  "standardNameObject": {
+    "default": "ISO 19115:2003 - Geographic Information - Metadata",
+    "langpor": "ISO 19115:2003 - Geographic Information - Metadata"
+  },
+  "standardVersionObject": {
+    "default": "Perfil MOTU",
+    "langpor": "Perfil MOTU"
+  },
+  "indexingDate": 1796631103281,
+  "dateStamp": "2026-03-06T00:00:00.000Z",
+  "mainLanguage": "por",
+  "otherLanguage": [
+    "por"
+  ],
+  "otherLanguageId": "locale_por_POR",
+  "cl_characterSet": [
+    {
+      "key": "utf8",
+      "default": "UTF8",
+      "langpor": "UTF8",
+      "link": "http://www.isotc211.org/2005/resources/Codelist/gmxCodelists.xml#MD_CharacterSetCode",
+      "text": "utf8"
+    }
+  ],
+  "resourceType": [
+    "series"
+  ],
+  "OrgObject": {
+    "default": "Direção-Geral do Território",
+    "langpor": "Direção-Geral do Território"
+  },
+  "pointOfContactOrgObject": {
+    "default": "Direção-Geral do Território",
+    "langpor": "Direção-Geral do Território"
+  },
+  "contact": [
+    {
+      "organisationObject": {
+        "default": "Direção-Geral do Território",
+        "langpor": "Direção-Geral do Território"
+      },
+      "role": "pointOfContact",
+      "email": "dgterritorio@dgterritorio.pt",
+      "website": "https://www.dgterritorio.gov.pt",
+      "logo": "",
+      "individual": "",
+      "position": "",
+      "phone": "(+351) 213819600",
+      "address": "Rua Artilharia Um, 107, Lisboa, 1099-052, Portugal"
+    }
+  ],
+  "cl_hierarchyLevel": [
+    {
+      "key": "series",
+      "default": "Série",
+      "langpor": "Série",
+      "link": "http://standards.iso.org/ittf/PubliclyAvailableStandards/ISO_19139_Schemas/resources/Codelist/ML_gmxCodelists.xml#MD_ScopeCode",
+      "text": "series"
+    }
+  ],
+  "cl_function": [
+    {
+      "key": "information",
+      "default": "Informação",
+      "langpor": "Informação",
+      "link": "http://www.isotc211.org/2005/resources/Codelist/gmxCodelists.xml#CI_OnLineFunctionCode",
+      "text": "information"
+    }
+  ],
+  "cl_country": [
+    {
+      "key": "POR",
+      "default": "POR",
+      "langpor": "POR",
+      "link": "http://www.isotc211.org/2005/resources/Codelist/gmxCodelists.xml",
+      "text": "POR"
+    }
+  ],
+  "cl_type": [
+    {
+      "key": "theme",
+      "default": "Tema",
+      "langpor": "Tema",
+      "link": "http://standards.iso.org/ittf/PubliclyAvailableStandards/ISO_19139_Schemas/resources/Codelist/gmxCodelists.xml#MD_KeywordTypeCode",
+      "text": "theme"
+    },
+    {
+      "key": "place",
+      "default": "Lugar",
+      "langpor": "Lugar",
+      "link": "http://standards.iso.org/ittf/PubliclyAvailableStandards/ISO_19139_Schemas/resources/Codelist/gmxCodelists.xml#MD_KeywordTypeCode",
+      "text": "place"
+    }
+  ],
+  "cl_accessConstraints": [
+    {
+      "key": "otherRestrictions",
+      "default": "Outras restrições",
+      "langpor": "Outras restrições",
+      "link": "http://standards.iso.org/ittf/PubliclyAvailableStandards/ISO_19139_Schemas/resources/Codelist/ML_gmxCodelists.xml#MD_RestrictionCode",
+      "text": "OutrasRestrições"
+    }
+  ],
+  "cl_classification": [
+    {
+      "key": "unclassified",
+      "default": "Não classificado",
+      "langpor": "Não classificado",
+      "link": "http://standards.iso.org/ittf/PubliclyAvailableStandards/ISO_19139_Schemas/resources/Codelist/ML_gmxCodelists.xml#MD_ClassificationCode",
+      "text": "unclassified"
+    }
+  ],
+  "cl_spatialRepresentationType": [
+    {
+      "key": "grid",
+      "default": "Matricial",
+      "langpor": "Matricial",
+      "link": "http://standards.iso.org/ittf/PubliclyAvailableStandards/ISO_19139_Schemas/resources/Codelist/gmxCodelists.xml#MD_SpatialRepresentationTypeCode",
+      "text": "grid"
+    }
+  ],
+  "resourceTitleObject": {
+    "default": "Plano Diretor Municipal de Idanha-a-Nova",
+    "langpor": "Plano Diretor Municipal de Idanha-a-Nova"
+  },
+  "resourceAltTitleObject": [
+    {
+      "default": "PDM de Idanha-a-Nova",
+      "langpor": "PDM de Idanha-a-Nova"
+    }
+  ],
+  "publicationDateForResource": [
+    "1994-06-20"
+  ],
+  "publicationYearForResource": "1994",
+  "publicationMonthForResource": "1994-06",
+  "resourceDate": [
+    {
+      "type": "publication",
+      "date": "1994-06-19T22:00:00.000Z"
+    }
+  ],
+  "resourceTemporalDateRange": [
+    {
+      "gte": "1994-06-19T22:00:00.000Z",
+      "lte": "1994-06-19T22:00:00.000Z"
+    }
+  ],
+  "resourceIdentifier": [
+    {
+      "code": "02.05.05.00/OA-94.PD",
+      "codeSpace": "",
+      "link": ""
+    }
+  ],
+  "resourceAbstractObject": {
+    "default": "Plano Diretor Municipal de Idanha-a-Nova. Formato Matricial. Constituído por 4 plantas (Ordenamento, Condicionantes, RAN, REN). As plantas identificam o modelo de estrutura espacial do território municipal.",
+    "langpor": "Plano Diretor Municipal de Idanha-a-Nova. Formato Matricial. Constituído por 4 plantas (Ordenamento, Condicionantes, RAN, REN). As plantas identificam o modelo de estrutura espacial do território municipal."
+  },
+  "cl_resourceCharacterSet": [
+    {
+      "key": "utf8",
+      "default": "UTF8",
+      "langpor": "UTF8",
+      "link": "http://www.isotc211.org/2005/resources/Codelist/gmxCodelists.xml#MD_CharacterSetCode",
+      "text": "utf8"
+    }
+  ],
+  "OrgForResourceObject": {
+    "default": "Câmara Municipal de Idanha-a-Nova",
+    "langpor": "Câmara Municipal de Idanha-a-Nova"
+  },
+  "originatorOrgForResourceObject": {
+    "default": "Câmara Municipal de Idanha-a-Nova",
+    "langpor": "Câmara Municipal de Idanha-a-Nova"
+  },
+  "contactForResource": [
+    {
+      "organisationObject": {
+        "default": "Câmara Municipal de Idanha-a-Nova",
+        "langpor": "Câmara Municipal de Idanha-a-Nova"
+      },
+      "role": "originator",
+      "email": "cmidanha@gmail.com",
+      "website": "http://www.cm-idanhanova.pt",
+      "logo": "",
+      "individual": "",
+      "position": "",
+      "phone": "(+351) 277200570",
+      "address": "Largo do Município, Idanha-a-Nova, 6060-163, Portugal"
+    }
+  ],
+  "hasOverview": "false",
+  "resourceLanguage": [
+    "por"
+  ],
+  "inspireTheme_syn": [
+    "Land use"
+  ],
+  "inspireTheme": [
+    "land use"
+  ],
+  "inspireThemeFirst_syn": "Land use",
+  "inspireThemeFirst": "land use",
+  "inspireAnnexForFirstTheme": "iii",
+  "inspireAnnex": [
+    "iii"
+  ],
+  "inspireThemeUri": [
+    "http://inspire.ec.europa.eu/theme/lu"
+  ],
+  "inspireThemeNumber": "1",
+  "hasInspireTheme": "true",
+  "tag": [
+    {
+      "default": "Idanha-a-Nova",
+      "langpor": "Idanha-a-Nova"
+    },
+    {
+      "default": "Centro",
+      "langpor": "Centro"
+    },
+    {
+      "default": "IGT",
+      "langpor": "IGT"
+    },
+    {
+      "default": "Em vigor",
+      "langpor": "Em vigor"
+    },
+    {
+      "default": "PMOT",
+      "langpor": "PMOT"
+    },
+    {
+      "default": "PDM",
+      "langpor": "PDM"
+    },
+    {
+      "default": "Plano",
+      "langpor": "Plano"
+    },
+    {
+      "default": "Diretor",
+      "langpor": "Diretor"
+    },
+    {
+      "default": "Municipal",
+      "langpor": "Municipal"
+    },
+    {
+      "default": "Condicionantes",
+      "langpor": "Condicionantes"
+    },
+    {
+      "default": "Ordenamento",
+      "langpor": "Ordenamento"
+    },
+    {
+      "default": "infoMapAccessService",
+      "langpor": "infoMapAccessService"
+    },
+    {
+      "default": "Cartografia Oficial",
+      "langpor": "Cartografia Oficial"
+    },
+    {
+      "default": "Land use",
+      "langpor": "Land use"
+    },
+    {
+      "default": "Limite do IGT",
+      "langpor": "Limite do IGT"
+    },
+    {
+      "default": "Local",
+      "langpor": "Local"
+    }
+  ],
+  "tagNumber": "16",
+  "isOpenData": "false",
+  "keywordType-place": [
+    {
+      "default": "Idanha-a-Nova",
+      "langpor": "Idanha-a-Nova"
+    },
+    {
+      "default": "Centro",
+      "langpor": "Centro"
+    },
+    {
+      "default": "Limite do IGT",
+      "langpor": "Limite do IGT"
+    },
+    {
+      "default": "Local",
+      "langpor": "Local"
+    }
+  ],
+  "keywordType-theme": [
+    {
+      "default": "IGT",
+      "langpor": "IGT"
+    },
+    {
+      "default": "Em vigor",
+      "langpor": "Em vigor"
+    },
+    {
+      "default": "PMOT",
+      "langpor": "PMOT"
+    },
+    {
+      "default": "PDM",
+      "langpor": "PDM"
+    },
+    {
+      "default": "Plano",
+      "langpor": "Plano"
+    },
+    {
+      "default": "Diretor",
+      "langpor": "Diretor"
+    },
+    {
+      "default": "Municipal",
+      "langpor": "Municipal"
+    },
+    {
+      "default": "Condicionantes",
+      "langpor": "Condicionantes"
+    },
+    {
+      "default": "Ordenamento",
+      "langpor": "Ordenamento"
+    },
+    {
+      "default": "infoMapAccessService",
+      "langpor": "infoMapAccessService"
+    },
+    {
+      "default": "Cartografia Oficial",
+      "langpor": "Cartografia Oficial"
+    },
+    {
+      "default": "Land use",
+      "langpor": "Land use"
+    }
+  ],
+  "th_otherKeywords-placeNumber": "2",
+  "th_otherKeywords-place": [
+    {
+      "default": "Idanha-a-Nova",
+      "langpor": "Idanha-a-Nova"
+    },
+    {
+      "default": "Centro",
+      "langpor": "Centro"
+    }
+  ],
+  "th_otherKeywords-themeNumber": "11",
+  "th_otherKeywords-theme": [
+    {
+      "default": "IGT",
+      "langpor": "IGT"
+    },
+    {
+      "default": "Em vigor",
+      "langpor": "Em vigor"
+    },
+    {
+      "default": "PMOT",
+      "langpor": "PMOT"
+    },
+    {
+      "default": "PDM",
+      "langpor": "PDM"
+    },
+    {
+      "default": "Plano",
+      "langpor": "Plano"
+    },
+    {
+      "default": "Diretor",
+      "langpor": "Diretor"
+    },
+    {
+      "default": "Municipal",
+      "langpor": "Municipal"
+    },
+    {
+      "default": "Condicionantes",
+      "langpor": "Condicionantes"
+    },
+    {
+      "default": "Ordenamento",
+      "langpor": "Ordenamento"
+    },
+    {
+      "default": "infoMapAccessService",
+      "langpor": "infoMapAccessService"
+    },
+    {
+      "default": "Cartografia Oficial",
+      "langpor": "Cartografia Oficial"
+    }
+  ],
+  "th_httpinspireeceuropaeutheme-themeNumber": "1",
+  "th_httpinspireeceuropaeutheme-theme": [
+    {
+      "default": "Land use",
+      "langpor": "Land use"
+    }
+  ],
+  "allKeywords": {
+    "th_otherKeywords-place": {
+      "title": "otherKeywords-place",
+      "theme": "place",
+      "keywords": [
+        {
+          "default": "Idanha-a-Nova",
+          "langpor": "Idanha-a-Nova"
+        },
+        {
+          "default": "Centro",
+          "langpor": "Centro"
+        }
+      ]
+    },
+    "th_otherKeywords-theme": {
+      "title": "otherKeywords-theme",
+      "theme": "theme",
+      "keywords": [
+        {
+          "default": "IGT",
+          "langpor": "IGT"
+        },
+        {
+          "default": "Em vigor",
+          "langpor": "Em vigor"
+        },
+        {
+          "default": "PMOT",
+          "langpor": "PMOT"
+        },
+        {
+          "default": "PDM",
+          "langpor": "PDM"
+        },
+        {
+          "default": "Plano",
+          "langpor": "Plano"
+        },
+        {
+          "default": "Diretor",
+          "langpor": "Diretor"
+        },
+        {
+          "default": "Municipal",
+          "langpor": "Municipal"
+        },
+        {
+          "default": "Condicionantes",
+          "langpor": "Condicionantes"
+        },
+        {
+          "default": "Ordenamento",
+          "langpor": "Ordenamento"
+        },
+        {
+          "default": "infoMapAccessService",
+          "langpor": "infoMapAccessService"
+        },
+        {
+          "default": "Cartografia Oficial",
+          "langpor": "Cartografia Oficial"
+        }
+      ]
+    },
+    "th_httpinspireeceuropaeutheme-theme": {
+      "id": "geonetwork.thesaurus.external.theme.httpinspireeceuropaeutheme-theme",
+      "multilingualTitle": {
+        "default": "GEMET - INSPIRE themes, version 1.0",
+        "langpor": "GEMET - INSPIRE themes, version 1.0"
+      },
+      "theme": "theme",
+      "keywords": [
+        {
+          "default": "Land use",
+          "langpor": "Land use"
+        }
+      ]
+    }
+  },
+  "indexingErrorMsg": [
+    {
+      "string": "indexingErrorMsg-keywordNotFoundInThesaurus",
+      "type": "warning",
+      "values": {
+        "keyword": "Land use",
+        "thesaurus": "geonetwork.thesaurus.external.theme.httpinspireeceuropaeutheme-theme"
+      }
+    }
+  ],
+  "cl_topic": [
+    {
+      "key": "planningCadastre",
+      "default": "Planeamento e Cadastro",
+      "langpor": "Planeamento e Cadastro"
+    }
+  ],
+  "resolutionScaleDenominator": [
+    "25000"
+  ],
+  "MD_LegalConstraintsOtherConstraintsObject": [
+    {
+      "default": "A informação disponibilizada no SNIT destina-se à consulta e visualização, sendo interdita a sua comercialização. A informação obtida através do SNIT, nomeadamente utilizando a funcionalidade de impressão, não se destina a ser utilizada para a instrução de procedimentos administrativos, salvo autorização expressa por parte da entidade pública responsável pelo procedimento. A sua incorporação em documentos publicados implica sempre a indicação dos diplomas legais e regulamentares que lhe estão associados. A presente informação geográfica é disponibilizada em regime de dados abertos, ao abrigo da licença Creative Commons Attribution 4.0 International (CC BY 4.0). Nos termos desta licença, a utilização da informação é permitida, incluindo a sua reprodução, adaptação e reutilização, para os fins entendidos, desde que seja assegurada a devida atribuição da fonte, com referência clara à entidade disponibilizadora dos dados e à licença aplicável. Contacte a DGT para obter mais informações (https://www.dgterritorio.gov.pt).",
+      "langpor": "A informação disponibilizada no SNIT destina-se à consulta e visualização, sendo interdita a sua comercialização. A informação obtida através do SNIT, nomeadamente utilizando a funcionalidade de impressão, não se destina a ser utilizada para a instrução de procedimentos administrativos, salvo autorização expressa por parte da entidade pública responsável pelo procedimento. A sua incorporação em documentos publicados implica sempre a indicação dos diplomas legais e regulamentares que lhe estão associados. A presente informação geográfica é disponibilizada em regime de dados abertos, ao abrigo da licença Creative Commons Attribution 4.0 International (CC BY 4.0). Nos termos desta licença, a utilização da informação é permitida, incluindo a sua reprodução, adaptação e reutilização, para os fins entendidos, desde que seja assegurada a devida atribuição da fonte, com referência clara à entidade disponibilizadora dos dados e à licença aplicável. Contacte a DGT para obter mais informações (https://www.dgterritorio.gov.pt)."
+    }
+  ],
+  "MD_LegalConstraintsUseLimitationObject": [
+    {
+      "default": "Sem restrições",
+      "langpor": "Sem restrições"
+    }
+  ],
+  "licenseObject": [
+    {
+      "default": "A informação disponibilizada no SNIT destina-se à consulta e visualização, sendo interdita a sua comercialização. A informação obtida através do SNIT, nomeadamente utilizando a funcionalidade de impressão, não se destina a ser utilizada para a instrução de procedimentos administrativos, salvo autorização expressa por parte da entidade pública responsável pelo procedimento. A sua incorporação em documentos publicados implica sempre a indicação dos diplomas legais e regulamentares que lhe estão associados. A presente informação geográfica é disponibilizada em regime de dados abertos, ao abrigo da licença Creative Commons Attribution 4.0 International (CC BY 4.0). Nos termos desta licença, a utilização da informação é permitida, incluindo a sua reprodução, adaptação e reutilização, para os fins entendidos, desde que seja assegurada a devida atribuição da fonte, com referência clara à entidade disponibilizadora dos dados e à licença aplicável. Contacte a DGT para obter mais informações (https://www.dgterritorio.gov.pt).",
+      "langpor": "A informação disponibilizada no SNIT destina-se à consulta e visualização, sendo interdita a sua comercialização. A informação obtida através do SNIT, nomeadamente utilizando a funcionalidade de impressão, não se destina a ser utilizada para a instrução de procedimentos administrativos, salvo autorização expressa por parte da entidade pública responsável pelo procedimento. A sua incorporação em documentos publicados implica sempre a indicação dos diplomas legais e regulamentares que lhe estão associados. A presente informação geográfica é disponibilizada em regime de dados abertos, ao abrigo da licença Creative Commons Attribution 4.0 International (CC BY 4.0). Nos termos desta licença, a utilização da informação é permitida, incluindo a sua reprodução, adaptação e reutilização, para os fins entendidos, desde que seja assegurada a devida atribuição da fonte, com referência clara à entidade disponibilizadora dos dados e à licença aplicável. Contacte a DGT para obter mais informações (https://www.dgterritorio.gov.pt)."
+    }
+  ],
+  "extentDescriptionObject": [
+    {
+      "default": "Limite do IGT",
+      "langpor": "Limite do IGT"
+    }
+  ],
+  "extentIdentifierObject": [
+    {
+      "default": "Local",
+      "langpor": "Local"
+    }
+  ],
+  "geom": [
+    {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -7.361714,
+            39.653089
+          ],
+          [
+            -6.863785,
+            39.653089
+          ],
+          [
+            -6.863785,
+            40.100671
+          ],
+          [
+            -7.361714,
+            40.100671
+          ],
+          [
+            -7.361714,
+            39.653089
+          ]
+        ]
+      ]
+    }
+  ],
+  "location": "39.87688,-7.1127495",
+  "coordinateSystem": [
+    "http://www.opengis.net/def/crs/EPSG/0/3763"
+  ],
+  "crsDetails": [
+    {
+      "code": "http://www.opengis.net/def/crs/EPSG/0/3763",
+      "codeSpace": "EPSG",
+      "name": "http://www.opengis.net/def/crs/EPSG/0/3763",
+      "url": ""
+    }
+  ],
+  "lineageObject": {
+    "default": "Esta Série, consistindo em várias imagens TIFF, foi produzida pela DGT a partir dos documentos legalmente depositados no SNIT. Informação no sistema de referência EPSG: 3763 (PT-TM06/ETRS89). Os parâmetros técnicos aplicáveis ao processamento podem ser consultados na DGT.",
+    "langpor": "Esta Série, consistindo em várias imagens TIFF, foi produzida pela DGT a partir dos documentos legalmente depositados no SNIT. Informação no sistema de referência EPSG: 3763 (PT-TM06/ETRS89). Os parâmetros técnicos aplicáveis ao processamento podem ser consultados na DGT."
+  },
+  "format": [
+    "TIFF"
+  ],
+  "OrgForDistributionObject": {
+    "default": "Direção-Geral do Território",
+    "langpor": "Direção-Geral do Território"
+  },
+  "custodianOrgForDistributionObject": {
+    "default": "Direção-Geral do Território",
+    "langpor": "Direção-Geral do Território"
+  },
+  "contactForDistribution": [
+    {
+      "organisationObject": {
+        "default": "Direção-Geral do Território",
+        "langpor": "Direção-Geral do Território"
+      },
+      "role": "custodian",
+      "email": "dgterritorio@dgterritorio.pt",
+      "website": "https://www.dgterritorio.gov.pt",
+      "logo": "",
+      "individual": "",
+      "position": "",
+      "phone": "(+351) 213819600",
+      "address": "Rua Artilharia Um, 107, Lisboa, 1099-052, Portugal"
+    }
+  ],
+  "linkUrl": "https://servicos.dgterritorio.pt/sdisnitWMSPDM1_0505_073_1/wmservice.aspx",
+  "linkUrlProtocol": "https://servicos.dgterritorio.pt/sdisnitWMSPDM1_0505_073_1/wmservice.aspx",
+  "link": [
+    {
+      "hash": "e827adb7cc24ad098e977a7918c59313",
+      "idx": 1,
+      "protocol": "",
+      "mimeType": "",
+      "urlObject": {
+        "default": "https://servicos.dgterritorio.pt/sdisnitWMSPDM1_0505_073_1/wmservice.aspx",
+        "langpor": "https://servicos.dgterritorio.pt/sdisnitWMSPDM1_0505_073_1/wmservice.aspx"
+      },
+      "function": "information",
+      "applicationProfile": "",
+      "group": 0
+    }
+  ],
+  "recordGroup": "4b0f1f25-a95e-45b4-acb1-9e727b1caf1b",
+  "recordOwner": "admin admin",
+  "uuid": "4b0f1f25-a95e-45b4-acb1-9e727b1caf1b",
+  "harvesterUuid": "0e20518b-3811-438b-852a-03c80b428316",
+  "displayOrder": "0",
+  "groupPublishedId": "1",
+  "popularity": 22,
+  "userinfo": "admin|admin|admin|Administrator",
+  "groupPublished": "all",
+  "isPublishedToAll": "true",
+  "record": "record",
+  "draft": "n",
+  "changeDate": "2026-03-06T00:00:00Z",
+  "id": "14050",
+  "createDate": "2026-03-06T00:00:00Z",
+  "isPublishedToIntranet": "false",
+  "owner": "1",
+  "groupOwner": "2",
+  "logo": "/images/logos/0e20518b-3811-438b-852a-03c80b428316.png",
+  "hasxlinks": "false",
+  "featureOfRecord": "record",
+  "isPublishedToGuest": "false",
+  "extra": "null",
+  "documentStandard": "iso19139",
+  "valid": "-1",
+  "isTemplate": "n",
+  "rating": "0",
+  "isHarvested": "true",
+  "userSavedCount": "0",
+  "sourceCatalogue": "0e20518b-3811-438b-852a-03c80b428316",
+  "indexingError": "true"
+}
